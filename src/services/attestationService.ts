@@ -135,6 +135,7 @@ export const MODEL_FILENAMES: Record<string, string> = {
   DOMICILIATION_CDI:       "Domiciliation de salaire - CDI.docx",
   DOMICILIATION_CDD:       "Domiciliation de salaire - CDD.docx",
   CACHET:                  "Cachet Camusat.png",
+  CACHET_SIGNATURE:        "Cachet et signature Camusat.png",
   ALL:                     "Modeles attestations Camusat.zip",
 };
 

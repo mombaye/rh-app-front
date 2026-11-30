@@ -239,7 +239,7 @@ function TemplateCard({ docType, template, onUploaded, onDeleted, hasModel }: Te
 
 // ─── Cachet de l'entreprise (PDF, apposé automatiquement sur les documents) ──
 
-function StampCard({ hasModel }: { hasModel?: boolean }) {
+function StampCard({ hasModel, hasSignedModel }: { hasModel?: boolean; hasSignedModel?: boolean }) {
   const [stamp,    setStamp]    = useState<AttestationStamp | null>(null);
   const [loading,  setLoading]  = useState(true);
   const [saving,   setSaving]   = useState(false);
@@ -291,9 +291,9 @@ function StampCard({ hasModel }: { hasModel?: boolean }) {
 
   return (
     <div className={`transition ${stamp ? "bg-emerald-50/40" : "bg-white"}`}>
-      <div className="flex items-center gap-3 px-5 py-4">
+      <div className="flex flex-wrap items-center gap-3 px-5 py-4">
         <span className="text-2xl select-none">🟦</span>
-        <div className="flex-1 min-w-0">
+        <div className="flex-1 min-w-[220px]">
           <p className="text-sm font-semibold text-gray-800 truncate">Cachet de l'entreprise</p>
           {loading ? (
             <p className="text-xs text-gray-400 mt-0.5">Chargement…</p>
@@ -311,7 +311,7 @@ function StampCard({ hasModel }: { hasModel?: boolean }) {
           )}
         </div>
 
-        <div className="flex items-center gap-2 shrink-0">
+        <div className="flex flex-wrap items-center gap-2 ml-auto">
           {stamp && (
             <a
               href={stamp.file_url ?? "#"}
@@ -338,6 +338,13 @@ function StampCard({ hasModel }: { hasModel?: boolean }) {
               modelKey="CACHET"
               label="Cachet PNG"
               title="Télécharger le cachet Camusat (PNG transparent)"
+            />
+          )}
+          {hasSignedModel && (
+            <ModelDownloadButton
+              modelKey="CACHET_SIGNATURE"
+              label="Cachet + signature"
+              title="Télécharger le cachet avec la signature du Directeur Général (PNG transparent)"
             />
           )}
           <button
@@ -479,7 +486,10 @@ export default function AttestationTemplatesPanel() {
     <div className="space-y-4">
       {/* Cachet de l'entreprise */}
       <div className="rounded-2xl border border-gray-200 overflow-hidden">
-        <StampCard hasModel={availableModels.includes("CACHET")} />
+        <StampCard
+          hasModel={availableModels.includes("CACHET")}
+          hasSignedModel={availableModels.includes("CACHET_SIGNATURE")}
+        />
       </div>
 
       {/* Guide variables */}
@@ -493,7 +503,7 @@ export default function AttestationTemplatesPanel() {
             <ModelDownloadButton
               modelKey="ALL"
               label="Tout télécharger (.zip)"
-              title="Tous les modèles Word Camusat et le cachet"
+              title="Tous les modèles Word Camusat, le cachet et le cachet avec signature"
             />
           )}
         </div>
