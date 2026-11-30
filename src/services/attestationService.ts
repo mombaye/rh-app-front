@@ -124,6 +124,41 @@ export const attestationService = {
   },
 };
 
+// ── Modèles Word Camusat fournis avec l'application (et cachet) ─────────────
+
+const MODELS_API = `${BASE_URL}/api/employees/attestation-models`;
+
+export const MODEL_FILENAMES: Record<string, string> = {
+  ATTESTATION_TRAVAIL_CDI: "Attestation de travail - CDI.docx",
+  ATTESTATION_TRAVAIL_CDD: "Attestation de travail - CDD.docx",
+  ATTESTATION_CONGES:      "Attestation de congés.docx",
+  DOMICILIATION_CDI:       "Domiciliation de salaire - CDI.docx",
+  DOMICILIATION_CDD:       "Domiciliation de salaire - CDD.docx",
+  CACHET:                  "Cachet Camusat.png",
+  ALL:                     "Modeles attestations Camusat.zip",
+};
+
+export const attestationModelService = {
+  /** Clés des modèles disponibles pour le pays (types de document, CACHET). */
+  available: async (): Promise<string[]> => {
+    const res = await axios.get<{ available: string[] }>(`${MODELS_API}/`, { headers: authHeaders() });
+    return res.data.available ?? [];
+  },
+
+  /** Télécharge un modèle (type de document), le cachet (CACHET) ou tout en .zip (ALL). */
+  download: async (key: string): Promise<void> => {
+    const res = await axios.get(`${MODELS_API}/${key}/`, { headers: authHeaders(), responseType: "blob" });
+    const url = URL.createObjectURL(res.data);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = MODEL_FILENAMES[key] ?? `${key}`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+  },
+};
+
 // ── Gestion des templates de documents ──────────────────────────────────────
 
 const TEMPLATE_API = `${BASE_URL}/api/employees/attestation-templates`;

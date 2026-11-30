@@ -11,7 +11,34 @@ import toast from "react-hot-toast";
 import {
   templateService,
   attestationStampService, AttestationStamp,
+  attestationModelService,
 } from "@/services/attestationService";
+
+/** Bouton de téléchargement d'un modèle Camusat (Word, cachet ou .zip). */
+function ModelDownloadButton({ modelKey, label, title }: { modelKey: string; label: string; title: string }) {
+  const [busy, setBusy] = useState(false);
+  const download = async () => {
+    setBusy(true);
+    try {
+      await attestationModelService.download(modelKey);
+    } catch {
+      toast.error("Téléchargement impossible.");
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <button
+      onClick={download}
+      disabled={busy}
+      title={title}
+      className="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-gray-200 text-gray-600 hover:bg-gray-50 hover:text-[#003c71] transition disabled:opacity-60"
+    >
+      {busy ? <ImSpinner2 className="animate-spin" size={12} /> : <Download size={12} />}
+      {label}
+    </button>
+  );
+}
 import { AttestationTemplate, AttestationDocumentType, TemplatePlaceholder, DOC_TYPE_LABELS } from "@/types/attestation";
 
 const DOC_TYPES: AttestationDocumentType[] = [
@@ -50,9 +77,11 @@ interface TemplateCardProps {
   template:     AttestationTemplate | null;
   onUploaded:   (t: AttestationTemplate) => void;
   onDeleted:    (id: number) => void;
+  /** Un modèle Word Camusat est fourni pour ce type */
+  hasModel?:    boolean;
 }
 
-function TemplateCard({ docType, template, onUploaded, onDeleted }: TemplateCardProps) {
+function TemplateCard({ docType, template, onUploaded, onDeleted, hasModel }: TemplateCardProps) {
   const [uploading, setUploading] = useState(false);
   const [deleting,  setDeleting]  = useState(false);
   const [confirmDel, setConfirmDel] = useState(false);
@@ -118,6 +147,13 @@ function TemplateCard({ docType, template, onUploaded, onDeleted }: TemplateCard
 
         {/* Actions */}
         <div className="flex items-center gap-2 shrink-0">
+          {hasModel && (
+            <ModelDownloadButton
+              modelKey={docType}
+              label="Modèle Word"
+              title="Télécharger le modèle Word Camusat à compléter puis importer"
+            />
+          )}
           {template?.template_url && (
             <a
               href={template.template_url}
@@ -203,7 +239,7 @@ function TemplateCard({ docType, template, onUploaded, onDeleted }: TemplateCard
 
 // ─── Cachet de l'entreprise (PDF, apposé automatiquement sur les documents) ──
 
-function StampCard() {
+function StampCard({ hasModel }: { hasModel?: boolean }) {
   const [stamp,    setStamp]    = useState<AttestationStamp | null>(null);
   const [loading,  setLoading]  = useState(true);
   const [saving,   setSaving]   = useState(false);
@@ -297,6 +333,13 @@ function StampCard() {
               {deleting ? <ImSpinner2 className="animate-spin" size={14} /> : <Trash2 size={14} />}
             </button>
           )}
+          {hasModel && (
+            <ModelDownloadButton
+              modelKey="CACHET"
+              label="Cachet PNG"
+              title="Télécharger le cachet Camusat (PNG transparent)"
+            />
+          )}
           <button
             onClick={() => fileInputRef.current?.click()}
             disabled={saving}
@@ -387,17 +430,20 @@ function PlaceholdersGuide({ placeholders }: { placeholders: TemplatePlaceholder
 export default function AttestationTemplatesPanel() {
   const [templates,    setTemplates]    = useState<AttestationTemplate[]>([]);
   const [placeholders, setPlaceholders] = useState<TemplatePlaceholder[]>([]);
+  const [availableModels, setAvailableModels] = useState<string[]>([]);
   const [loading,      setLoading]      = useState(true);
 
   useEffect(() => {
     const load = async () => {
       try {
-        const [tpls, phs] = await Promise.all([
+        const [tpls, phs, models] = await Promise.all([
           templateService.getAll(),
           templateService.getPlaceholders(),
+          attestationModelService.available().catch(() => [] as string[]),
         ]);
         setTemplates(tpls);
         setPlaceholders(phs);
+        setAvailableModels(models);
       } catch {
         toast.error("Erreur chargement des templates");
       } finally {
@@ -433,7 +479,7 @@ export default function AttestationTemplatesPanel() {
     <div className="space-y-4">
       {/* Cachet de l'entreprise */}
       <div className="rounded-2xl border border-gray-200 overflow-hidden">
-        <StampCard />
+        <StampCard hasModel={availableModels.includes("CACHET")} />
       </div>
 
       {/* Guide variables */}
@@ -441,7 +487,16 @@ export default function AttestationTemplatesPanel() {
 
       {/* Modèles de documents */}
       <div className="space-y-3">
-        <h3 className="text-sm font-semibold text-gray-700 px-1">Modèles de documents</h3>
+        <div className="flex items-center justify-between gap-3 px-1">
+          <h3 className="text-sm font-semibold text-gray-700">Modèles de documents</h3>
+          {availableModels.length > 0 && (
+            <ModelDownloadButton
+              modelKey="ALL"
+              label="Tout télécharger (.zip)"
+              title="Tous les modèles Word Camusat et le cachet"
+            />
+          )}
+        </div>
         {DOC_TYPES.map(dt => (
           <TemplateCard
             key={dt}
@@ -449,6 +504,7 @@ export default function AttestationTemplatesPanel() {
             template={templateByType(dt)}
             onUploaded={handleUploaded}
             onDeleted={handleDeleted}
+            hasModel={availableModels.includes(dt)}
           />
         ))}
       </div>
