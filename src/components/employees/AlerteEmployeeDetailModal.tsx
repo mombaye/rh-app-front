@@ -7,13 +7,15 @@ import type { AlertePeriodeEssai } from "@/services/employeeService";
 import type { Employee } from "@/types/employee";
 import type { CareerEventType } from "@/services/employeeService";
 import ContractChangeModal from "./ContractChangeModal";
+import { COUNTRY } from "@/config/features";
 
 /** Mutation proposée par défaut selon l'échéance (modifiable dans le formulaire) */
 const RENEW_EVENT: Record<AlertePeriodeEssai["type_alerte"], CareerEventType> = {
   FIN_CDD:       "RENOUVELLEMENT_CDD",
   FIN_STAGE:     "RENOUVELLEMENT_STAGE",
-  FIN_INTERIM:   "CHANGEMENT_CONTRAT",
-  PERIODE_ESSAI: "CHANGEMENT_CONTRAT",
+  // eRH Burkina : renouvellement intérim et confirmation de la période d'essai dédiés
+  FIN_INTERIM:   COUNTRY.code === "BF" ? "RENOUVELLEMENT_INTERIM" : "CHANGEMENT_CONTRAT",
+  PERIODE_ESSAI: COUNTRY.code === "BF" ? "CONFIRMATION_ESSAI"     : "CHANGEMENT_CONTRAT",
 };
 
 function fmtDate(iso: string | null | undefined): string {
@@ -238,7 +240,9 @@ export default function AlerteEmployeeDetailModal({ alerte, onClose, onRenewed }
               className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-camublue-900 text-white text-sm font-semibold hover:bg-camublue-800 transition shadow-sm disabled:opacity-50"
             >
               <RefreshCw size={15} />
-              Renouveler le contrat
+              {RENEW_EVENT[alerte.type_alerte] === "CONFIRMATION_ESSAI"
+                ? "Confirmer la période d'essai"
+                : "Renouveler le contrat"}
             </button>
             <button
               onClick={onClose}

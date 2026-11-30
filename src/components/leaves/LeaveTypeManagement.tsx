@@ -15,6 +15,7 @@ const EMPTY_FORM = {
   label:                      "",
   is_paid:                    true,
   requires_justification:     false,
+  justification_text:         false,
   justification_grace_days:   "7",
   monthly_accrual:            "0",
   max_days_per_request:       "0",
@@ -79,6 +80,7 @@ export default function LeaveTypeManagement({ triggerNew = 0 }: { triggerNew?: n
       label:                    t.label,
       is_paid:                  t.is_paid,
       requires_justification:     t.requires_justification,
+      justification_text:         t.justification_text ?? false,
       justification_grace_days:   String(t.justification_grace_days ?? 7),
       monthly_accrual:            t.monthly_accrual ?? "0",
       max_days_per_request:       String(t.max_days_per_request ?? 0),
@@ -109,6 +111,9 @@ export default function LeaveTypeManagement({ triggerNew = 0 }: { triggerNew?: n
       if (name === "deducts_from_balance" && checked && !f.is_paid) next.is_paid = true;
       // Payé ou déduit du solde → ce n'est plus une disponibilité
       if ((name === "is_paid" || name === "deducts_from_balance") && checked) next.suspends_accrual = false;
+      // Justificatif écrit et document à joindre s'excluent
+      if (name === "justification_text" && checked) next.requires_justification = false;
+      if (name === "requires_justification" && checked) next.justification_text = false;
       return next;
     });
     setFormError(null);
@@ -146,6 +151,7 @@ export default function LeaveTypeManagement({ triggerNew = 0 }: { triggerNew?: n
         label:                    form.label.trim(),
         is_paid:                  form.is_paid,
         requires_justification:     form.requires_justification,
+        justification_text:         form.justification_text,
         justification_grace_days:   parseInt(form.justification_grace_days) || 7,
         monthly_accrual:            parseFloat(form.monthly_accrual) || 0,
         max_days_per_request:       parseInt(form.max_days_per_request) || 0,
@@ -264,6 +270,11 @@ export default function LeaveTypeManagement({ triggerNew = 0 }: { triggerNew?: n
                       {t.requires_justification && (
                         <span className="text-[10px] font-semibold text-amber-700 bg-amber-50 border border-amber-100 px-1.5 py-0.5 rounded-full">
                           Justif.
+                        </span>
+                      )}
+                      {t.justification_text && (
+                        <span className="text-[10px] font-semibold text-amber-700 bg-amber-50 border border-amber-100 px-1.5 py-0.5 rounded-full">
+                          Justif. écrit
                         </span>
                       )}
                     </div>
@@ -436,6 +447,15 @@ export default function LeaveTypeManagement({ triggerNew = 0 }: { triggerNew?: n
                       className="w-4 h-4 rounded accent-camublue-900"
                     />
                     <span className="text-sm text-gray-700 font-medium">Justificatif requis après le congé</span>
+                  </label>
+                  <label className="flex items-center gap-2.5 cursor-pointer">
+                    <input type="checkbox" name="justification_text" checked={form.justification_text} onChange={handleChange}
+                      className="w-4 h-4 rounded accent-camublue-900"
+                    />
+                    <div>
+                      <span className="text-sm text-gray-700 font-medium">Justificatif écrit dans la demande</span>
+                      <p className="text-xs text-gray-400 mt-0.5">Congés évènements : l'employé décrit l'évènement et sa date (mariage, naissance, décès…) au lieu de joindre un document.</p>
+                    </div>
                   </label>
                   {form.requires_justification && (
                     <div className="ml-6 pt-1">

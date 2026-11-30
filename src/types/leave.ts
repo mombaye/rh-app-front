@@ -12,6 +12,7 @@ export interface LeaveType {
   is_paid:                   boolean;
   requires_justification:    boolean;
   justification_after_leave: boolean;  // true = demandé après le congé (mariage, baptême…), false = obligatoire avant soumission (médical)
+  justification_text?: boolean;        // justificatif saisi en texte dans la demande (congés évènements)
   justification_grace_days:  number;   // délai (jours) pour fournir le justificatif après le congé
   color:                     string;
   monthly_accrual:           string;

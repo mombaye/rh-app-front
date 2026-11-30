@@ -9,19 +9,59 @@ import {
   CareerEventType,
 } from "@/services/employeeService";
 import toast from "react-hot-toast";
+import { COUNTRY } from "@/config/features";
 
-const EVENT_TYPE_OPTIONS: { value: CareerEventType; label: string; group?: string }[] = [
+const IS_BF = COUNTRY.code === "BF";
+
+const EVENT_TYPE_OPTIONS: { value: CareerEventType; label: string; group?: string; bfOnly?: boolean }[] = [
   // ── Changements de contrat ───────────────────────────────────────────────────
+  { value: "CONFIRMATION_ESSAI",  label: "Confirmation période d'essai", group: "Contrat", bfOnly: true },
   { value: "TITULARISATION",      label: "Titularisation (CDD → CDI)",   group: "Contrat" },
   { value: "RENOUVELLEMENT_CDD",  label: "Renouvellement CDD",           group: "Contrat" },
   { value: "RENOUVELLEMENT_STAGE",label: "Renouvellement stage",         group: "Contrat" },
+  { value: "RENOUVELLEMENT_INTERIM", label: "Renouvellement intérim",    group: "Contrat", bfOnly: true },
   { value: "STAGE_VERS_INTERIM",  label: "Changement Stage → Intérim",  group: "Contrat" },
+  { value: "STAGE_VERS_CDD",      label: "Changement Stage → CDD",      group: "Contrat", bfOnly: true },
+  { value: "STAGE_VERS_CDI",      label: "Changement Stage → CDI",      group: "Contrat", bfOnly: true },
+  { value: "INTERIM_VERS_CDI",    label: "Changement Intérim → CDI",    group: "Contrat", bfOnly: true },
   { value: "CHANGEMENT_CONTRAT",  label: "Autre changement de contrat",  group: "Contrat" },
   // ── Mobilité interne ─────────────────────────────────────────────────────────
   { value: "PROMOTION",           label: "Promotion / Avancement",       group: "Mobilité" },
   { value: "CHANGEMENT_SERVICE",  label: "Transfert de service",         group: "Mobilité" },
   { value: "AUTRE",               label: "Autre mutation",               group: "Autre"    },
 ];
+
+/** Mutations réservées à un contrat de départ (proposées seulement pour ce contrat) */
+const SOURCE_CONTRACT: Partial<Record<CareerEventType, string>> = {
+  CONFIRMATION_ESSAI:     "CDI",
+  TITULARISATION:         "CDD",
+  RENOUVELLEMENT_CDD:     "CDD",
+  RENOUVELLEMENT_STAGE:   "STAGE",
+  RENOUVELLEMENT_INTERIM: "INTERIM",
+  STAGE_VERS_INTERIM:     "STAGE",
+  STAGE_VERS_CDD:         "STAGE",
+  STAGE_VERS_CDI:         "STAGE",
+  INTERIM_VERS_CDI:       "INTERIM",
+};
+
+/** Contrat obtenu après la mutation */
+const TARGET_CONTRACT: Partial<Record<CareerEventType, string>> = {
+  CONFIRMATION_ESSAI: "CDI", TITULARISATION: "CDI", RENOUVELLEMENT_INTERIM: "INTERIM",
+  STAGE_VERS_INTERIM: "INTERIM", STAGE_VERS_CDD: "CDD", STAGE_VERS_CDI: "CDI", INTERIM_VERS_CDI: "CDI",
+};
+
+/** Date de fin de contrat obligatoire pour ces mutations */
+const END_DATE_REQUIRED = new Set<CareerEventType>(["RENOUVELLEMENT_INTERIM", "STAGE_VERS_CDD"]);
+
+function eventOptions(contract: string | null | undefined) {
+  const c = (contract ?? "").toUpperCase();
+  return EVENT_TYPE_OPTIONS.filter(o => {
+    if (o.bfOnly && !IS_BF) return false;
+    // Au Burkina, on ne propose que les mutations qui partent du contrat actuel
+    const src = SOURCE_CONTRACT[o.value];
+    return !(IS_BF && c && src && src !== c);
+  });
+}
 
 const CONTRACT_TYPES = [
   { value: "CDI",    label: "CDI" },
@@ -35,6 +75,11 @@ const FIELDS_BY_EVENT: Record<CareerEventType, string[]> = {
   RENOUVELLEMENT_CDD:  ["date_fin_cdd", "date_embauche"],
   RENOUVELLEMENT_STAGE:["date_fin_cdd", "date_embauche"],
   STAGE_VERS_INTERIM:  ["matricule", "type_contrat", "date_embauche", "date_fin_cdd"],
+  STAGE_VERS_CDD:      ["matricule", "date_embauche", "date_fin_cdd", "fonction", "categorie"],
+  STAGE_VERS_CDI:      ["matricule", "date_embauche", "date_fin_periode_essai", "fonction", "categorie"],
+  INTERIM_VERS_CDI:    ["matricule", "date_embauche", "date_fin_periode_essai", "fonction", "categorie"],
+  RENOUVELLEMENT_INTERIM: ["date_fin_cdd"],
+  CONFIRMATION_ESSAI:  [],
   CHANGEMENT_CONTRAT:  ["type_contrat", "date_embauche", "date_fin_cdd", "date_fin_periode_essai"],
   PROMOTION:           ["fonction", "categorie", "service", "manager", "business_line"],
   CHANGEMENT_SERVICE:  ["service", "manager", "projet", "business_line", "localisation"],
@@ -48,7 +93,7 @@ const FIELD_LABELS: Record<string, string> = {
   matricule:              "Nouveau matricule",
   type_contrat:           "Type de contrat",
   date_embauche:          "Date d'embauche",
-  date_fin_cdd:           "Date de fin CDD",
+  date_fin_cdd:           "Date de fin de contrat",
   date_fin_periode_essai: "Fin période d'essai",
   fonction:               "Fonction / Poste",
   categorie:              "Catégorie",
@@ -71,6 +116,7 @@ interface Props {
 }
 
 export default function ContractChangeModal({ open, employee, onClose, onSuccess, initialEventType }: Props) {
+  const options = eventOptions(employee?.type_contrat);
   const [eventType, setEventType] = useState<CareerEventType>("TITULARISATION");
   const [eventDate, setEventDate] = useState(() => new Date().toISOString().slice(0, 10));
   const [description, setDescription] = useState("");
@@ -83,19 +129,19 @@ export default function ContractChangeModal({ open, employee, onClose, onSuccess
   // 3. Le contrat actuel de l'employé si l'event ne permet pas de le changer
   const effectiveContractType =
     fields["type_contrat"] ||
-    (eventType === "TITULARISATION" ? "CDI" : null) ||
+    TARGET_CONTRACT[eventType] ||
     (!(FIELDS_BY_EVENT[eventType] ?? []).includes("type_contrat")
       ? (employee?.type_contrat ?? null)
       : null);
 
   const visibleFields = (FIELDS_BY_EVENT[eventType] ?? []).filter(
-    (f) => !(
-      f === "date_fin_cdd" &&
-      (effectiveContractType === "CDI" || effectiveContractType === "INTERIM") &&
-      // Exception : STAGE_VERS_INTERIM doit afficher la date de fin (durée du contrat intérim)
-      eventType !== "STAGE_VERS_INTERIM"
-    )
+    (f) =>
+      // Un CDI n'a pas de date de fin ; l'intérim garde la sienne (renouvellement, durée du contrat)
+      !(f === "date_fin_cdd" && effectiveContractType === "CDI") &&
+      // eRH Burkina : la période d'essai ne concerne que le CDI
+      !(IS_BF && f === "date_fin_periode_essai" && effectiveContractType && effectiveContractType !== "CDI")
   );
+  const endDateMissing = END_DATE_REQUIRED.has(eventType) && !fields["date_fin_cdd"];
 
   const handleTypeChange = (type: CareerEventType) => {
     setEventType(type);
@@ -106,6 +152,8 @@ export default function ContractChangeModal({ open, employee, onClose, onSuccess
       if (val) prefill[f] = typeof val === "string" ? val : String(val);
     }
     if (type === "TITULARISATION")    prefill["type_contrat"] = "CDI";
+    // Nouvelle date de fin à saisir pour un renouvellement intérim ou un passage en CDD
+    if (END_DATE_REQUIRED.has(type)) delete prefill["date_fin_cdd"];
     if (type === "STAGE_VERS_INTERIM") prefill["type_contrat"] = "INTERIM";
     // Renouvellement stage : on conserve STAGE, on efface la date de fin pour resaisir
     if (type === "RENOUVELLEMENT_STAGE") {
@@ -115,12 +163,16 @@ export default function ContractChangeModal({ open, employee, onClose, onSuccess
     setFields(prefill);
   };
 
-  // Ouverture avec un type présélectionné : on préremplit le formulaire comme si l'utilisateur l'avait choisi
+  // Ouverture : type présélectionné (Alertes RH) ou première mutation possible pour ce contrat,
+  // préremplie comme si l'utilisateur l'avait choisie
   useEffect(() => {
-    if (open && employee && initialEventType) {
-      handleTypeChange(initialEventType);
-      setDescription("");
-    }
+    if (!open || !employee) return;
+    const allowed = options.map(o => o.value);
+    const first = initialEventType && allowed.includes(initialEventType)
+      ? initialEventType
+      : allowed.includes(eventType) ? eventType : allowed[0];
+    if (first) handleTypeChange(first);
+    setDescription("");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open, employee?.id, initialEventType]);
 
@@ -130,6 +182,7 @@ export default function ContractChangeModal({ open, employee, onClose, onSuccess
   const handleSubmit = async () => {
     if (!employee) return;
     if (!eventDate) { toast.error("La date d'effet est requise"); return; }
+    if (endDateMissing) { toast.error("La date de fin de contrat est requise"); return; }
     setLoading(true);
     try {
       const payload: ContractChangePayload = {
@@ -208,7 +261,7 @@ export default function ContractChangeModal({ open, employee, onClose, onSuccess
                     onChange={e => handleTypeChange(e.target.value as CareerEventType)}
                     className="w-full border border-slate-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-camublue-900/30 bg-white"
                   >
-                    {EVENT_TYPE_OPTIONS.map(o => (
+                    {options.map(o => (
                       <option key={o.value} value={o.value}>{o.label}</option>
                     ))}
                   </select>
@@ -231,6 +284,7 @@ export default function ContractChangeModal({ open, employee, onClose, onSuccess
                     <div key={field}>
                       <label className="block text-xs text-slate-500 mb-1 font-medium">
                         {FIELD_LABELS[field] ?? field}
+                        {field === "date_fin_cdd" && END_DATE_REQUIRED.has(eventType) && " *"}
                       </label>
                       {field === "type_contrat" ? (
                         <select
@@ -274,6 +328,36 @@ export default function ContractChangeModal({ open, employee, onClose, onSuccess
                   <span>
                     Ce changement de contrat basculera automatiquement cet employé
                     de la <strong>liste intérimaires</strong> vers la <strong>liste interne</strong>.
+                  </span>
+                </div>
+              )}
+
+              {/* Notice Intérim → CDI */}
+              {eventType === "INTERIM_VERS_CDI" && (
+                <div className="flex items-start gap-2 bg-indigo-50 border border-indigo-200 rounded-lg px-3 py-2.5 text-xs text-indigo-700">
+                  <FaInfoCircle className="shrink-0 mt-0.5 text-indigo-400" size={12} />
+                  <span>
+                    L'intérimaire passe en <strong>CDI</strong> et bascule de la <strong>liste intérimaires</strong>{" "}
+                    vers la <strong>liste interne</strong>. Renseignez la fin de la période d'essai le cas échéant.
+                  </span>
+                </div>
+              )}
+
+              {/* Notice Confirmation période d'essai */}
+              {eventType === "CONFIRMATION_ESSAI" && (
+                <div className="flex items-start gap-2 bg-emerald-50 border border-emerald-200 rounded-lg px-3 py-2.5 text-xs text-emerald-700">
+                  <FaInfoCircle className="shrink-0 mt-0.5 text-emerald-400" size={12} />
+                  <span>
+                    La période d'essai
+                    {(employee.date_fin_periode_essai_2 || employee.date_fin_periode_essai) && (
+                      <> (fin prévue le{" "}
+                        <strong>
+                          {new Date(String(employee.date_fin_periode_essai_2 || employee.date_fin_periode_essai) + "T00:00:00")
+                            .toLocaleDateString("fr-FR")}
+                        </strong>)
+                      </>
+                    )}{" "}
+                    est confirmée : l'employé reste en <strong>CDI</strong> et l'alerte de fin d'essai disparaît.
                   </span>
                 </div>
               )}
@@ -325,7 +409,7 @@ export default function ContractChangeModal({ open, employee, onClose, onSuccess
               </button>
               <button
                 onClick={handleSubmit}
-                disabled={loading || !eventDate}
+                disabled={loading || !eventDate || endDateMissing}
                 className="flex items-center gap-2 px-5 py-2 rounded-lg bg-camublue-900 hover:bg-camublue-800 text-white text-sm font-medium transition-colors disabled:opacity-50"
               >
                 {loading

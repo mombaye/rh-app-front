@@ -241,6 +241,8 @@ function LeaveFormModal({ mode, initial, leaveTypes, employeeId, balances, onClo
   // Justificatif : distinguer "obligatoire maintenant" vs "après le congé"
   const needsDocNow   = (selectedType?.requires_justification ?? false) && !(selectedType?.justification_after_leave ?? false);
   const needsDocLater = (selectedType?.requires_justification ?? false) && (selectedType?.justification_after_leave ?? false);
+  // Justificatif écrit (congés évènements) : saisi en texte dans le motif au lieu d'un document
+  const textJustif    = !!selectedType?.justification_text;
 
   // Délai de prévenance
   const noticeDays    = selectedType?.notice_days_required ?? 0;
@@ -340,6 +342,10 @@ function LeaveFormModal({ mode, initial, leaveTypes, employeeId, balances, onClo
       return;
     }
 
+    if (mode === "create" && textJustif && !(form.motif ?? "").trim()) {
+      setFormError("Le justificatif est obligatoire : précisez l'évènement et sa date.");
+      return;
+    }
     // Justificatif obligatoire (congé maladie uniquement)
     if (needsDocNow && !optDocFile) {
       setFormError("Un justificatif est obligatoire pour ce type de congé. Veuillez joindre le document avant de soumettre.");
@@ -673,8 +679,25 @@ function LeaveFormModal({ mode, initial, leaveTypes, employeeId, balances, onClo
             )}
           </AnimatePresence>
 
+          {/* Justificatif écrit (congés évènements) */}
+          {mode === "create" && textJustif && (
+            <div>
+              <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                Justificatif <span className="text-red-500">*</span>
+              </label>
+              <textarea
+                value={form.motif ?? ""}
+                onChange={(e) => setForm(f => ({ ...f, motif: e.target.value }))}
+                rows={3}
+                maxLength={1000}
+                placeholder="Précisez l'évènement et sa date (ex. : mariage de mon frère le 12/12/2026, naissance, décès…)"
+                className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#003c71]/30 resize-none"
+              />
+            </div>
+          )}
+
           {/* Justificatif */}
-          {mode === "create" && (
+          {mode === "create" && !textJustif && (
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-1.5">
                 Justificatif{" "}
@@ -751,7 +774,7 @@ function LeaveFormModal({ mode, initial, leaveTypes, employeeId, balances, onClo
             </button>
             <button
               onClick={handleSave}
-              disabled={saving || checkingDays || !!balanceShortfall || exceedsMax || belowMin || (needsDocNow && !optDocFile) || noticeViolated}
+              disabled={saving || checkingDays || !!balanceShortfall || exceedsMax || belowMin || (needsDocNow && !optDocFile) || noticeViolated || (mode === "create" && textJustif && !(form.motif ?? "").trim())}
               className="flex-[2] px-4 py-2.5 rounded-xl bg-[#003c71] text-white text-sm hover:bg-[#003c71]/90 transition flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed font-semibold shadow-sm"
             >
               {(saving || checkingDays) && <Loader2 size={15} className="animate-spin" />}

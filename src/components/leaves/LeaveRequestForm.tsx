@@ -90,6 +90,8 @@ export default function LeaveRequestForm({ onClose, onSuccess, contractType = "I
   // Justificatif optionnel sélectionné dès l'étape 1
   const [optDocFile,  setOptDocFile]  = useState<File | null>(null);
   const optFileRef = useRef<HTMLInputElement>(null);
+  // Justificatif écrit (congés évènements) : saisi en texte au lieu d'un document
+  const [justifText,  setJustifText]  = useState("");
 
   // Load leave types
   useEffect(() => {
@@ -257,6 +259,7 @@ export default function LeaveRequestForm({ onClose, onSuccess, contractType = "I
   // Justificatif demandé APRÈS le congé (mariage, baptême…)
   const needsDocLater  = (selectedType?.requires_justification ?? false) && (selectedType?.justification_after_leave ?? false);
   const needsDoc       = needsDocNow;
+  const textJustif     = !!selectedType?.justification_text;
 
   // Délai de prévenance : start_date doit être >= aujourd'hui + notice_days_required
   const noticeDays     = selectedType?.notice_days_required ?? 0;
@@ -312,7 +315,7 @@ export default function LeaveRequestForm({ onClose, onSuccess, contractType = "I
         start_date:     form.start_date,
         end_date:       form.end_date,
         days:           parseFloat(form.days),
-        motif:          "",
+        motif:          textJustif ? justifText.trim() : "",
         skipped_validator_ids: skipped,
       });
 
@@ -899,6 +902,21 @@ export default function LeaveRequestForm({ onClose, onSuccess, contractType = "I
           </AnimatePresence>
 
           {/* ── Justificatif ── */}
+          {textJustif ? (
+          <div>
+            <label className="block text-xs font-semibold text-gray-500 uppercase mb-1.5">
+              Justificatif <span className="text-red-500">*</span>
+            </label>
+            <textarea
+              value={justifText}
+              onChange={(e) => setJustifText(e.target.value)}
+              rows={3}
+              maxLength={1000}
+              placeholder="Précisez l'évènement et sa date (ex. : mariage de mon frère le 12/12/2026, naissance, décès…)"
+              className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-camublue-900/30 resize-none"
+            />
+          </div>
+          ) : (
           <div>
             <label className="block text-xs font-semibold text-gray-500 uppercase mb-1.5">
               Justificatif{" "}
@@ -962,6 +980,7 @@ export default function LeaveRequestForm({ onClose, onSuccess, contractType = "I
               onChange={(e) => { setOptDocFile(e.target.files?.[0] ?? null); }}
             />
           </div>
+          )}
 
           <div className="flex gap-3 pt-2">
             <button onClick={onClose}
@@ -970,7 +989,8 @@ export default function LeaveRequestForm({ onClose, onSuccess, contractType = "I
             </button>
             <button onClick={handleSubmit} disabled={
                 loading || isLoadingTypes ||
-                !!(needsDoc && !optDocFile) ||
+                !!(needsDoc && !optDocFile && !textJustif) ||
+                (textJustif && !justifText.trim()) ||
                 !!noticeViolated ||
                 !!(form.days && selectedType?.deducts_from_balance && !selectedType.is_special_leave && balance !== null && Number(form.days) > (balance?.remaining ?? 0)) ||
                 !!(form.days && selectedType && selectedType.max_days_per_request > 0 && Number(form.days) > selectedType.max_days_per_request) ||
