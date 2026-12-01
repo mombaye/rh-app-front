@@ -392,8 +392,9 @@ function DocumentPreview({ doc, stampOverlay }: DocumentPreviewProps) {
 
   if (!preview) return null;
 
-  const stampFileUrl = stampOverlay?.stamp?.file_url ?? null;
-  const isStampPdf = stampFileUrl && /\.pdf(\?|$)/i.test(stampFileUrl);
+  // Image du cachet servie par l'API (data URI) ; l'URL /media/ reste un repli.
+  const stampSrc   = stampOverlay?.stamp?.image ?? stampOverlay?.stamp?.file_url ?? null;
+  const isStampPdf = !stampOverlay?.stamp?.image && !!stampSrc && /\.pdf(\?|$)/i.test(stampSrc);
 
   return (
     <div
@@ -409,7 +410,7 @@ function DocumentPreview({ doc, stampOverlay }: DocumentPreviewProps) {
       />
 
       {/* ── Cachet draggable ── */}
-      {stampOverlay?.stamp?.file_url && (
+      {stampOverlay && stampSrc && (
         <div
           style={{
             position: "absolute",
@@ -428,17 +429,17 @@ function DocumentPreview({ doc, stampOverlay }: DocumentPreviewProps) {
           {isStampPdf ? (
             <div style={{ position: "relative" }}>
               <object
-                data={`${stampOverlay.stamp.file_url}#toolbar=0&navpanes=0&scrollbar=0&view=FitH`}
+                data={`${stampSrc}#toolbar=0&navpanes=0&scrollbar=0&view=FitH`}
                 type="application/pdf"
                 style={{ display: "block", width: "100%", aspectRatio: "1 / 1", border: "none", overflow: "hidden" }}
               >
-                <img src={stampOverlay.stamp.file_url} alt="Cachet" draggable={false} style={{ display: "block", width: "100%" }} />
+                <img src={stampSrc} alt="Cachet" draggable={false} style={{ display: "block", width: "100%" }} />
               </object>
               <div style={{ position: "absolute", inset: 0, cursor: "inherit" }} />
             </div>
           ) : (
             <img
-              src={stampOverlay.stamp.file_url}
+              src={stampSrc}
               alt="Cachet"
               draggable={false}
               style={{ display: "block", width: "100%", pointerEvents: "none" }}

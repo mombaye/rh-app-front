@@ -230,6 +230,8 @@ export const attestationSignatureService = {
 export interface AttestationStamp {
   id:          number;
   file_url:    string | null;
+  /** Cachet en data URI PNG/JPEG (aperçu fiable, indépendant de /media/) */
+  image?:      string | null;
   pos_x:       number;
   pos_y:       number;
   width:       number;

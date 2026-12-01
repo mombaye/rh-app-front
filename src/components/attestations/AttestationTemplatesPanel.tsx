@@ -314,10 +314,9 @@ function StampCard({ hasModel, hasSignedModel }: { hasModel?: boolean; hasSigned
         <div className="flex flex-wrap items-center gap-2 ml-auto">
           {stamp && (
             <a
-              href={stamp.file_url ?? "#"}
-              target="_blank"
-              rel="noreferrer"
-              title="Voir le cachet"
+              href={stamp.image ?? stamp.file_url ?? "#"}
+              {...(stamp.image ? { download: "Cachet Camusat.png" } : { target: "_blank", rel: "noreferrer" })}
+              title="Télécharger le cachet importé"
               className="p-2 rounded-lg bg-white border border-gray-200 hover:bg-gray-50 text-gray-500 hover:text-gray-700 transition"
             >
               <Download size={14} />
