@@ -1,6 +1,6 @@
 // Affichage commun des pages « Équipe de service » (employé, manager, RH) :
-// on indique seulement qu'un collègue est / part en congé et à partir de quand.
-// Pas de date de retour, pas de type ni de motif. Le solde de congé n'est affiché
+// on indique qu'un collègue est / part en congé, avec la date de début et la date de fin.
+// Pas de type ni de motif. Le solde de congé n'est affiché
 // que pour les managers et la RH (prop « remaining »).
 import { motion } from "framer-motion";
 import { Briefcase, Building2, Calendar, Clock, Hash, Users, X } from "lucide-react";
@@ -49,7 +49,26 @@ export function isOngoing(leave: LeaveRequest | undefined): boolean {
 }
 
 export function leaveText(leave: LeaveRequest): string {
-  return isOngoing(leave) ? `En congé depuis le ${fmtDate(leave.start_date)}` : `Part en congé le ${fmtDate(leave.start_date)}`;
+  const period = `du ${fmtDate(leave.start_date)} au ${fmtDate(leave.end_date)}`;
+  return isOngoing(leave) ? `En congé ${period}` : `Part en congé ${period}`;
+}
+
+/** Début et fin du congé, mis en évidence dans le détail d'un collègue. */
+function LeaveDates({ leave }: { leave: LeaveRequest }) {
+  const ongoing = isOngoing(leave);
+  const tone = ongoing ? "bg-orange-50 border-orange-100 text-orange-700" : "bg-sky-50 border-sky-100 text-sky-700";
+  return (
+    <div className={`grid grid-cols-2 gap-3 rounded-xl border px-4 py-3 ${tone}`}>
+      {[["Début du congé", leave.start_date], ["Fin du congé", leave.end_date]].map(([label, d]) => (
+        <div key={label}>
+          <p className="text-[11px] uppercase tracking-wide font-semibold opacity-80">{label}</p>
+          <p className="text-sm font-bold text-gray-800 flex items-center gap-1.5 mt-0.5">
+            <Calendar size={13} className="opacity-70" />{fmtDate(d)}
+          </p>
+        </div>
+      ))}
+    </div>
+  );
 }
 
 function initials(name: string) {
@@ -108,7 +127,7 @@ export function MemberCard({ member, leave, index, onClick, remaining }: {
       </div>
       <div className="flex-1 min-w-0">
         <p className="font-semibold text-gray-800 text-sm truncate">{member.full_name}</p>
-        {leave && <p className="text-[11px] text-gray-500 truncate">{leaveText(leave)}</p>}
+        {leave && <p className="text-[11px] text-gray-500">{leaveText(leave)}</p>}
       </div>
       <div className="flex flex-col items-end gap-1 shrink-0">
         {remaining !== undefined && <BalancePill remaining={remaining} />}
@@ -149,6 +168,7 @@ export function MemberDetailModal({ member, leave, onClose, remaining }: {
         </div>
 
         <div className="p-5 space-y-3">
+          {leave && <LeaveDates leave={leave} />}
           {remaining !== undefined && (
             <div className="flex items-center justify-between bg-[#003c71]/5 border border-[#003c71]/10 rounded-xl px-4 py-3">
               <span className="text-sm text-gray-600">Solde de congé restant</span>
