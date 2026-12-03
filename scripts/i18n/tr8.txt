@@ -1,0 +1,87 @@
+4000|event
+4001|— Administration
+4002|— None
+4003|— None (root department)
+4004|— None
+4005|— OT after
+4006|— Level
+4007|— No department
+4008|— Break
+4009|— HR
+4010|— No department
+4011|— Select a leave type —
+4012|— Select —
+4013|— automatically applied to all generated documents
+4014|— no balance has been modified yet. Check the results below then click
+4015|— no allowance will be paid for this period.
+4016|— no allowance will be paid.
+4017|— click or drag over the days to fill
+4018|— determined by the org tree
+4019|— leave empty for direct approval (1 level)
+4020|— deducted from your balance
+4021|— without balance deduction
+4022|— if the period spans two sheets, both are taken.
+4023|— overall rate:
+4024|— validators chosen by HR
+4025|— {0} validator(s) unticked, the rest of the workflow validates
+4026|• The column
+4027|• The search is insensitive to accents and case.
+4028|• The system automatically detects the columns (LAST NAME, FIRST NAME, EMPLOYEE ID, BALANCE, DURATION…).
+4029|• Do not modify the first row (headers).
+4030|• Period:
+4031|• Only the EMPLOYEE ID field is required.
+4032|• If the EMPLOYEE ID is new → a new employee is created.
+4033|• If the EMPLOYEE ID already exists → the employee is updated.
+4034|• All other fields can be left empty.
+4035|• detected:
+4036|• errors:
+4037|← Change email
+4038|← Change type
+4039|← Previous
+4040|← Back
+4041|↩ Revoked
+4042|⏳ Pending requests
+4043|⏳ My pending requests
+4044|● Position modified — will be applied on validation
+4045|⚠ Bank / RIB missing from your file — provide them to HR.
+4046|⚠ Expiring
+4047|⚠️ No validator configured for this employee. Contact the HR department.
+4048|⚠️ This work period exceeds 8h/day (
+4049|⚠️ Exceeds 8h
+4050|⚠️ Exceeds the legal maximum of
+4051|⚠️ Exit time before entry
+4052|⚠️ The start date must be before the end date.
+4053|⚠️ If you have already synchronized, balances in the database will not be affected — only the display will be replaced.
+4054|⚠️ {0} urgent alert{1}{2}
+4055|✅ Report recorded! 📌 Reference: **#{0}** 📂 Category: {1} The HR team has been notified and will contact you soon.
+4056|✈ Send the request
+4057|✓ Approve
+4058|✓ Compensated
+4059|✓ Saved
+4060|✓ Days to return:
+4061|✓ Done
+4062|✓ Validate (HR)
+4063|✓ Validated
+4064|✓ {0} payslip(s) sent successfully!
+4065|✗ Not compensated
+4066|✗ Reject
+4067|✗ Rejected
+4068|❌ Error while saving. Try again or contact HR directly.
+4069|❓ How to cancel a request
+4070|❓ How to request leave
+4071|❓ How to validate a request
+4072|🎌 Public holiday —
+4073|🏥 Medical supporting document
+4074|👤 Add an employee
+4075|👥 My team's requests
+4082|📂 Migration guide
+4083|📄 Payslip
+4084|📅 My leave balance
+4085|📊 Leave statistics
+4086|📋 Contact HR
+4087|📋 Platform guide
+4088|📎 Submit & attach supporting document
+4089|📤 Send the request
+4090|📤 Submit the request
+4092|🚨 Open the report
+4093|🚨 Report a problem

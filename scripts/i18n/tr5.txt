@@ -1,0 +1,499 @@
+2500|Managers level — validated directly by the CEO
+2501|Last name *
+2502|Last name / First name
+2503|Name:
+2504|Approx. name
+2505|Full name
+2506|Manager's full name
+2507|Username
+2508|Username or Email
+2509|Username, Email, Password, role
+2510|Last name
+2511|Maiden name
+2512|Employee name…
+2513|Extraction name…
+2514|Bank name
+2515|Beneficiary name
+2516|Spouse's name
+2517|Context name
+2518|Department name
+2519|Public holiday name
+2520|Template name (e.g. Monthly HR extraction)
+2521|Employee name
+2522|Name and code required.
+2523|Exact name
+2524|Name or employee ID
+2525|Name, employee ID, department...
+2526|Name, employee ID, department…
+2527|Name, employee ID, team…
+2528|Name, employee ID…
+2529|Mother's first/last name
+2530|Number of children
+2531|Number of children (max 7)
+2532|Unassigned
+2533|Not defined
+2534|Not started
+2535|Cannot be sent
+2536|Not sent
+2537|Unjustified
+2538|Unjustified (insufficient document)
+2539|Unjustified — supporting document not provided
+2540|Unjustified
+2541|Unpaid
+2542|No clock-in
+2543|Unrecognized
+2544|Not provided
+2545|No ❌
+2546|Normal
+2547|Normal
+2548|Note:
+2549|Resolution note
+2550|Service memo
+2551|Explanatory note
+2552|Notes
+2553|Notes (optional)
+2554|HR notes
+2555|Sanction notification
+2556|Thank you for completing this questionnaire and we wish you all the best!
+2557|New
+2558|New project code
+2559|New project code for {0}, e.g. TSOR0001
+2560|New code, e.g. TSOR0300
+2561|New context
+2562|New file
+2563|New disciplinary file
+2564|New department
+2565|New employee ID
+2566|New password
+2567|New password sent to {0} {1}
+2568|New position, new company…
+2569|New report
+2570|New balance
+2571|New type
+2572|New leave type
+2573|New this month
+2574|New import
+2575|New Business Line
+2576|New campaign
+2577|New request
+2578|New certificate request
+2579|New leave request
+2580|New mission request
+2581|New exit request
+2582|New request submitted ✓
+2583|New period
+2584|New entry period
+2585|November
+2586|Night 22H-08H
+2587|Account number
+2588|Passport number
+2589|Licence number
+2590|ID number
+2591|Social Security No.
+2592|YES ✓
+2593|Subject
+2594|Mission subject
+2595|Family obligations
+2596|Required *
+2597|Required?
+2598|October
+2599|Sheet
+2600|Detected sheets
+2601|« Days Off » option (D)
+2602|Mission order
+2603|Irrevocable bank domiciliation order — CDD
+2604|Irrevocable bank domiciliation order — CDI
+2605|Org chart
+2606|Organization
+2607|Yes ✅
+2608|Open
+2609|Open
+2610|Working days (Mon–Sat) · Business days (Mon–Fri) · Calendar days
+2611|Working days — Mon–Sat
+2612|Opens the contract transfer (same form as « Manage »)
+2613|Open the camera or a QR code reader and scan.
+2614|Open
+2615|Open in a new tab
+2616|Open in a tab
+2617|Open the PDF
+2618|Open the full PDF in a new tab
+2619|Business days — Mon–Fri
+2621|PDF generated!
+2622|PDF regenerated successfully
+2623|PDF downloaded!
+2624|PDF downloaded successfully!
+2625|PDF, JPEG, PNG — max 5 MB
+2626|Chairman / CEO / Director
+2627|Page
+2628|Page {0}
+2629|By Business Line
+2630|Default: the employee's email. You can replace it if needed.
+2631|Career path
+2632|Parents
+2633|Leaves {0}
+2634|Share the information
+2635|Share your experience, your suggestions…
+2636|No e-mail for: {0}
+2637|No email
+2638|No department
+2639|No rate for this department
+2640|Move to the internal list with a new numeric employee ID and a CDI / CDD / Internship contract.
+2641|Passport
+2642|Safety Passport
+2643|CAMUSAT Safety Passport
+2644|Safety Passport —
+2645|Safety Passport — QR Code
+2646|Passport not found or not available.
+2647|Switch to light mode
+2648|Switch to dark mode
+2649|Break
+2650|Break (min)
+2651|Break (minutes)
+2652|Paid
+2653|Paid
+2654|Paid to be Taken
+2655|Allows this user to also access the employee space (leaves, payslips, attendance) with the same credentials.
+2656|Customize your attendance report
+2657|Custom
+2658|Maybe
+2659|Maybe 🤔
+2660|Photo
+2661|Photo saved
+2662|Photo embedded in the passport!
+2663|Brush:
+2664|ID document
+2665|ID document:
+2666|On-call cap
+2667|Capped (calculation:
+2668|Capped at {0} (calculation: {1})
+2669|Shift planning — drag and drop to edit
+2670|Schedule
+2671|Shift Schedule
+2672|Full schedule
+2673|Shift Schedule
+2674|Schedule updated
+2675|Schedule replaced successfully!
+2676|Oldest
+2677|Most recent
+2678|Several BLs: the employee enters the project codes of all their BLs
+2679|HS & On-call Attendance
+2680|Attendance today
+2681|Replacement's attendance
+2682|Attendance
+2683|Normal Attendance
+2684|Shift Attendance
+2685|Today's attendance
+2686|Areas for improvement
+2687|Positive points
+2688|One-off
+2689|Employee Portal
+2690|Scope:
+2691|Ask any HR question · Real-time data from the platform
+2692|Ask your question… (e.g. my leave balance)
+2693|Stamp position saved!
+2694|Has a passport?
+2695|Has a driving licence?
+2696|Position
+2697|Position / job title
+2698|Position:
+2699|For each employee, the positions held with their period (from … to …), one line per position.
+2700|For each employee, their contract history (CDD, renewals, CDI…) line by line, and the period of each contract.
+2701|To contact HR: 📧 Send an e-mail to your HR manager 🎫 Or create a ticket via the **Report** tab Our team will reply as soon as possible.
+2702|For large files (300+ pages), it may take several minutes.
+2703|To edit, set a new period after the current end date.
+2704|To reprocess this request, the employee must submit a new request.
+2705|To secure your HR account, please set a new password.
+2706|Percentage = project code days / working days excluding leaves (weekends and public holidays excluded, unless they carry a project). The total is the sum of the employee's percentages. BLs marked « 100% by default » (BL5, NOPE) are counted at 100%.
+2707|Percentage of each project code and total per employee
+2708|Why did you decide to leave the CAMUSAT Group?
+2709|First login
+2710|First login: change your password
+2711|Book an appointment
+2712|Taken
+2713|Taken before the platform
+2714|Appointment booking — open on Tuesdays
+2715|Management issues
+2716|Next appointment
+2717|Near
+2718|Procedure / Policy
+2719|Professional
+2720|Progress
+2721|Project
+2722|Project (CECO) of each employee, day by day
+2723|Project (auto)
+2724|Project (auto, attendance)
+2725|Project / Department
+2726|Project/Dept.
+2727|Project/Department
+2728|Projects / Departments
+2729|Promotion
+2730|Promotion / Advancement
+2731|Specify the event and its date (e.g.: my brother's wedding on 12/12/2026, birth, death…)
+2732|Specify the reason for the exit...
+2733|Specify the other reasons…
+2734|Specify if necessary...
+2735|Specify your choice if necessary...
+2736|Previous
+2737|First name
+2738|Father's first name
+2739|Travel preparation
+2740|Prepare the template
+2741|Presence — Week
+2742|Present
+2743|PowerPoint presentation
+2744|Present
+2745|Present only
+2746|Present · Absent · Late per day
+2747|PDF preview
+2748|Preview
+2749|Ready to sync.
+2750|Father — First name
+2751|Father — Phone
+2752|Scope
+2753|Period
+2754|Period:
+2755|Period: from {0} to {1}{2}
+2756|Period: {0}
+2757|Active period
+2758|Active period until
+2759|Active period — context
+2760|Period closed: read-only.
+2761|Period closed.
+2762|Period created as a draft.
+2763|Trial period
+2764|Export period
+2765|Entry period
+2766|Validity period
+2767|Period edited.
+2768|Period set back to draft.
+2769|Period deleted
+2770|Period deleted.
+2771|Trial periods, CDDs, internships & temps: deadlines in the next 30 days and delays (negative days, e.g. -2d)
+2772|Saved periods
+2773|QR Codes (
+2774|Generated QR Codes
+2775|QR code to download the Android app
+2776|QR codes in a 3-per-row grid
+2777|EXIT QUESTIONNAIRE
+2778|What would you like to do?
+2779|What type of problem would you like to report? Your request will be forwarded to the HR team.
+2780|Questionnaire analyzed: {0} sections, {1} questions
+2781|Questionnaire completed
+2782|Exit questionnaire
+2783|Questionnaire sent to {0} {1}
+2784|Exit questionnaire
+2785|Exit questionnaires
+2786|Exit questionnaires
+2787|Quota reached
+2788|Quota reached (≥ 100%)
+2789|LATE ·
+2790|LATE · {0}
+2791|HR:
+2792|RIB (French format)
+2793|RIB:
+2794|Refresh
+2795|Reason for leaving
+2796|Ramadan
+2797|Fill-rate report
+2798|Global report: for each employee, each project code with its percentage and total
+2799|Cannot generate report
+2800|Regenerating…
+2801|Regenerate the preview
+2802|Regenerate the PDF
+2803|Reload the balances from the database
+2804|Search (employee ID / email)…
+2805|Search (name, employee ID, email)...
+2806|Search employee, type, department…
+2807|Search employee, type…
+2808|Search by employee ID or name…
+2809|Search by employee ID, name, department…
+2810|Search by name or employee ID…
+2811|Search by name, employee ID or email…
+2812|Search by name, employee ID or reason…
+2813|Search by name, employee ID, destination, subject…
+2814|Search by name, employee ID, department, job title...
+2815|Search by name, employee ID, department, reason…
+2816|Search by name, employee ID, department...
+2817|Search by name, employee ID, department…
+2818|Search by name, employee ID, type…
+2819|Search by last name, first name or employee ID...
+2820|Search by last name, first name or employee ID…
+2821|Search by last name, first name, employee ID or department...
+2822|Search by name, title…
+2823|Search by name…
+2824|Search for a code…
+2825|Search for a document...
+2826|Search for a document…
+2827|Search for an employee
+2828|Search for an employee or a comment…
+2829|Search for an employee by name or employee ID…
+2830|Search for an employee, a department…
+2831|Search for an employee...
+2832|Search for an employee…
+2833|Search for a manager
+2834|Search for a manager…
+2835|Search for a user...
+2836|Search…
+2837|Recognized
+2838|Career change
+2839|Recruitment
+2840|Recreate the document with the current data
+2841|Redo the certificate from the current data (name, position, dates)
+2842|Refuse
+2843|Refuse the request
+2844|Refused
+2845|Refused
+2846|Refused
+2847|Regenerate the certificate
+2848|HR rejection
+2849|Rejected
+2850|Reject
+2851|Reject (HR)
+2852|Reject (enter a reason)
+2853|Reject this request from HR validation
+2854|Reject the request
+2855|Reject the request?
+2856|Reject the mission
+2857|Rejected
+2858|Rejected on {0}
+2859|Rejected by
+2860|Rejected
+2861|Rejected
+2862|Rejected
+2863|Reminder
+2864|Reminder sent to {0} manager(s)
+2865|Manager reminder
+2866|Send a reminder
+2867|Remind about the request
+2868|Remind the manager
+2869|Remind the managers
+2870|Relationship with the hierarchy
+2871|Relationships
+2872|Attendance report
+2873|Reset all QR codes to zero (regenerable)
+2874|Report blockers, anomalies and difficulties
+2875|Replacement in progress…
+2876|Replace
+2877|Replace the hire date with the reinstatement date
+2878|Replace the current content?
+2879|Replace the document
+2880|Replace the schedule (
+2881|Replace the entries already saved with those from the file
+2882|Replace anyway
+2883|Replaced by
+2884|Replacement
+2885|Replacement for
+2886|Filled automatically (attendance, leaves, exits)
+2887|Fill the empty days
+2888|Fill the empty days of this row
+2889|Fill the empty and automatic days with a project
+2890|Fill the empty days · {0}
+2891|Average fill rate
+2892|Fill rate {0}: {1}
+2893|Fill in the form below
+2894|Fill in all the fields
+2895|Fill in all the fields.
+2896|Appointment cancelled.
+2897|Medical appointment
+2898|Appointment booked successfully!
+2899|Bank appointment
+2900|Police appointment
+2901|Renew the contract
+2902|CDD renewal
+2903|Temp renewal
+2904|Internship renewal
+2905|Enter the degrees and education levels obtained. A photocopy of the degrees must be attached.
+2906|Enter the sanction information.
+2907|Return:
+2908|Return on
+2909|Resend
+2910|Resend the code
+2911|Resend the code ({0}s)
+2912|Resend a payslip
+2913|Resend a payslip
+2914|Resend an existing payslip
+2915|Resend a payslip to an employee
+2916|Resend {0} payslip{1}
+2917|Set back to draft
+2918|Set back to draft? The period will no longer be visible to editors.
+2919|Collapse
+2920|Year Carry-over
+2921|Year carry-over
+2922|Carry-over of balances from one year to the next
+2923|Carry-over done: {0} balances updated
+2924|Carry-over in progress…
+2925|Carry-over complete ✓
+2926|Carried over
+2927|Rest
+2928|Return to studies
+2929|Required only for employees in a sub-department (e.g. BACK OFFICE, NOC). Employees directly under a root department (e.g. IT Support) only need the N+1.
+2930|Main managers
+2931|HSE Manager
+2932|Department head
+2933|Managers not found or ambiguous (not assigned)
+2934|Remaining
+2935|{0} day(s) left to fill in
+2936|Return
+2937|Returned
+2938|Late
+2939|Late (min)
+2940|Late after
+2941|Delays
+2942|Remove
+2943|Remove from {0}
+2944|Remove the Director
+2945|Remove the choice made for this employee (they follow their department / the org chart again)
+2946|Remove the filter
+2947|Remove {0} {1} from {2}
+2948|Remove {0} {1} from {2}? Their record will no longer have a Business Line.
+2949|Back
+2950|Back to attendance
+2951|Back to HR space
+2952|Back to the assistant
+2953|Go back to the default template? The imported template will be deleted.
+2954|Back to the entry grid
+2955|Revokes
+2956|Nothing is saved before your confirmation.
+2957|Reopen
+2958|Reopen entry for editors?
+2959|Internal regulations
+2960|General rules
+2961|Reactivate
+2962|Summary
+2963|Summary by month
+2964|Retrieving the hierarchy…
+2965|Recurring
+2966|Recurring every year
+2967|Retry
+2968|Ref. #
+2969|Reference:
+2970|Region / site
+2971|Resetting…
+2972|Reset
+2973|Reset the password
+2974|Reset the zoom
+2975|Reset filters
+2976|Reset all
+2977|Reset: {0} PDF(s) and {1} photo(s) deleted.
+2978|Reinstatement
+2979|Reinstate
+2980|Reinstate the employee
+2981|Reinstate the employee
+2982|Remuneration
+2983|Remuneration & benefits
+2984|Reopen
+2985|Payslip distribution by month
+2986|Distribution by gender
+2987|Distribution by status
+2988|Distribution by leave type
+2989|Answered on
+2990|Answer
+2991|Reply to the explanations
+2992|Answered on
+2993|Form answers
+2994|Reprimand
+2995|Repeat the password
+2996|Resolved
+2997|Resolved by
+2998|Resolved
+2999|Result

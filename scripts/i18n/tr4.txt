@@ -1,0 +1,498 @@
+2000|Unable to set the Director.
+2001|Unable to start the sending
+2002|Unable to read the selected file
+2003|Unable to read the selected file.
+2004|Unable to read the file. Check the format.
+2005|Unable to update the cell.
+2006|Unable to update the date.
+2007|Unable to regenerate the leave certificate.
+2008|Unable to retrieve your approved leaves.
+2009|Unable to retrieve your requests. Try again later.
+2010|Unable to retrieve your balance for now. Try again later or contact HR.
+2011|Cannot revoke a past leave
+2012|Unable to delete this department.
+2013|Unable to download the leave certificate.
+2014|Print the QR codes
+2015|Inactive
+2016|Inactive
+2017|Incomplete
+2018|Incomplete
+2019|Incomplete (counted as present)
+2020|Incomplete only
+2021|Infirmary
+2022|Infirmary — open on Tuesdays only
+2023|Bank information
+2024|Additional information
+2025|Contract information
+2026|Personal information & ID documents
+2027|Initializing the sending…
+2028|Dissatisfied
+2029|Employee Interface
+2030|Manager Interface
+2031|HR Interface
+2032|Internal
+2033|Internal
+2034|Internal — Leaves
+2035|Interrupt the leave currently in progress
+2036|Mission title / destination
+2037|Not found
+2038|Not found in database
+2039|Temp
+2040|Temp → CDI
+2041|Temp worker
+2042|Temp worker → Internal
+2043|Temp worker → Temp worker
+2044|Temp workers
+2045|Temp workers — Leaves
+2046|DD/MM/YYYY or YYYY-MM-DD
+2047|DD/MM/YYYY or YYYY-MM-DD — required if CONTRACT = CDD
+2048|January
+2049|I do not have access to your employee file to show your balance. Check that your account is linked to a file in the platform.
+2050|I couldn't find a precise answer to your question. Here is what I can do: • Rephrase your question • Choose a suggestion below • Create a ticket to contact HR directly
+2051|I'm redirecting you to the report form. Click the **Report** tab or I'll open it for you.
+2053|Thursday
+2054|Attach a document...
+2055|Day
+2056|Day 08H – 16H
+2057|Leave days
+2058|Public holiday
+2059|Public holiday added.
+2060|Public holiday updated.
+2061|Public holiday deleted.
+2062|Daily
+2063|Daily · {0}
+2064|Days
+2065|Days absent
+2066|Days earned
+2067|Approved days
+2068|Appr. days
+2069|On-call days
+2070|Days covered
+2071|Leave days
+2072|Remaining leave days
+2073|Mission days
+2074|Days late
+2075|Public holidays
+2076|Public holidays this month
+2077|Incomplete days
+2078|Days not in service
+2079|Days taken
+2080|Days present
+2081|Days resumed
+2082|Remaining days
+2083|Days returned
+2084|Days late
+2085|Recurring days (
+2086|Specific days
+2087|Total approved days
+2088|Jul
+2089|July
+2090|June
+2091|Pending proof
+2092|Proof validated
+2093|Proof validated (Y/N)
+2094|Proof to validate
+2095|Written proof
+2096|Supporting document
+2097|PDF supporting document
+2098|Supporting document uploaded — awaiting HR validation
+2099|Supporting document uploaded — HR will validate it.
+2100|Supporting document sent successfully!
+2101|Supporting document sent ✓
+2102|Supporting document provided
+2103|Supporting document not found or not yet uploaded for this request.
+2104|Supporting document not found for this request.
+2105|Supporting document missing — the employee must provide the document before approval
+2106|Supporting document not yet provided
+2107|Supporting document not submitted
+2108|Supporting document required
+2109|Supporting document required
+2110|Supporting document required after the leave
+2111|Supporting document required after returning from leave
+2112|Supporting document required before
+2113|Supporting document required —
+2114|Supporting document required — click to upload
+2115|Supporting document submitted — awaiting HR validation
+2116|Supporting document submitted — validation pending
+2117|Supporting document validated by HR
+2118|Supporting document validated by HR ✓
+2119|Supporting document validated ✓
+2120|Supporting document validated.
+2121|Supporting document to provide after the leave
+2122|Proof written in the request
+2123|Supporting documents
+2124|Justification
+2125|Justification approved.
+2126|Justification sent to the HR department.
+2127|Justification rejected.
+2128|Justifications
+2129|Absence justifications
+2130|Justify an absence
+2131|KB · Click to change
+2132|KB — click to change
+2133|Adding employees is reserved for the HR department.
+2134|Cancelling will return the leave days to the employee's balance. This action is irreversible.
+2135|The mobile app
+2136|The email could not be sent. Pass these credentials to the employee by another means.
+2137|The employee will have to change their password at first login.
+2138|The employee must submit a supporting document from their personal space.
+2139|The employee is urgently recalled. The remaining days from the recall date will be automatically returned to their balance.
+2140|The employee is urgently recalled. The remaining days from the recall date will be returned to their balance.
+2141|The employee has no email!
+2142|The employee has not yet answered the questionnaire.
+2143|The employee will no longer be able to log in to the platform. A message will tell them their account is deactivated.
+2144|The employee can submit a new request for
+2145|The employee will be able to log in to the platform again with their usual credentials.
+2146|The employee joins the internal list with a new employee ID and a CDI / CDD / Internship contract.
+2147|The employee stays in the
+2148|The return time must be after the exit time.
+2149|The return time must be after the departure time.
+2150|The temp worker moves to
+2151|The campaign will be activated immediately and the others will be deactivated.
+2152|Was the workload realistic?
+2153|The effective date is required
+2154|The hire date is required.
+2155|The start date must be before the end date.
+2156|The start date is required.
+2157|The CDD end date is required.
+2158|The contract end date is required
+2159|The end date must be after the start date.
+2160|The end date must be later than or equal to the start date.
+2161|The end date must be later than the start date.
+2162|The end date must be equal to or later than the start date.
+2163|The end date is required.
+2164|The request
+2165|The request has already been approved by the N+1
+2166|The request is invalid. Check the dates and the selected leave type.
+2167|The request goes through the manager before being approved — without an HR step. Disabled = goes straight to HR validation.
+2168|Your subsidiary's management
+2169|Your subsidiary's management?
+2170|The exit duration cannot exceed {0}h00.
+2171|The actual duration must be positive.
+2172|The maximum allowed duration is
+2173|The maximum allowed duration is 3h00. Please correct the return time.
+2174|The hierarchy is the
+2175|The Migration page is reserved for the HR department.
+2176|Online appointment booking at the infirmary will be available very soon.
+2177|The trial period
+2178|The selected period contains no working day.
+2179|The selected period contains only public holidays. Please choose other dates.
+2180|Leave empty to detect automatically from the name entered.
+2181|Leave empty to remove the zone.
+2182|Starting the sending…
+2183|Start the carry-over
+2184|Did the CAMUSAT Group help you achieve your career plan?
+2185|The PDF cannot be displayed here.
+2186|The QR will open the PDF passport of
+2187|Team Planning is not yet configured by HR.
+2188|The stamp must be a PDF or PNG file.
+2189|The field "{0}" is required.
+2190|The code and label are required.
+2191|The account
+2192|The leave has been validated by HR. Your closure approves it definitively and issues the
+2193|The folder does not exist on the NAS
+2194|The file must contain the columns:
+2195|The file will be downloaded automatically
+2196|The supporting document is required: specify the event and its date.
+2197|The password must contain at least 6 characters.
+2198|The password is required at creation.
+2199|The rejection reason is required.
+2200|The revocation reason is required.
+2201|The reason is required.
+2202|The context name is required.
+2203|The new employee ID is required.
+2204|The preset
+2205|The program will analyze the .docx file and generate the form dynamically
+2206|Saturday is counted
+2207|The HR department has been notified and will send you the requested payslips.
+2208|Was the support to perform your duties sufficient?
+2209|The intern will be switched to the
+2210|Group support (Technical, R&D, Purchasing, HR…)
+2211|Group support (Technical, R&D, Purchasing, HR…)?
+2212|The title is required
+2213|The title is required.
+2214|The contract type is required
+2215|The ID type is required
+2216|File reading failed{0}
+2217|Reading the file…
+2218|The last 3 months are directly accessible.
+2219|Show them
+2220|Other departments
+2221|Other departments?
+2222|Fields marked
+2223|Customers
+2224|Customers?
+2225|The sheet's codes matching the period are taken, along with each employee's zone.
+2226|Your team colleagues
+2227|Your team colleagues?
+2228|The recipients will receive an individual email containing their permanent access code.
+2229|Data loaded from
+2230|The employee's data (record, contract, history) will be kept. Only the user access will be revoked. A new account can be recreated later.
+2231|Files are loaded from the NAS
+2232|Employees with an existing account are not affected.
+2233|Employees in orange are already in another department.
+2234|Existing employees (same employee ID) will be updated. New employee IDs will create new profiles.
+2235|The original Excel files are not modified.
+2236|Suppliers
+2237|Suppliers?
+2238|Recurring public holidays (↺) apply automatically every year on the same month/day. For Islamic holidays with variable dates (Korite, Tabaski…), disable "Recurring" and create one entry per year.
+2239|Working days in the period count as days actually worked and are shown as "Remote work" in attendance. The leave balance does not change.
+2240|Were the assigned missions in line with what you hoped for?
+2241|Changes to {0} are not saved. Continue?
+2242|The passwords do not match.
+2243|Were the means to perform your duties sufficient?
+2244|Were the objectives clear and did you know what was expected of you?
+2245|The qualities and skills required…
+2246|Existing schedule entries, Business Lines and project codes are kept: the import only adds and updates.
+2247|Entries already made are kept.
+2248|Subcontractors
+2249|Subcontractors?
+2250|Selected ones (in green) appear at the top
+2251|Editors of a BL see and fill in the attendance of all its agents, and only those.
+2252|Uppercase letter
+2253|Label
+2254|Label (optional)
+2255|Label (optional)
+2256|Label of the new Business Line
+2257|Dismissal of a staff representative
+2258|Disciplinary dismissal
+2259|Dismissal of staff representative
+2260|Invalid or expired link.
+2261|Place of birth
+2262|Place of birth (City, Country)
+2263|Place of birth:
+2264|Line
+2265|Lines:
+2266|Lines read from the file
+2267|Lines per page:
+2268|Limited to
+2269|Line manager
+2270|Agent list updated — entries already made are kept
+2271|Filtered list ({0})
+2272|List the essential qualities...
+2273|Location
+2274|Monday
+2275|Legend:
+2276|The employee will not be deleted from the database. Their status will change to
+2277|MANAGER N+1
+2278|ON-CALL AMOUNT
+2279|TOTAL AMOUNT (OT+On-call)
+2280|AMOUNT TO RECEIVE
+2281|ON-CALL AMOUNTS
+2282|Sickness
+2283|Manager
+2284|Manager (
+2285|Manager: {0}
+2286|Manager N+1
+2287|Manager N+1 (direct superior)
+2288|Manager N+1:
+2289|Manager N+2
+2290|Manager N+2 (sub-department only)
+2291|Manager N+2:
+2292|Manager N1/N2
+2293|Level 1 Manager
+2294|Level 2 Manager
+2295|Level {0} Manager
+2296|Direct manager N+1
+2297|Manager defined in the hierarchy
+2298|Managers
+2299|Level 1 Managers
+2300|Level 2 Managers
+2301|Missing
+2302|Missing
+2303|Lack of career opportunities
+2304|Lack of recognition
+2305|Tuesday
+2307|Married
+2308|Unjustified marking cancelled ✓
+2309|Mark as resolved
+2310|Mark the exit
+2311|Mark resolved
+2312|Marked by
+2313|March
+2314|Male
+2315|Hide
+2316|Hide the history
+2317|Hide employees
+2318|Hidden
+2319|Morning 08H-16H
+2320|Employee ID
+2321|Employee ID: {0}
+2322|HR employee ID
+2323|Current employee ID
+2324|Hire employee ID
+2325|Employee's employee ID
+2326|Employee ID not found or server error.
+2327|Employee ID · Status · Contract · Gender
+2328|Employee IDs absent from the application (ignored)
+2329|Employee IDs in the file absent from the application: {0}
+2330|Poor
+2331|Max:
+2332|Max days / request
+2333|Members
+2334|Department members
+2335|Department members · who is on leave
+2336|Department members · leave balance · who is on leave
+2337|Monthly
+2338|Monthly · {0}
+2339|Menu
+2340|Thank you for your patience.
+2341|Thank you for your feedback!
+2342|Thank you for your collaboration and commitment at Camusat. We wish you all the best in your future projects.
+2343|Thank you for your answer!
+2344|Wednesday
+2345|My Payslips
+2346|My Payslips
+2347|My Leaves
+2348|My Files
+2349|My HR Files
+2350|My Missions
+2351|My Attendance
+2352|My approvals
+2353|My requests
+2354|My latest requests
+2355|My features
+2356|My saved templates
+2357|My appointments
+2358|My reports
+2359|My balances
+2360|Message (optional)
+2361|Update the file information.
+2362|End the contract
+2363|Update
+2364|Update the form
+2365|Update employee IDs
+2366|Balance Migration
+2367|Migration applied successfully.
+2368|Leave balance migration
+2369|Migration in progress…
+2370|Migration successful — {0} employee(s) updated.
+2371|Migration {0}
+2372|Updated
+2373|Employee ID update
+2374|Updating...
+2375|Updating…
+2376|Disciplinary suspension of 1 to 3 days
+2377|Disciplinary suspension of 4 to 8 days
+2378|Suspension — 1 to 3 days
+2379|Suspension — 4 to 8 days
+2380|Mission
+2381|Mission: {0} · {1}
+2382|Mission approved
+2383|Mission approved!
+2384|Mission rejected
+2385|Mission rejected.
+2386|Mission ended for {0} {1}
+2387|Missions
+2388|Miss
+2389|MB — click to change
+2390|Mobility
+2391|Light mode
+2392|Dark mode
+2393|Camusat certificate templates.zip
+2394|Cannot modify
+2395|Edit
+2396|Edit the employee
+2397|Edit the date
+2398|Edit the request
+2399|Edit request #
+2400|Edit the period
+2401|Edit the zone of {0} {1}
+2402|Edit the account
+2403|Edit the context
+2404|Edit the file
+2405|Edit the department
+2406|Edit the public holiday
+2407|Edit the attendance
+2408|Edit the type
+2409|Edit the dates
+2410|Edit the information
+2411|Edit →
+2412|Edit your request information
+2413|Edit the employee IDs directly or import an Excel file.
+2414|Modified by
+2415|Template
+2416|Word template
+2417|Word template (.docx) with the fields
+2418|Word template for the leave certificate
+2419|Certificate template
+2420|Leave certificate template
+2421|Template imported: it will be used for upcoming certificates.
+2422|Default template
+2423|Default template (Camusat Burkina Faso)
+2424|Default template restored.
+2425|Template used
+2426|Template « {0} » saved
+2427|Templates
+2428|Document templates
+2429|Less than 50%
+2430|Month
+2431|Current Month
+2432|Most recent month
+2433|My File
+2434|My validation tree
+2435|My account
+2436|My space
+2437|My employee space
+2438|My team
+2439|My department team
+2440|Total Amount
+2441|On-call amt.
+2442|Amounts, rates and caps per department
+2443|Password
+2444|Current password
+2445|Password changed successfully!
+2446|Password updated!
+2447|Forgot password
+2448|Forgot password?
+2449|Temporary password
+2450|Password reset for {0} {1}
+2451|Password reset — email not sent
+2452|Password reset.
+2453|Reason
+2454|Reason (optional)
+2455|Reason (optional)
+2456|Reason *
+2457|Reason:
+2458|Reason for the request…
+2459|Reason for the exit
+2460|Reason for refusal
+2461|Reason for rejection
+2462|Reason for revocation
+2463|Exit reason
+2464|Reason for the refusal
+2465|Reason for the rejection
+2466|Reason for the rejection (optional)
+2467|Reason for the rejection *
+2468|Exit reason
+2469|Reasons
+2470|Reasons for leaving
+2471|Reasons for the sanction
+2472|Reasons for leaving
+2473|Reasons for your departure
+2474|Selected reasons
+2475|Avg. hours/employee
+2476|Average
+2477|Average (≥ 50%)
+2478|Contract transfer
+2479|Transfer recorded — {0}
+2480|Mother — First & Last name
+2481|Mother — Phone
+2482|N+1 detected automatically
+2483|N+1 and N+2 must both approve
+2484|N+1 and N+2 must both approve — for sub-departments only
+2485|Birth of the Prophet (variable date)
+2486|Nationality
+2487|No. of delays
+2488|No. of days Z
+2489|Does not validate this request — tick to reinstate
+2490|Does not validate this employee's leaves
+2491|Does not validate — click to add
+2492|Lvl 1
+2493|Lvl 2
+2494|Lvl 3
+2495|Lvl 4+
+2496|Level
+2497|Level 1
+2498|Level 2
+2499|Level:

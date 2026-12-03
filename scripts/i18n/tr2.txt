@@ -1,0 +1,499 @@
+1000|Create a user access
+1001|Create an account
+1002|Create a department
+1003|Create a report
+1004|Create a BL, its project codes, and attach employees to it
+1005|Create a request
+1006|Create a period
+1007|Create or select a Business Line.
+1008|Create a BL, add its project codes, then the employees concerned.
+1009|Create your first leave request
+1010|Create your first mission request
+1011|Create your first exit request
+1012|Created
+1013|Created
+1014|Created as a draft: you review the attendance, then give the go-ahead.
+1015|Created on
+1016|Created
+1017|Total
+1018|Single
+1019|DAYS OFF
+1021|In {0} day(s)
+1022|In {0} day{1}, your access will be deactivated.
+1023|Date
+1024|Return date & time *
+1025|Exit date & time *
+1026|Date: {0}
+1027|Date: {0} — click to edit
+1028|Auth. date
+1029|Effective date *
+1030|Hire date
+1031|Hire date (internal)
+1032|Hire date — period
+1033|Expiry date
+1034|Request date
+1035|Start date
+1036|Leave start date
+1037|Issue date
+1038|Departure date:
+1039|End date
+1040|CDD end date
+1041|CDD end date
+1042|Leave end date
+1043|Contract end date
+1044|Internship end date
+1045|End date limited to
+1046|Exit date
+1047|Date of birth
+1048|Effective recall date
+1049|Recognition date
+1050|Return date
+1051|Return-to-work date
+1052|Retirement date
+1053|Reinstatement date
+1054|Exit date
+1055|Start date
+1056|Request date
+1057|Explanation request date
+1058|Start date
+1059|Start date (≥)
+1060|Hire date
+1061|Hire date:
+1062|Date and name required.
+1063|End date
+1064|End date (≤)
+1065|CDD end date
+1066|Trial period end date
+1067|Trial period 1 end date
+1068|Trial period 2 end date
+1069|Submission deadline:
+1070|Date of birth
+1071|Date of birth:
+1072|Notification date
+1073|Expected retirement date
+1074|Reply receipt date
+1075|Exit date
+1076|Date too soon — this leave type requires
+1077|Date too soon — this type requires
+1078|N+1 validation date
+1079|N+2 validation date
+1080|Date to justify
+1081|Days Off
+1082|December
+1083|Satisfaction level — tick only one box per line
+1084|Delta
+1085|Request
+1086|Request #
+1087|Request cancelled
+1088|Request cancelled.
+1089|Request approved!
+1090|Request approved ✓
+1091|Request approved.
+1092|Request auto-approved successfully!
+1093|Related request
+1094|Request created (#{0}) but the supporting document could not be sent: {1} You can resend it from your leave area.
+1095|Request created on
+1096|Early leave request submitted to HR.
+1097|Certificate request
+1098|Request for explanations
+1099|Leave request
+1100|Leave request starting on
+1101|Mission request
+1102|Mission request sent!
+1103|Exit request
+1104|Exit request submitted — your N+1 manager will be notified.
+1105|{0} request rejected.
+1106|{0} request forwarded to the manager.
+1107|Request sent!
+1108|Request sent! HR will process your request shortly.
+1109|Request sent successfully.
+1110|Request edited ✓
+1111|Request edited.
+1112|Request rejected
+1113|Request rejected — the employee has been notified.
+1114|Request rejected
+1115|Request rejected by HR ✓
+1116|Request rejected by HR
+1117|Request rejected.
+1118|Request submitted
+1119|Request submitted successfully
+1120|Request submitted successfully!
+1121|Request deleted ✓
+1122|Request deleted.
+1123|Request processed on
+1124|Request validated by HR ✓
+1125|Request earlier payslips
+1126|Requests
+1127|Certificate Requests
+1128|Certificate Requests
+1129|Requests with potentially insufficient balance
+1130|Certificate requests
+1131|Leave requests
+1132|Leave-of-absence requests: long-term unpaid absence. The leave balance stays frozen throughout the period: nothing is deducted and no leave is earned on these days.
+1133|Mission requests
+1134|Exit requests
+1135|Pending requests
+1136|Requests pending approval
+1137|Requests pending validation
+1138|Pending requests and history of your direct reports
+1139|Ongoing requests
+1140|Requests submitted directly to HR. Remote work days count as days actually worked, like on site (balance unchanged).
+1141|Request an official document — generated and sent by email by HR
+1142|Since
+1143|Last: {0}
+1144|Last year
+1145|Values have been modified. Click on
+1146|Description
+1147|Description (optional)
+1148|Description *
+1149|Description / subtitle (optional)
+1150|Optional description...
+1151|Recipients
+1152|Destination
+1153|Difficulty
+1154|Sunday
+1155|Degree / Education level
+1156|Degrees
+1157|Director (CEO)
+1158|Chief Executive Officer
+1159|Director set — validation workflows have been updated.
+1160|Director removed.
+1161|General Management
+1162|Disciplinary
+1163|Leave of absence
+1164|Leave of absence · balance frozen
+1165|Available
+1166|Available
+1167|Miscellaneous
+1168|Divorced
+1169|Document
+1170|HR Document
+1171|Word document
+1172|Word document generated automatically when the CEO closes a request.
+1173|Document enabled
+1174|Document added.
+1175|Confidential document — {0} — {1} — Page {2}/{3}
+1176|Requested document
+1177|Document uploaded — to be validated
+1178|Attached document
+1179|Document hidden
+1180|Document submitted
+1181|Document deleted
+1182|Document deleted.
+1183|Document uploaded successfully
+1184|Document validated and sent to the employee!
+1185|Document validated — PDF sent to the employee!
+1186|Documents
+1187|HR Documents
+1188|Documents in my file
+1189|Company documents
+1190|Disciplinary documents
+1191|Received documents
+1192|Must be numeric
+1193|Salary domiciliation - CDD.docx
+1194|Salary domiciliation - CDI.docx
+1195|Salary domiciliation — CDD
+1196|Salary domiciliation — CDI
+1197|Gives access to the management of employee passports
+1198|Give the go-ahead
+1199|Give the go-ahead? BL editors will be able to fill in the attendance for this period.
+1200|Give my feedback
+1201|Give your satisfaction level by ticking only one box. A comment column is available for each question.
+1202|Give this extraction a name.
+1203|Attendance data (proof)
+1204|Data saved — reloading from the database…
+1205|Attendance data
+1206|Data retrieved from your file
+1207|Data found — will be attached as proof
+1208|Folder
+1209|Active File
+1210|Closed File
+1211|Disciplinary file created.
+1212|Employee file not linked. Contact HR.
+1213|File updated.
+1214|Personal file not found.
+1215|Network folder · View records · Generate QR codes
+1216|File deleted.
+1217|Empty folder
+1218|Files (
+1219|Active files
+1220|Closed files
+1221|Personnel files
+1222|Processed files
+1223|Dual access — Employee Space
+1224|Double validation required
+1225|Double-click to edit · Drag to move
+1226|Double-click a card to edit the employee
+1227|Duration
+1228|Duration
+1229|Duration:
+1230|Calculated duration:
+1231|Duration descending
+1232|Actual duration:
+1233|Actual duration: {0}
+1234|Actual duration:
+1235|Insufficient duration: this leave type requires a minimum of
+1236|Insufficient duration — this leave requires a minimum of
+1237|Invalid duration
+1238|Legal duration:
+1239|Fixed legal duration:
+1240|Maximum duration:
+1241|Maximum duration exceeded: this leave type is limited to
+1242|Maximum duration exceeded — this leave is limited to
+1243|Minimum duration:
+1244|Legal minimum duration:
+1245|Start
+1246|Leave start
+1247|Leave start
+1248|Start of the month —
+1249|Dec
+1250|Dec.
+1251|December
+1252|Untick if this validator does not need to validate
+1253|Count
+1254|Day count
+1255|Count updated for "{0}"
+1256|Disconnect
+1257|Log out
+1258|Describe the reasons for the sanction…
+1259|Briefly describe the reason for your consultation…
+1260|Briefly describe the problem…
+1261|Describe what you liked least...
+1262|Describe what you liked most...
+1263|Describe this discussion...
+1264|Describe this discussion…
+1265|Describe the triggering event...
+1266|Describe the triggering event…
+1267|Describe the purpose of the mission…
+1268|Describe the ideal profile to replace you…
+1269|Describe the ideal profile...
+1270|Describe the negative aspects…
+1271|Describe the positive aspects…
+1272|Describe the skills and knowledge acquired…
+1273|Describe your professional achievements...
+1274|Describe your initial motivations...
+1275|Describe your initial motivations…
+1276|Describe your problem in a few words, I'll record it immediately:
+1277|Describe your problem…
+1278|Deduction
+1279|Deducted from leave balance
+1280|Set on mission
+1281|Set as remote work
+1282|Set this employee's zone
+1283|Set the Director
+1284|Set a remote work period
+1285|Define how days are counted for each leave type. This setting applies automatically to all requests.
+1286|Deadline:
+1287|Time granted: {0} day(s) after the end of the leave.
+1288|Submission deadline (days after end of leave)
+1289|Notice period:
+1290|Required notice period:
+1291|Issued by
+1292|Issued by
+1293|Issued at CEO closure{0}
+1294|Dep.
+1295|Departure
+1296|Leave departure
+1297|Departure ≥ 17:30
+1298|Department
+1299|Department / service
+1300|Department created — now select the members ✓
+1301|Department updated — employees' managers synchronized ✓
+1302|Department updated ✓
+1303|Parent department
+1304|Department deleted ✓
+1305|Departments
+1306|Academic trip
+1307|Expand
+1308|Upload the supporting document
+1309|Drop an .xlsx file here
+1310|Deactivate
+1311|Deactivate the account
+1312|Deactivate the account?
+1313|Deselect
+1314|Detail
+1315|Request details
+1316|Column details
+1317|Detail the problem encountered, the steps to reproduce it, the impact…
+1318|Detailed
+1319|Details
+1320|Leave details
+1321|Detection
+1322|Zoom out
+1323|Clear
+1324|Clear (back to automatic)
+1325|Clear the search
+1326|Clear the entry
+1327|Clear the saved stamp positions
+1328|Clear the {0} entries of {1} {2} this month?
+1329|Clear the {0} entries of {1} {2} for this period? Automatic values (attendance, leaves, exits) remain.
+1330|Tracked headcount: {0}
+1331|Total headcount
+1332|It will move to
+1333|Email
+1334|Reminder email sent to the manager.
+1335|Recipient email (editable)
+1336|Email sent:
+1337|N+1 validator email
+1338|N+2 validator email
+1339|Hire
+1340|Hire:
+1341|Job
+1342|Employee
+1343|Employee *
+1344|Employee + Level 1 Manager
+1345|Employee + Level 2 Manager
+1346|Employee / Department
+1347|Employee:
+1348|Employee added!
+1349|Employee not found.
+1350|Linked employee
+1351|Employee updated!
+1352|Employee updated — schedule synchronized.
+1353|Employee has left: account creation not allowed.
+1354|Employee has left: the following days are greyed out
+1355|Employee has left: nothing left to fill in
+1356|Employee {0} ·
+1357|Employees
+1358|Employees (
+1359|Employees ({0})
+1360|Employees with a fixed project code (filled by default, 100%)
+1361|Employees in the file
+1362|Employees of
+1363|Employees whose Business Line will be updated
+1364|Employees whose manager will be updated
+1365|Pending employees
+1366|Hidden employees
+1367|Employees without Business Line (
+1368|Visible employees
+1369|Employees {0}
+1370|Employees {0} without account
+1371|On Leave
+1372|On Mission
+1373|Awaiting 2nd valid.
+1374|Pending
+1375|Pending (N+1)
+1376|Pending (N+2)
+1377|Pending (HR)
+1378|Pending (CEO closure)
+1379|Pending N+1
+1380|Pending N+2
+1381|Pending HR
+1382|Awaiting decision
+1383|Awaiting upload by the employee
+1384|Awaiting processing
+1385|Awaiting validation
+1386|Awaiting N+1 validation — the N+1 manager must validate first
+1387|Awaiting HR validation
+1388|Awaiting hierarchical validation
+1389|Pending…
+1390|On leave
+1391|On leave {0}
+1392|In progress
+1393|Under review
+1394|In progress…
+1395|On mission
+1396|Late
+1397|Late by {0} d
+1398|Late by {0} day(s)
+1399|Child {0} — Name
+1400|Children
+1401|Records the employee's exit (end of contract)
+1402|Saving…
+1403|Cannot save
+1404|Saving…
+1405|Save
+1406|Save this extraction
+1407|Save the exit
+1408|Save the template
+1409|Save the remote work
+1410|Save changes
+1411|Saved
+1412|Saved on
+1413|Funeral
+1414|Company
+1415|Company…
+1416|Enter the bank address
+1417|Enter the beneficiary address
+1418|Enter the year
+1419|Enter the issuing body
+1420|Enter the disability category
+1421|Enter the RIB key
+1422|Enter the location
+1423|Enter the bank code
+1424|Enter the branch code
+1425|Enter the 6-digit code received by email.
+1426|Enter the degree or education level
+1427|Enter the place of birth
+1428|Enter the name
+1429|Enter the name of the institution
+1430|Enter the bank name
+1431|Enter the beneficiary name
+1432|Enter the spouse's name
+1433|Enter the contact name
+1434|Enter the project name
+1435|Enter the account number
+1436|Enter the phone number
+1437|Enter your ID number
+1438|Enter the first name
+1439|Enter the department
+1440|Enter your credentials to access your space.
+1441|Enter your address
+1442|Enter your email address
+1443|Enter your email address to receive a verification code.
+1444|Enter your category
+1445|Enter your BIC/SWIFT code
+1446|Enter your IBAN code
+1447|Enter your job title
+1448|Enter your place of birth
+1449|Enter your employee ID
+1450|Enter your nationality
+1451|Enter your last name
+1452|Enter your maiden name
+1453|Enter your social security number
+1454|Enter your first name
+1455|In
+1456|In:
+1457|Entry deleted
+1458|In · Out · Late · Status
+1459|In:
+1460|Work environment
+1461|Upload to the server failed{0}
+1462|Automatic sending
+1463|Automatic sending in progress…
+1464|Sending {0} payslip(s)…
+1465|Sending payslips…
+1466|Sending payslips...
+1467|Sending codes...
+1468|Sending welcome emails
+1469|Sending...
+1470|Sending…
+1471|Cannot send
+1472|Sending started — tracking in progress…
+1473|Sending started…
+1474|Selective sending
+1475|Sending complete: {0} succeeded, {1} failed
+1476|Sending complete — {0} payslip(s) sent successfully
+1477|Sending complete — {0} succeeded, {1} failed
+1478|Automatically sends to all detected employees (valid emails)
+1479|Sends to all detected payslips
+1480|Successful sends
+1481|Sending…
+1482|Send
+1483|Send (auto)
+1484|Send to HR
+1485|Send to selected
+1486|Send the request
+1487|Send the reminder
+1488|Send the code
+1489|Send the access code
+1490|Send the supporting document
+1491|Send the questionnaire
+1492|Send the payslips
+1493|Send the codes
+1494|Send my feedback
+1495|Send later
+1496|Send questionnaire
+1497|Send a reminder e-mail to the managers who have not finished their Team Planning
+1498|Send a reminder email to the pending manager
+1499|Send an exit questionnaire

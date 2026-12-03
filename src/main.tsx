@@ -3,6 +3,7 @@ import ReactDOM from "react-dom/client";
 import App from "./App";
 import VersionWatcher from "@/components/VersionWatcher";
 import { applyTheme, getTheme } from "@/lib/theme";
+import { getLang, startTranslation } from "@/lib/i18n";
 import { AuthProvider } from "@/contexts/useAuth";
 import { AdminAuthProvider } from "@/contexts/useAdminAuth";
 import { BrowserRouter } from "react-router-dom";
@@ -11,7 +12,10 @@ import "./styles/dark.css";
 
 applyTheme(getTheme());
 
-ReactDOM.createRoot(document.getElementById("root")!).render(
+// En anglais, le dictionnaire est chargé avant le premier affichage (pas de flash en français)
+const ready = getLang() === "en" ? startTranslation().catch(() => undefined) : Promise.resolve();
+
+ready.then(() => ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <BrowserRouter>
       <AuthProvider>
@@ -22,4 +26,4 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
       </AuthProvider>
     </BrowserRouter>
   </React.StrictMode>
-);
+));

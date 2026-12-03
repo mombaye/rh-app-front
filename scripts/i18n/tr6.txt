@@ -1,0 +1,500 @@
+3000|Sending result
+3001|Final result
+3002|Summary
+3003|Restore the org chart
+3004|Revocation
+3005|Emergency revocation
+3006|Revoke
+3007|Revoke this leave
+3008|Revoked
+3009|Revoked (emergency)
+3010|Revoked:
+3011|Revoked on
+3012|Revoked by
+3013|Revoked ·
+3014|Revoked
+3015|Revoked
+3016|Role
+3017|Entry closed for this period.
+3018|Entry open
+3019|Ignored entries
+3020|Imported entries
+3021|Entries to save
+3022|Enter the new numeric employee ID, then set the contract for each employee.
+3023|Enter the new employee ID for each employee. The contract remains TEMP.
+3024|Enter an employee ID.
+3025|Net salary (figures)
+3026|Net salary (in figures)
+3027|Net salary (in words)
+3028|Net salary (words)
+3029|Saturday
+3030|No BL
+3031|No BL (
+3032|Without eRH access
+3033|Without a code on the line: project code taken from the other employees of the same BL
+3034|No account
+3035|No line manager
+3036|Not applicable
+3037|No cap
+3038|No clock-in
+3039|No manager
+3040|Without Saturday
+3041|No department
+3042|No zone
+3043|Overall satisfaction
+3044|Satisfaction levels
+3045|Satisfied
+3046|Save
+3047|Scan this QR code with your phone
+3048|Punctuality score
+3049|Log in
+3050|Section
+3051|Week · {0}
+3052|September
+3053|Department
+3054|Department / Division
+3055|HR Department
+3056|Department, project & hierarchy
+3057|Only ticked employees appear in the allowances, with the amounts calculation.
+3058|Only .doc and .docx files are accepted.
+3059|Only .docx files are accepted.
+3060|Only .xlsx or .xls files are accepted
+3061|Only PDF files are accepted.
+3062|Only events taking effect that month are exported, based on their effective date (start of duty), not the entry date.
+3063|Sex
+3064|Shift
+3065|Shift 08H-16H
+3066|Shift 16H-22H
+3067|Shift 22H-08H
+3068|Shift:
+3069|Shifts
+3070|If Android blocks the installation, allow "unknown apps" for this browser.
+3071|If enabled, this day will automatically be a public holiday every year on this same date (month/day). Disable for Islamic holidays whose date varies.
+3072|Auth. sig.
+3073|Reports
+3074|Report a problem
+3075|Signature
+3076|Authorization signature uploaded.
+3077|Signature embedded in the passport!
+3078|Otherwise existing entries are kept (
+3079|Emergency situation requiring the employee's intervention…
+3080|Family situation
+3081|Family situation & contacts
+3082|Marital status
+3083|Evening 16H-22H
+3084|Evening1 16H – 22H
+3085|Evening2 22H – 08H
+3086|Current balance
+3087|Current balance:
+3088|Balance adjusted successfully
+3089|Previous balance
+3090|Balance after leave:
+3091|Leave balance (d)
+3092|Current leave balance
+3093|Unknown leave balance
+3094|Remaining leave balance
+3095|Remaining leave balance: {0}
+3096|Leave Balance
+3097|Available balance
+3098|Insufficient balance
+3099|Insufficient balance — no balance configured for "{0}". Contact HR.
+3100|Insufficient balance — {0} day(s) available, {1} day(s) requested.
+3101|Insufficient balance — {0} day{1} available, {3} requested.
+3102|Balance {0} {1}
+3103|Balances
+3104|Leave balances
+3105|Leave balances —
+3106|Balances {0}
+3107|Balances {0} — database ({1} employees)
+3108|Departed
+3109|Left on
+3110|Left on {0}
+3111|Exit
+3112|Exit #
+3113|Exit:
+3114|Exit authorized · {0}
+3115|Exit recorded for {0} {1}
+3116|Exit on
+3117|Exit on {0} · {1}
+3118|Exits
+3119|Departed
+3120|Departed with an exit date: updated, visible in the schedule until their exit (and in the history)
+3121|Departed without an exit date in their record (ignored: fill in the date to show them)
+3122|Departed only
+3123|Submit
+3124|Submit to HR
+3125|Submit and track your leave requests
+3126|Submit the request
+3127|Submit the questionnaire
+3128|Submit an exit authorization
+3129|Submit this revoked request again
+3130|Submitted
+3131|Submitted on
+3132|Internship
+3133|Internship → CDD
+3134|Internship → CDI
+3135|Internship → Temp
+3136|Intern
+3137|Global statistics of the platform accounts.
+3138|Status
+3139|Status / Contract
+3140|Status / Type
+3141|Proof status
+3142|Company strategy
+3143|Expected ZIP structure:
+3144|Success
+3145|Quick suggestions:
+3146|Next
+3147|Next — Recipients →
+3148|Next →
+3149|Tracking of staff disciplinary files and sanctions
+3150|Multi-team supervision
+3151|Deleting {0}…
+3152|Deleting the failures…
+3153|Cannot delete
+3154|Deleting…
+3155|Delete
+3156|Delete?
+3157|Delete this admin account?
+3158|Delete this rejected leave
+3159|Delete this document and put the request back to pending
+3160|Delete this log
+3161|Delete this sending log?
+3162|Delete this template
+3163|Delete this preset?
+3164|Delete this leave type?
+3165|Delete this request?
+3166|Delete this schedule entry?
+3167|Permanently delete this request
+3168|Permanently delete the request « {0} » of {1}?
+3169|Delete the request of {0}
+3170|Delete the period
+3171|Delete the period « {0} »? Entries already made on these dates are kept.
+3172|Delete the stamp
+3173|Delete the account
+3174|Delete the user account
+3175|Delete the document
+3176|Delete the template
+3177|Delete the remote work from {0} to {1}?
+3178|Delete the failures (
+3179|Delete all?
+3180|Delete all logs of this month?
+3181|Delete all logs of {0} {1}
+3182|Delete all failures?
+3183|Delete all embedded photos and stamps
+3184|Deleted.
+3185|At the employee's request
+3186|Hover over a card to delete
+3187|Suspended
+3188|Sync all
+3189|Synchronization in progress — updating managers…
+3190|Synchronization successful —
+3191|Synchronization complete: {0} employees, {1} profiles checked ✓
+3192|Synchronization complete — {0} employee(s) updated
+3193|Synchronizing…
+3194|Synchronize
+3195|Synchronize ({0})
+3196|Synchronize the hierarchy to employees — updates managers automatically
+3197|Synchronize the entire hierarchy → employees → profiles
+3198|Synchronized
+3199|Sync…
+3200|Security:
+3201|Selection ({0})
+3202|Selection:
+3203|Recipient selection
+3204|Select at least one month.
+3205|Select those to complete
+3206|Select employees
+3207|Select members
+3208|Select the manager...
+3209|Select the sheets to include
+3210|Select at least one month.
+3211|Select at least one column.
+3212|Select payslips
+3213|Select the employee concerned then click Send
+3214|Select the document type
+3215|Select the type of document you want to obtain.
+3216|Select the columns to include
+3217|Select the columns to include in the export
+3218|Select the desired months. The HR department will send them to you after processing.
+3219|Select an employee to see their documents
+3220|Selected:
+3221|Selected ({0})
+3222|Selected:
+3223|Senegal
+3224|Separated
+3225|Dashboard
+3226|Manager Dashboard · Level
+3227|HR Dashboard
+3228|Size
+3229|Rate deleted.
+3230|Rates saved.
+3231|Rates per department
+3232|Rate
+3233|Average absence rate
+3234|Absence rate by department
+3235|Sending rate
+3236|Fill rate
+3237|Fill rate · back to schedule
+3238|Success rate
+3239|Sending rate
+3240|Team Planning
+3241|Team Planning of
+3242|Technician
+3243|Active template · updated on
+3244|Current template
+3245|Template deleted.
+3246|Template « {0} » updated!
+3247|Finish
+3248|End the mission
+3249|Ticket created successfully.
+3250|Ticket marked as resolved.
+3251|Ticket reopened.
+3252|Title
+3253|Title *
+3254|Campaign title (e.g. Your opinion matters!)
+3255|Residence permit
+3256|Document title
+3257|Tenure confirmation
+3258|Tenure confirmation (CDD → CDI)
+3259|Top 10 absent
+3260|Top 10 present
+3261|Total
+3262|Total:
+3263|Total On-call
+3264|Total Overtime Allowance
+3265|Total alerts
+3266|Total leaves
+3267|Total requests
+3268|Total files
+3269|Total detected
+3270|Total sent
+3271|Grand total
+3272|Total hours
+3273|Total days
+3274|Total lines
+3275|Total users
+3276|All
+3277|All (
+3278|All payslips
+3279|All fields are required.
+3280|All accounts
+3281|All contracts
+3282|All employees
+3283|All employees already have an account
+3284|All selected employees already have an account.
+3285|Every day
+3286|All line managers
+3287|All logs in
+3288|All members
+3289|All Camusat Word templates, the stamp and the stamp with signature
+3290|All months ({0})
+3291|All positions
+3292|All profiles
+3293|All departments
+3294|All statuses
+3295|All statuses (
+3296|All tickets raised by employees
+3297|All types
+3298|All statuses
+3299|All
+3300|Tick all (
+3301|Untick all
+3302|Deselect all
+3303|Deselect all
+3304|Entire history
+3305|Entire workflow
+3306|Reset all
+3307|Select all
+3308|Select all
+3309|Select all (
+3310|Download all (.zip)
+3311|All
+3312|All (
+3313|All categories
+3314|All BLs
+3315|All categories
+3316|All my employees' requests
+3317|All requests have been processed
+3318|All the employee's information (department, manager, position…) is kept. Only the
+3319|All the employee's information is kept. Only the
+3320|All zones
+3321|Process
+3322|Process the justification
+3323|Process the justification requests submitted by employees.
+3324|Processed
+3325|Processed on
+3326|Processed by
+3327|Processed (
+3328|Department transfer
+3329|Automatically transfers the remaining days (within the limit of the "Carry-over days" setting of each leave type).
+3330|Forward
+3331|Forwarded by
+3332|Worked:
+3333|Worked
+3334|Sort:
+3335|Default sort
+3336|Sort the requests
+3337|Very good
+3338|Very dissatisfied
+3339|Very poor
+3340|Very satisfied
+3341|Type
+3342|Type "{0}" deleted
+3343|Alert type
+3344|Contract type
+3345|Sanction Type
+3346|Leave type
+3347|Leave type
+3348|Leave type created ✓
+3349|Leave type updated ✓
+3350|Contract type
+3351|Contract type *
+3352|Contract type · hire date · CDD deadline
+3353|Holiday type
+3354|Transfer type *
+3355|ID type
+3356|Sanction type
+3357|Type ·
+3358|Leave types
+3359|Contract types
+3360|Remote work
+3361|Download not possible.
+3362|Download
+3363|Download PDF
+3364|Download as PDF
+3365|Download the app
+3366|Download the leave certificate (PDF)
+3367|Download the mission order
+3368|Download the PDF
+3369|Download the QR
+3370|Download the Camusat stamp (transparent PNG)
+3371|Download the stamp with the CEO's signature (transparent PNG)
+3372|Download the imported stamp
+3373|Download the file
+3374|Download the template
+3375|Download the template (.xlsx)
+3376|Download the Camusat Word template to complete then import
+3377|Download the current template
+3378|Download the QR codes
+3379|Download instead
+3380|Download the file to open it with the appropriate application.
+3381|Download the Excel template and fill it in
+3382|Phone
+3383|Remote work
+3384|Remote work (RW)
+3385|Remote work recorded
+3386|Remote work · direct HR
+3387|Upload
+3388|Upload the company stamp (PDF, PNG or JPEG): it will be applied automatically to all generated certificate documents.
+3389|A deactivated code is no longer offered; days already entered with it remain.
+3390|A login account will be created for this employee. The generated credentials will be sent automatically to:
+3391|A user account already exists for this employee.
+3392|One folder per employee, subfolders: ABSENCES, PAYSLIPS, CONTRACTS…
+3393|A reminder email will be sent to the selected validator for the request of
+3394|An employee on mission will not be
+3395|An academic supporting document is required (summons, enrollment certificate...).
+3396|A supporting document is required for this reason.
+3397|A supporting document is required for this reason. Please attach your document.
+3398|A supporting document is required for this leave type. Please attach the document before submitting.
+3399|A medical supporting document is required (prescription, appointment booklet, summons...).
+3400|An official supporting document will be requested within
+3401|One month
+3402|A new temporary password will be created and sent by email to
+3403|A description is required for this reason.
+3404|An error occurred.
+3405|An error occurred. Please try again.
+3406|An unexpected error occurred. Please try again.
+3407|A server error occurred. Please try again or contact the administrator.
+3408|A justification is already being processed for this date.
+3409|Only for the chosen date (e.g. Tabaski, variable date)
+3410|Upload stamp
+3411|Stamp upload
+3412|Uploading...
+3413|Upload
+3414|Upload the employer authorization signature
+3415|Emergency
+3416|Urgent
+3417|User
+3418|Use these variables in your Word templates to insert employee data automatically
+3419|Valid until
+3420|Invalid value
+3421|Accepted values
+3422|Validators
+3423|Validators chosen on the department (Org chart)
+3424|Leave validators
+3425|Validators saved — pending requests follow this workflow ✓
+3426|Validation
+3427|CEO validation
+3428|N+1 Manager Validation
+3429|N+1 validation
+3430|N+2 validation
+3431|N+2 validation → Approve
+3432|N+2 validation → Final decision
+3433|HR validation
+3434|HR validation required before the manager workflow
+3435|Request validation
+3436|Request validation
+3437|2-level validation required
+3438|Final validation
+3439|Hierarchical validation (N+1 / N+2)
+3440|Validates leaves
+3441|Validates leaves — click to remove
+3442|Validate
+3443|Validate & send to the employee
+3444|Validate (
+3445|Validate (HR)
+3446|Validate N+1
+3447|Validate N+2
+3448|Validate the authorization
+3449|Validate the decision
+3450|Validate the photo
+3451|Validate the period
+3452|Validate the signature
+3453|Validate the switch
+3454|Validate the supporting document
+3455|Validate the requests
+3456|Validated
+3457|Validated by
+3458|Validated by (N+1)
+3459|Validated by (N+2)
+3460|Validated by HR
+3461|Validated
+3462|Friday
+3463|Widowed
+3464|Please choose a slot.
+3465|Please choose a decision.
+3466|Please give a rating.
+3467|Please describe the emergency in the description field below (required).
+3468|Please upload a PDF file.
+3469|Please provide the official document corresponding to your
+3470|Please enter a rejection reason.
+3471|Please wait
+3472|Please specify the reason in the description below (required).
+3473|Please fill in all required fields.
+3474|Please fill in all the fields.
+3475|Please enter the departure time.
+3476|Please enter the return time.
+3477|Please enter the mission subject.
+3478|Please enter the start date.
+3479|Please enter the end date.
+3480|Please enter the exit date.
+3481|Please enter the destination.
+3482|Please enter the start and end dates.
+3483|Please answer all required questions before continuing.
+3484|Please answer all required questions.
+3485|Please enter a justification.
+3486|Please select at least one month.
+3487|Please select the linked employee record.
+3488|Please select the exit reason.
+3489|Please select the dates.
+3490|Please select an employee.
+3491|Please select a file
+3492|Please select a .zip file
+3493|Please select a PDF file.
+3494|Please select a leave type.
+3495|Please select a date.
+3496|Empty
+3497|Clear the row
+3498|Clear the row (all the month's entries)
+3499|View

@@ -1,0 +1,489 @@
+3500|View the generated document
+3501|View and manage the organizational structure, departments and their members
+3502|View approved leaves for the month
+3503|Here is a summary of your HR situation.
+3504|Here is your **{0}** leave balance for **{1}**:
+3505|View
+3506|View QR
+3507|View doc
+3508|View details
+3509|View history
+3510|View dated history
+3511|View modification history
+3512|View the detail
+3513|View the doc
+3514|View the document
+3515|View the detail
+3516|View the supporting document
+3517|View feedback
+3518|View approved annual leaves on the platform
+3519|View ongoing leaves in your team
+3520|View errors (
+3521|View ignored lines
+3522|View the {0} alerts
+3523|View my leaves →
+3524|View my justifications
+3525|View all
+3526|View all →
+3527|View all alerts
+3528|Your BLs:
+3529|Your comments…
+3530|Your attendance data for this date
+3531|Your employees have not submitted any request yet
+3532|Your employees have not yet submitted any mission request
+3533|Your professional relationships
+3534|Your final remarks...
+3535|Your suggestions for improvement...
+3536|Your suggestions for improvement…
+3537|Your final suggestions and comments…
+3538|Your access will be deactivated soon.
+3539|Your approval (N+1) will send the request to
+3540|Your account is not yet linked to an employee file. Contact the HR administrator to enable all features.
+3541|Your account is not yet linked to an employee file. Contact the HR administrator to link your account.
+3542|Your request is awaiting validation by the HR department. You will be notified at each step.
+3543|Your request and the supporting document have been sent to the manager.
+3544|Your decision
+3545|Your explanation
+3546|Your work experience at CAMUSAT
+3547|Your manager
+3548|Your manager?
+3549|Your N+1 manager will be notified automatically
+3550|Your password has been reset successfully. You can now log in.
+3551|Your rating
+3552|Your exit questionnaire has been saved. We wish you all the best in your future projects.
+3553|Your HR department has not yet sent you an exit questionnaire.
+3554|Your session has expired. Please log in again.
+3555|Your leave balance is insufficient for this period.
+3556|Your balance will become
+3557|Your manager validation
+3558|Do you really want to delete this disciplinary file? This action is irreversible.
+3559|Do you really want to log out?
+3560|You
+3561|You are about to delete
+3562|You have **{0} approved leave(s)**: {1}{2}
+3563|You have **{0} pending request(s)**: {1}{2}
+3564|You already have a leave request for this period. Choose other dates.
+3565|You have selected {0}.
+3566|You have no approved leave at the moment.
+3567|You have no leave request awaiting validation at the moment.
+3568|You can still submit a written explanation.
+3569|You can replace the document:
+3570|You are about to close, as HR, the leave request of
+3571|You are about to definitively validate the leave request of
+3572|Global View
+3573|Global View — All employees
+3574|Overview
+3575|Overview ·
+3576|Schedule view
+3577|Weekly view
+3578|Daily view
+3579|Monthly view
+3580|Verification
+3581|Verify the code
+3582|Check the attendance below, then give the go-ahead: BL editors will be able to fill in.
+3583|Check your attendance data and submit to HR
+3584|Approval workflow
+3585|Zone
+3586|Zone: {0} — edit
+3587|Employee's zone
+3588|Zone removed
+3589|Zone « {0} » saved
+3590|Zones to update
+3591|Zoom in
+3592|[ManagerApprovalsPage] Unexpected error:
+3599|_...and {0} other(s)_
+3600|clocked in today
+3601|absence(s) this month
+3602|enabled
+3603|displayed
+3604|agent {0}
+3605|agent(s) ·
+3606|August
+3607|approved for
+3608|assignments read
+3609|leave certificate
+3610|in total
+3611|no project
+3612|no BL
+3613|no period
+3614|other employees on leave
+3617|automatically calculated
+3618|calendar −
+3619|this employee
+3620|field(s) filled automatically
+3621|changes. Internal employee IDs are
+3622|changes. A career event is recorded for each employee.
+3623|fixed code
+3624|unknown code(s) ignored.
+3625|code(s) ·
+3626|exported column(s)
+3627|selected column(s)
+3628|selected columns
+3629|as shown, between double braces. Example:
+3630|account(s) created — emails sent.
+3631|concerned
+3632|concerned).
+3633|defensive driving
+3634|conflict(s) to resolve
+3635|approved leave
+3636|approved sick leave
+3637|will contain the number of remaining days to resume.
+3638|created
+3639|created,
+3640|in this period:
+3641|in the PDF
+3642|in the template
+3643|in the employee's leave balance.
+3644|of this period will be permanently deleted. Successful sends will not be affected.
+3645|of leave
+3646|of calculated leave
+3647|of leave have been automatically credited to all active employees.
+3648|of mission
+3649|minimum notice.
+3650|of your leave balance.
+3651|of your balance.
+3652|requested
+3653|requested after the leave
+3654|from any camera.
+3655|leave of absence: 1 year max, leave balance frozen during the period
+3656|separate from the annual leave balance
+3657|as soon as you choose the start date.
+3658|dec.
+3659|untick
+3660|deducted
+3661|permanently deleted
+3662|permanently deleted
+3663|already in place, to be edited in Word.
+3664|disabled
+3665|detected ·
+3666|detected
+3667|eRH - Senegal
+3668|eRH Camusat
+3669|eRH — Internal use only
+3670|email(s) sent ·
+3671|employee
+3672|employee(s)
+3673|employee(s) in total
+3674|employee(s) switched to the internal list.
+3675|employee(s) in the file
+3676|unrecognized employee(s) in the file (ignored)
+3677|employee(s) without an assigned department
+3678|employees
+3679|as CSV
+3680|as PDF, JPEG or PNG (max 5 MB).
+3681|pending
+3682|awaiting processing
+3683|as a Manager with the same credentials.
+3684|in
+3685|entry without exit or exit without entry, counted as present
+3686|sent
+3687|sent
+3688|sending error(s)
+3689|is confirmed: the employee stays on
+3690|is recorded in their career path.
+3691|and switches from
+3692|and departure
+3693|and the end-of-trial alert disappears.
+3694|and will not be deducted from it.
+3695|e.g.: 345
+3696|e.g.: HR
+3697|e.g.: Human Resources
+3698|e.g.: employee@company.com
+3699|e.g. 042
+3700|e.g. Normal, Ramadan, Summer…
+3701|e.g. UMO-2026-001
+3702|e.g.: j.dupont@camusat.com
+3703|e.g.: jdupont
+3704|public holiday
+3705|public holiday(s) in the period
+3706|public holiday(s) excluded
+3707|public holiday(s))
+3708|feb.
+3709|iPhone: open the page with Safari, then Share › « Add to Home Screen » (free, no App Store).
+3710|employee id
+3711|ignored
+3712|unchanged
+3713|installed on the server.
+3714|active temp worker(s)
+3715|temp workers
+3716|irreversible
+3717|d max)
+3718|d returned
+3719|d returned to the balance
+3720|day(s) after the exit date ignored.
+3721|calendar day(s)
+3722|day(s) already filled automatically (attendance, leaves, exits): not repeated.
+3723|public holiday(s) in this period:
+3724|public holiday(s) in the period
+3725|business day(s)
+3726|D days deducted
+3727|OT days
+3728|calendar days after the end of the leave
+3729|days carried over
+3730|days remaining
+3731|days ·
+3732|until {0}
+3733|the employee
+3734|the import will
+3735|the ongoing leave and
+3736|the existing schedule for the imported dates.
+3737|the existing schedule. All previous assignments will be erased.
+3738|the accounts
+3739|the ignored lines (
+3740|line(s) detected
+3742|temp worker list
+3743|internal list
+3744|temp worker list
+3745|managed)
+3746|employee ID(s) updated.
+3747|minimum before the start of the leave.
+3748|minimum before the start.
+3749|updated
+3750|updated)
+3751|mission validated
+3752|pending change(s)
+3753|modified
+3754|sample template
+3755|selected month
+3756|could not be matched to an employee. Check the lines in red.
+3757|will not be deducted
+3758|not created
+3759|unpaid
+3760|negative
+3761|have in their record a BL that does not exist on the platform (
+3762|or click to browse
+3763|or click to browse
+3764|or click to browse (.xlsx, .xls)
+3765|or click to browse (.xlsx, .xls, .csv)
+3766|or click to browse — .docx only
+3767|or click to select
+3768|or your usual certificate, in Word.
+3769|pages ·
+3770|by color
+3771|per request.
+3772|per request. Shorten the period.
+3773|per page
+3774|by {0}
+3775|no email
+3776|not marked absent
+3777|paid
+3778|photo to place
+3779|capped (
+3780|single entry point
+3781|to adjust the contract type or the dates.
+3782|to apply the changes to the balances of
+3783|for this search
+3784|to start
+3785|to complete their leave.
+3786|to download the app
+3787|pres.
+3788|preview
+3789|ready
+3790|ready to switch
+3791|purely numeric
+3792|questions detected
+3793|rejected
+3794|completely replaces
+3795|manager(s) with their team
+3796|selected manager(s)
+3797|reactivated
+3798|answer
+3799|result
+3800|revocation
+3801|without QR
+3802|without account
+3803|without rate
+3804|sections ·
+3805|according to the hierarchy
+3806|will soon be available on iOS and Android.
+3807|will be moved from the list
+3808|will be replaced by the employee's first name. The formats
+3809|will be removed from the shift
+3810|will be replaced by
+3811|HR department
+3812|if this request is approved. It will be recovered from your future leave accruals.
+3813|if days Y > 0
+3814|if the department is "HR"
+3815|auth. sig.
+3816|auth. sig.
+3817|signature to place
+3818|balance(s) ignored (already done, none remaining, or type without carry-over)
+3819|balance(s) updated successfully.
+3820|balance(s) updated ·
+3821|are accepted. Conversion to PDF requires
+3822|are required.
+3823|exit approved
+3824|following your return. You can already attach it if you have it.
+3825|delete and completely replace
+3826|on attendance. Their status will show
+3827|of {0}
+3828|selected
+3829|selected
+3830|selected
+3831|selected
+3832|selected)
+3833|all employees
+3834|all logs of
+3835|found
+3836|contract type
+3837|remote work approved, counted as present
+3838|to the
+3839|to the list
+3840|comes from the org chart (N+1, N+2, N+3…). By default all managers in the chain validate, in order. With
+3843|{0}: enter the cap amount.
+3844|{0}: {1} editor(s) saved
+3845|{0} QR code{1} generated{2}!
+3846|{0} HR · Confidential document · Page {1}/{2}
+3847|{0} HR — Automatically generated document — Page {1}/{2}
+3848|{0} added to the schedule
+3849|{0} added to {1}
+3850|{0} approved
+3851|{0} payslip(s) resent successfully!
+3852|{0} beneficiary(ies) saved
+3853|{0} change(s) detected
+3854|{0} account(s) created
+3855|{0} account(s) created and email(s) sent!
+3856|{0} account(s) exported.
+3857|{0} account(s) found
+3858|{0} request(s) will be included in the PDF
+3859|{0} file(s) imported — {1} file(s)
+3860|{0} moved to {1}
+3861|{0} employee(s) added to {1}
+3862|{0} employee(s) switched to the internal list
+3863|{0} employee(s) loaded.
+3864|{0} employee(s) detected · {1} unrecognized line(s)
+3865|{0} employee(s) on leave this month
+3866|{0} employee(s) exported ✓
+3867|{0} employee(s) ignored: they already have a Business Line
+3868|{0} employee(s) updated — managers synchronized ✓
+3869|{0} employee(s) have an N+1 different from the LINE MANAGER in the file (to correct in the employee record): {1}{2}
+3870|{0} employee(s) have a Business Line different from the file in their record: {1}{2}
+3871|{0} employee(s) removed from {1}
+3872|{0} employee{1}
+3873|{0} late
+3874|{0} entries imported
+3875|{0} error(s) in the table below.
+3876|{0} error(s) — see details in the table
+3877|{0} error(s) — see the table.
+3878|{0} error(s) — {1} success
+3879|{0} CDD end{1}
+3880|{0} public holiday(s) added.
+3881|{0} day(s) ignored: « {1} » is not a code of their Business Line
+3882|{0} day(s) selected
+3883|{0} days
+3884|{0} day{1}
+3885|{0} day{1} available{2} · {3} requested{4}
+3886|{0} rows
+3887|{0} log(s) deleted.
+3888|{0} employee ID(s) updated
+3889|{0} employee ID(s) updated successfully
+3890|{0} min
+3891|{0} months
+3892|{0} validation level(s) — determined by the org tree
+3893|{0} validation levels
+3894|{0} near{1} (8–15d)
+3895|{0} trial period{1}
+3896|{0} without account · {1} selected
+3897|{0} weeks
+3898|{0} removed from the passport
+3899|{0} downloaded.
+3900|{0} urgent{1} (≤ 7d)
+3901|{0} validator(s) chosen out of {1} — the others do not validate
+3902|{0} {1} set on mission
+3903|{0} {1} left on {2}.
+3904|{0} {1} reinstated
+3905|{0} {1} validates this request
+3906|{0} | Employee ID: {1}
+3907|{0} · certificate issued
+3908|{0} · who is on leave
+3909|{0} failure(s) deleted.
+3910|{0} — click to {1}
+3911|{0} — fixed project code, filled by default (100%)
+3912|{0} — filled automatically ({1}). Click to change.
+3913|{0} — filled by default (100%), no project code to enter
+3914|{0} — {1}, filled automatically ({2})
+3915|{0}d max
+3916|{0}d · avg {1}min
+3917|{0}–{1} of {2}
+3918|| Period ·
+3919|« Days Off » ignored: option not enabled for the employee's BL.
+3920|« On Mission »
+3921|· Current Director
+3922|· Pending
+3923|· Awaiting your validation
+3924|· Online
+3925|· Late
+3926|· Employee ID
+3927|· Unpaid
+3928|· Page {0} / {1}
+3929|· Break
+3930|· Break {0}min
+3931|· Break {0}min deducted
+3932|· Select the columns to include
+3933|· calculated (
+3934|· automatically calculated (
+3935|· complete
+3936|· untick a validator who does not need to validate
+3937|· until
+3938|· on
+3939|· max
+3940|· page {0}/{1}
+3941|· back in
+3942|· left on
+3943|· a reminder e-mail is sent to each ticked manager
+3944|· {0} conflict(s)
+3945|· {0} inactive
+3946|· {0} not found
+3947|· {0} pending change(s)
+3948|· {0} new code(s) added
+3949|· {0} to complete
+3950|· ⚠️ Exceeds the legal 8h
+3951|· 🌴 A validator is currently on leave
+3952|To the filtered list ({0})
+3953|To update
+3954|To receive
+3955|To fill in
+3956|To everyone
+3957|To validate
+3958|Upcoming
+3959|Age
+3960|Weekly gap
+3961|Failed
+3962|Failed: {0}
+3963|Sending failed for: {0}
+3964|Sending failed: {0}
+3965|Failures
+3966|Deadline
+3967|Write the variables
+3968|Editors of
+3969|Editors of each BL and Days Off option
+3970|Team
+3971|Team 1
+3972|Team 10
+3973|Team 11
+3974|Team 12
+3975|Team 2
+3976|Team 3
+3977|Team 4
+3978|Team 5
+3979|Team 6
+3980|Team 7
+3981|Team 8
+3982|Team 9
+3983|Team on leave
+3984|Team on leave
+3985|Team {0}
+3986|Teams
+3987|Institution
+3988|Step
+3989|Step 1
+3990|Step 2
+3991|Are you recognized as a disabled worker?
+3992|Are you sure you want to delete
+3993|to the employee (sent by e-mail).
+3994|to edit
+3995|due in less than 60 days.
+3996|failure
+3997|failures
+3998|editor(s)
+3999|team

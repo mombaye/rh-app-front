@@ -1,0 +1,496 @@
+500|No requests found.
+501|No data
+502|No attendance data recorded for this day.
+503|No attendance data found for this date.
+504|No data available
+505|No data available for
+506|No gender data
+507|No monthly data
+508|No data for this period.
+509|No data to display
+510|No data to export.
+511|No valid entry found. Accepted formats: NOC grid or Date/Shift/Name columns.
+512|No valid entry found. Check the format: NOC grid or Date/Shift/Name columns.
+513|No saved extraction
+514|No employee record linked to this account.
+515|No missing hours.
+516|No justification sent.
+517|No justification found.
+518|No changes recorded
+519|No valid change to send.
+520|No period
+521|No entry period
+522|No entry period: create one from HS & On-call attendance.
+523|No remote work period.
+524|No entry to clear on this line.
+525|No selection
+526|No zone recorded: import the attendance file or set an employee's zone
+527|Today · {0} employees tracked
+528|Auto
+529|Auto-filled from the parent
+530|Automatic: all sheets of the period
+531|Authorization applied!
+532|Authorization {0} — drag the date+signature area to the right place, then validate
+533|Authorizations
+534|Exit authorizations
+535|Exit authorizations of all employees
+536|Temporary exit authorizations
+537|Other
+538|Other (please specify)
+539|Other contract change
+540|Other transfer
+541|Others
+542|Other actions
+543|To the selected ({0})
+544|Before
+545|With eRH access
+546|Verbal or written warning
+547|Employee reviews
+548|Employee reviews
+549|April
+550|BL on the record, not created on the platform
+551|BL not created on the platform (
+552|Bank
+553|Bank:
+554|Switch
+555|Temp switch
+556|Mass switch Temp → Temp
+557|Mass switch to the internal list
+558|Mass Switches
+559|Switching…
+560|Switch
+561|Switched ·
+562|Based on the request
+565|Welcome to the platform + username + temporary password.
+566|Blocker
+567|Good (≥ 75%)
+568|Hello
+569|Hello{0} 👋 I am your **CAMUSAT eRH Assistant**. I can help you to: • View statistics and balances • Guide you through the platform features • Answer your HR questions What can I do for you?
+570|Hello{0} 👋 I am your **CAMUSAT eRH Assistant**. I can help you to: • View your leave balance • Track your requests • Guide you through the platform What would you like to know?
+571|Hello{0} 👋 I am your **eRH Assistant**. As a manager, I can help you to: • Track your team's requests • View your leave balance • Guide you through the platform How can I help you?
+572|Good
+573|Draft
+574|Payslip downloaded!
+575|Payslip {0}
+576|Payslip {0} {1}
+577|Payslip {0} {1} downloaded.
+578|Payslip —
+579|Payslips (period)
+580|Payslips
+581|Payslips
+582|Available payslips
+583|Failed payslips
+584|Sent payslips
+585|Payslips sent.
+586|Generated payslips
+587|Payslips — History
+588|Business Line
+589|Business Line changed according to the file (entries already made are kept)
+590|Business Line of {0} {1}
+591|Business Line {0} created — add its project codes then its employees
+592|Business Lines
+593|Business Lines added
+594|Business line
+595|Beneficiaries (
+596|HS beneficiaries
+597|Allowance beneficiaries
+598|Allowance beneficiaries —
+599|Let's go: entry is open.
+600|CAMUSAT Senegal
+601|CDD — Fixed-term
+602|CDI | CDD | INTERNSHIP | TEMP | CONSULTANCY
+603|CDI — Permanent
+604|COMMENTS / OMISSIONS
+605|COMMENTS OR OMISSIONS
+606|Stamp
+607|Stamp + signature
+608|Camusat stamp.png
+609|Company stamp
+610|Company stamp
+611|PNG stamp
+612|Driving stamp
+613|Defensive driving stamp
+614|Company stamp
+615|Stamp saved! It will be automatically applied to the next generated documents.
+616|Company stamp
+617|Camusat stamp and signature.png
+618|Official company stamp, applied to validated passports.
+619|Stamp specific to the defensive driving training.
+620|Stamp removed
+621|Stamp removed.
+622|{0} stamp uploaded successfully.
+623|{0} stamp — drag, resize, delete with ×, then validate
+624|Stamps
+625|Stamps embedded in the passport!
+626|Calculation: {0} FCFA
+627|Calculating absence rates…
+628|Calculating the workflow…
+629|Calculating…
+630|Calendar days
+631|Calendar
+632|Absence calendar
+633|Active campaign:
+634|Campaign activated.
+635|Campaign created and activated.
+636|Campaign deactivated.
+638|Sending channel
+639|National ID Card
+640|Category
+641|Disability category
+642|This contract change will automatically switch this employee from the
+643|This leave has already started and is being consumed. It cannot be cancelled. If you need to recall the employee urgently, use the
+644|This leave is
+645|This document is confidential — it may not be shared with third parties without the written consent of CAMUSAT.
+646|This document is confidential.
+647|This document is confidential. It may not be copied, shared with third parties or reproduced without the written consent of CAMUSAT.
+648|This folder is empty.
+649|This format cannot be displayed directly in the browser.
+650|This link is invalid or has already been used. Contact your HR department.
+651|This log will be
+652|This reason requires a supporting document. Please upload your document below.
+653|This context name already exists.
+654|What this action will do
+655|This questionnaire is confidential — your answers will help improve our practices.
+656|This questionnaire is intended for all employees wishing to leave the CAMUSAT Group. The information collected will help identify the reasons for your departure and the areas that can be improved.
+657|This renewal will be recorded in the career history, making it possible to count how many times the internship has been renewed.
+658|This leave type is limited to {0} day(s) per request.
+659|This leave type is limited to {0} day{1} per request.
+660|This leave type requires a notice period of {0} day(s). Please choose a later start date.
+661|This leave type requires a notice period of {0} day(s). Please choose a later date.
+662|This leave type allows you to draw on your future balance. It is first reviewed by the
+663|This leave type requires a minimum of {0} day(s) per request.
+664|This leave type requires a minimum of {0} day{1} per request.
+665|This is a
+666|These days are not deducted from leave
+667|This employee manages
+668|This employee has no user account.
+669|This BL is counted at 100% without entry
+670|This action
+671|This action is irreversible. The request will move to Cancelled status.
+672|This action is irreversible. The request will be deleted.
+673|This action is irreversible. The slot will be freed.
+674|This action will change the status to
+675|This action will permanently delete the login account of
+676|This action will:
+677|This request follows the hierarchical approval workflow (N+1 then N+2 if applicable, or CEO for department heads).
+678|This window will close automatically…
+679|This information is reserved for HR managers and managers.
+680|This operation is idempotent — if the carry-over has already been done for a balance/year pair, it will not be applied again. Only leave types with "Carry-over days > 0" are processed.
+681|Available fields (click to copy)
+682|Missing required fields
+683|Change Temp → CDI
+684|Change Internship → CDD
+685|Change Internship → CDI
+686|Change Internship → Temp
+687|Contract change
+688|Employee ID change only. The contract remains
+689|Employee ID change only. The contract type remains
+690|Department change
+691|Change not possible
+692|Switch space
+693|Change the Director
+694|Change the dates, type or reason
+695|Change my password
+696|Switch {0} {1} of {2} to {3}? Their days already entered remain; the next ones will use {4}'s codes.
+697|Each payslip is encrypted with the employee's personal access code (derived from their employee ID).
+698|Loading the employee…
+699|Loading the team…
+700|Loading the session…
+701|Loading your profile…
+702|Loading contracts…
+703|Loading requests…
+704|Loading employees…
+705|Loading supporting documents…
+706|Loading balances from the database…
+707|Loading statistics…
+708|Loading the payslip…
+709|Loading the document…
+710|Loading the passport…
+711|Loading the schedule…
+712|Loading…
+713|Load
+714|Load public holidays (
+715|Load default public holidays (
+716|Validation chain
+717|Department head
+718|Search
+719|With the manager
+720|Figure
+721|Choose the N+1...
+722|Choose the N+2...
+723|Choose the recipient
+724|Choose the Excel file (.xlsx)
+725|Choose the columns to export and send an Excel file by email.
+726|Manually choose the employees concerned from the list
+727|Manually choose who to generate for
+728|Choose which managers in the chain validate leaves
+729|Choose a file
+730|Choose an Excel file (.xlsx)
+731|Choose a file...
+732|Choose at least one validator.
+733|Choose what you want to export for all employees.
+734|Choose the start date first.
+735|Choose the start date and the end date.
+736|Choose the type of access to create. With dual access, they can log in as Employee
+737|Choose the type of switch
+738|Choose the type of switch:
+739|Choose the type of stamp to upload. It will be automatically applied to passports with 4 signatures.
+740|Choose the columns to include in the Excel file.
+741|Choose the columns, apply filters, then generate or save
+742|Choose the recipients
+743|Choose the data to export
+744|Choose a multi-payslip PDF
+745|Choose a slot
+746|Choose a Tuesday
+747|Choose a month
+748|Choose a new secure password.
+749|Choose a start date and an end date to begin.
+750|Choose a feature
+751|Choose a section to manage the organizational structure
+752|Department choice
+753|Choice removed — the employee follows their department / the org chart again ✓
+754|Workflow applied:
+755|Validation workflow
+756|Validation workflow (org chart)
+757|Validation workflow applied to your leave requests
+758|Validation workflow — calculated automatically
+759|Workflow defined in the org chart. Tick the managers who validate this employee's leave requests (at least one). They validate in the order of the workflow.
+760|Title
+761|Excel workbook
+762|Click a row to see the details.
+763|Click to change the photo
+764|Click to choose an Excel file
+765|Click to filter
+766|Click to edit
+767|Click to select (PDF, JPEG, PNG — max 5 MB)
+768|Click to select a file
+769|Click « Add » at the bottom of the cell to insert
+770|Click to select a file
+771|Click on
+772|Click "Add a holiday" to create one.
+773|Click "Generate QR" on the rows.
+774|Click a manager to choose who validates the leaves of this department's members.
+775|Click a cell to enter a code, or the brush to fill a row.
+777|Bank key (RIB)
+778|Closure & certificate
+779|CEO closure
+780|CEO closure · certificate
+781|CEO closure{0}
+782|HR closure
+783|HR closure{0}
+784|Close
+785|Close (HR)
+786|Close as HR: the request goes to the CEO, who issues the leave certificate
+787|Close the period? No one will be able to edit attendance any more.
+788|Close the leave (CEO)
+789|Closed by HR ✓ — awaiting CEO closure
+790|Closed by HR
+791|Closed
+792|Ticked only
+793|Code
+794|Code *
+795|BIC / SWIFT code
+796|IBAN code
+797|Bank code
+798|Code of the new Business Line
+799|Code already in use.
+800|Code sent to {0} {1}
+801|Code sent to {0}. Check your mailbox.
+802|Fixed code
+803|Branch code
+804|Invalid or expired code.
+805|Fixed project code: days filled by default with this code
+806|Project code {0}…
+807|Leave type code
+808|Code, e.g. BL6
+809|Access codes sent to {0} temp employee(s)
+810|Codes sent to {0} employee(s)
+811|Project codes
+812|Project codes (CECO)
+813|Project codes ({0})
+814|Project codes added
+815|Project codes of
+816|Column A = shift · Columns B+ = dates with employees
+817|Columns
+818|Expected columns:
+819|Automatically detected columns: EMPLOYEE_ID · PREVIOUS_BALANCE (POSITION and HIRE_DATE optional)
+820|Columns to export
+821|Columns to include
+822|How do public holidays work?
+823|How would you describe your relationships with:
+824|How do you want to create the accounts?
+825|Comment
+826|Comment (optional)…
+827|Comment / omission...
+828|Relationship comment
+829|Comment on your relationships
+830|Comments
+831|Comments on the reasons
+832|Comments on the selected reasons
+833|Comments on the reasons selected above:
+834|Compact
+835|Compensation
+836|Complete your exit questionnaire
+837|Completed
+838|Completed
+839|Understood
+840|Understood, close
+841|Accountant
+842|Account
+843|Account:
+844|HR account
+845|Active account
+846|Account created successfully.
+847|Account created and credentials sent to {0}!
+848|Account created for {0} {1}
+849|Account created — email not sent
+850|Account updated.
+851|Unlinked account
+852|Account deleted for {0} {1}
+853|Account deleted.
+854|Account {0}.
+855|Employee Accounts
+856|Manager Accounts
+857|HR Accounts
+858|Active accounts
+859|Created accounts
+860|Counted as present in the days worked
+861|Cohabitation
+862|Def. Driving
+863|Defensive Driving
+864|Def. Driving…
+865|Configure rates
+866|Configure and save your extraction templates
+867|Configured
+868|Trial period confirmation
+869|Confirms your employment on a fixed-term contract
+870|Confirms your employment on a permanent contract
+871|Confirm
+872|Confirm?
+873|Confirm the cancellation
+874|Confirm the approval
+875|Confirm sending
+876|Confirm sending the codes
+877|Confirm the import
+878|Confirm the import ({0} employee(s))
+879|Confirm the trial period
+880|Confirm the resolution
+881|Confirm the revocation
+882|Confirm the exit
+883|Confirm the deletion
+884|Confirm the validation
+885|Confirm the validation?
+886|Confirm the password
+887|Confirm the refusal
+888|Confirm the rejection
+889|Confirm the appointment
+890|Confirm the new password
+891|Do you confirm the cancellation of this approved leave?
+892|Do you confirm the approval of this leave request?
+893|Confirmed
+894|Confirmed
+895|Conflict: this employee is already assigned to this slot
+896|Conflict: employee ID already in use
+897|Conflict: an employee already occupies this seat
+898|Leaves
+899|Leave
+900|Leave (auto)
+901|Annual Leave
+902|Leave cancelled · {0}d returned to the balance
+903|Leave cancelled. The days have been returned to the balance.
+904|Leave approved: certificate generated as PDF
+905|Leave approved in Leave Management: cannot be edited here.
+906|Leave closed — leave certificate issued.
+907|Leave of absence
+908|Leave being consumed
+909|Leave marked as unjustified ✓
+910|Unpaid leave
+911|Early leave
+912|Paid leave
+913|Leave taken
+914|Leave taken (file)
+915|Leave taken (platform)
+916|Planned leave
+917|Remaining leave
+918|Leave revoked successfully
+919|Leave revoked — {0}d returned to the balance ✓
+920|Leave revoked ✓
+921|Special leave (Art. L147) —
+922|Special leave (Art. L147) — this right is
+923|Leave ended
+924|Leave ended — no action available
+925|Leave validated by HR ✓
+926|Leaves
+927|Paid Leave Earned
+928|Paid Leave Taken
+929|Leave earned
+930|Approved annual leaves
+931|Leaves approved on the platform
+932|Unpaid leaves (leave of absence)
+933|Early leaves
+934|Leaves taken (platform)
+935|Event leaves: the employee describes the event and its date (wedding, birth, death…) instead of attaching a document.
+936|Leaves, payslips, attendance
+937|Spouse — Date of birth
+938|Spouse — Place of birth
+939|Spouse — Last name (+ maiden name)
+940|Spouse — First name
+941|Log in to access your space.
+942|Login
+943|Logging in…
+944|Consumed
+945|Consultancy
+946|Read-only
+947|View all employee ID changes with their date and author.
+948|View your payslips
+949|View your medical visits and care
+950|View your attendance history
+951|View and download each employee's HR documents
+952|View and download documents made available by HR
+953|View and download your payslips
+954|View the hierarchy and managers assigned to temp employees
+955|View your arrival and departure times.
+956|Contact
+957|Contact & hierarchy
+958|Emergency contact (name)
+959|Emergency contact (phone)
+960|Contact #1 — Name
+961|Contact #1 — Phone
+962|Contact #2 — Name
+963|Contact #2 — Phone
+964|Contact your HR department.
+965|Contacts
+966|Emergency contacts
+967|Unsatisfying job content
+968|Context of the employee ID change…
+969|Schedule context
+970|Context or remarks…
+971|Selected context
+972|Contract
+973|Contract & position
+974|Contract ended: exit recorded for {0} {1}
+975|Contract —
+976|Team contracts
+977|Employee contracts
+978|Employee contracts
+979|Team contracts
+980|Bank details
+981|Copy
+982|Criteria: arrival
+983|Creating accounts…
+984|Creating…
+985|Cannot create
+986|Creating…
+987|Automatically creates accounts for all employees without an account
+988|Create
+989|Create & send
+990|Create & send the emails
+991|Create account
+992|Create and activate
+993|Create the employee
+994|Create the BL
+995|Create the context
+996|Create the folder
+997|Create the first folder
+998|Create the type
+999|Create the accounts

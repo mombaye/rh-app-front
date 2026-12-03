@@ -1,0 +1,500 @@
+1500|Send an alert
+1501|Send to
+1502|Sent
+1503|Sent on
+1504|Sent by
+1505|Sent
+1506|Sent: {0}, errors: {1}
+1507|Service team
+1508|Error
+1509|PDF error.
+1510|File analysis error
+1511|Analysis error.
+1512|Error on launch.
+1513|Loading error
+1514|Error loading payslips
+1515|Error loading public holidays.
+1516|Error loading templates
+1517|Loading error
+1518|Loading error.
+1519|Connection error.
+1520|Unknown error
+1521|Error launching the sending
+1522|Error while adding
+1523|Error while adjusting
+1524|Error while cancelling
+1525|Error while cancelling.
+1526|Error while applying the authorization.
+1527|Error while approving
+1528|Error while approving.
+1529|Error during bulk assignment.
+1530|Error during auto-approval.
+1531|Error while saving
+1532|Error while saving the exit
+1533|Error while saving the validators.
+1534|Error while saving the stamp
+1535|Error while saving.
+1536|Error while saving. Please try again.
+1537|Error while sending
+1538|Error during automatic sending
+1539|Error while sending the alert.
+1540|Error while sending the request.
+1541|Error while sending the reminder.
+1542|Error while sending the payslips.
+1543|Error while sending the access codes
+1544|Error while sending the document.
+1545|Error while sending the supporting document.
+1546|Error while sending the schedule{0}. Try again.
+1547|Error while sending the questionnaire.
+1548|Error while sending.
+1549|Error while sending. Try again.
+1550|Error during export
+1551|Error during export:
+1552|Error during Excel export
+1553|Error during export.
+1554|Error during import
+1555|Error during import.
+1556|Error while embedding the photo
+1557|Error while embedding the signature
+1558|Error while embedding the stamps
+1559|Error during upload
+1560|Error while uploading the authorization signature.
+1561|Error while uploading the PDF.
+1562|Error while uploading the stamp
+1563|Error during upload.
+1564|Error while creating the accounts
+1565|Error while creating the account
+1566|Error during creation.
+1567|Error during generation
+1568|Error while generating the PDF.
+1569|Error during generation.
+1570|Error while reading the file
+1571|Error while reading the Excel file{0}.
+1572|Error during migration.
+1573|Error during update
+1574|Error while updating the mission
+1575|Error while updating the account.
+1576|Error during update.
+1577|Error during modification
+1578|Error while booking the appointment.
+1579|Error during preview.
+1580|Error while resetting the password
+1581|Error during reset.
+1582|Error while reinstating
+1583|Error during resolution.
+1584|Error while revoking
+1585|Error while saving
+1586|Error while saving the department.
+1587|Error while saving.
+1588|Error during submission
+1589|Error during submission.
+1590|Error during deletion
+1591|Error while deleting the stamp
+1592|Error while deleting the account
+1593|Error during deletion.
+1594|Error during synchronization.
+1595|Error during validation
+1596|Error during HR validation.
+1597|Error during validation.
+1598|Error while sending
+1599|Error during the switch
+1600|Error during the switch.
+1601|Error while changing the password.
+1602|Error while changing the status.
+1603|Error while loading
+1604|Error while loading the preview
+1605|Error while loading the history
+1606|Error while loading the team.
+1607|Error while loading the campaigns.
+1608|Error while loading the requests.
+1609|Error while loading the documents
+1610|Error while loading the documents.
+1611|Error while loading the employees
+1612|Error while loading internal employees
+1613|Error while loading temp employees
+1614|Error while loading temp employees:
+1615|Error while loading the missions.
+1616|Error while loading the appointments.
+1617|Error while loading the responses.
+1618|Error while loading the balances
+1619|Error while loading the statistics.
+1620|Error while loading the users.
+1621|Error while loading the file.
+1622|Error while loading the schedule
+1623|Error while loading the summary
+1624|Error while loading.
+1625|Error while moving
+1626|Error while uploading the supporting document.
+1627|Error while marking
+1628|Error during refusal.
+1629|Error during rejection
+1630|Error during HR rejection.
+1631|Error during rejection.
+1632|Error while resending.
+1633|Error during carry-over
+1634|Error while processing the file
+1635|Error during processing.
+1636|Error during download
+1637|Error while downloading the PDF.
+1638|Error during download.
+1639|Deletion error.
+1640|Errors
+1641|Errors (
+1642|Administration Space
+1643|Employee Space
+1644|Employee Space only
+1645|Manager L1 Space
+1646|Manager L2 Space
+1647|Planning Space
+1648|HR Space
+1649|Active space:
+1650|E.g.: 3 days
+1651|E.g.: Payslips needed for a loan application
+1652|E.g.: CAM-001
+1653|E.g.: PAID_LEAVE
+1654|E.g.: PL, RTT, SICK
+1655|E.g.: Paid Leave
+1656|E.g.: Dakar, Thiès, Paris…
+1657|E.g.: Labour Day, Tabaski…
+1658|E.g.: Islamic festival marking the end of Ramadan
+1659|E.g.: Missing information in your file…
+1660|E.g.: Korite, Tabaski, Labour Day…
+1661|E.g.: Presence confirmed by the manager / Unjustified absence…
+1662|E.g.: Attendance report January 2026
+1663|E.g.: Network engineer at XYZ...
+1664|E.g. On-call November 2026
+1665|E.g. Zone3, TEAM1…
+1666|E.g.: Dakar mission, Field audit, External training…
+1667|E.g.: Internal regulations 2025
+1668|E.g.: Summer, Night, Winter…
+1669|Employee's explanation
+1670|Explain the reason for the rejection...
+1671|Explain the reason for the rejection…
+1672|Briefly explain the reason for this early leave…
+1673|Explain how the problem was resolved…
+1674|Explain the reason for the refusal…
+1675|Explain the reason for the rejection...
+1676|Explain the reason for the rejection…
+1677|Explain why HR marked you absent while your data shows otherwise…
+1678|Detailed Export
+1679|Excel export generated.
+1680|Excel export downloaded.
+1681|Custom PDF export
+1682|XLSX export downloaded.
+1683|History export
+1684|History export
+1685|Cannot export
+1686|Export by Contract
+1687|Export by Job Title
+1688|Custom export
+1689|Export successful — {0} employee(s).
+1690|Export downloaded.
+1691|Export
+1692|Export CSV
+1693|Export Excel
+1694|Export PDF
+1695|Export XLSX
+1696|Export current data
+1697|Export to Excel
+1698|Export the displayed employees to Excel (according to the search and filter)
+1699|Export to PDF
+1700|Export the accounts
+1701|Export the data
+1702|Export the current data to Excel
+1703|Export unknown and departed employee IDs (Excel)
+1704|Exported on {0}
+1705|Extraction
+1706|Data extraction
+1707|Extraction saved.
+1708|Saved extractions
+1709|FCFA (if Y > 0)
+1710|FCFA per period
+1711|FCFA × (Z − Days Off)
+1712|OVERTIME ALLOWANCE
+1713|OVERTIME & ON-CALL ALLOWANCES — {0}
+1714|Low
+1715|Low (< 50%)
+1716|Make a request
+1717|Family
+1718|Female
+1719|Women ·
+1720|Close
+1721|Close (Esc)
+1722|Close (Esc)
+1723|Sheet
+1724|Sheets used
+1725|February
+1726|Linked employee record
+1727|File *
+1728|.zip file only
+1729|Excel file (.xlsx / .xls) or CSV required.
+1730|Excel file (.xlsx / .xls) required.
+1731|Team Planning Excel file (project codes and entries)
+1732|File loaded:
+1733|File generated.
+1734|Unreadable file
+1735|File imported — {0}{1}
+1736|File downloaded
+1737|Files
+1738|Files (
+1739|Accessible files
+1740|Imported files
+1741|Filter
+1742|Active filter · click to remove
+1743|Filter
+1744|Filter the list
+1745|Filter the table to employees whose employee ID has changed (active + departed).
+1746|Filter alerts
+1747|Filter by Business Line
+1748|Filter by month:
+1749|Filter by department
+1750|Filter by status
+1751|Filter by zone
+1752|Filters
+1753|Filters & Period
+1754|Filters & View
+1755|Advanced filters
+1756|Filtered
+1757|CDD end
+1758|CDD end:
+1759|End of consultancy
+1760|CDD contract end
+1761|End of mission / contract
+1762|End of temp mission
+1763|End of mission, termination of trial period, resignation, other…
+1764|End of trial period
+1765|End of internship
+1766|End of leave
+1767|End of the CDD
+1768|End of the leave
+1769|Renewed trial end
+1770|Temp end
+1771|Trial period end
+1772|Trial period end (renewed)
+1773|Trial period end
+1774|Trial period 1 end
+1775|Trial period 2 end
+1776|Job title
+1777|Job title / Position
+1778|Feature coming soon
+1779|Overtime allowance
+1780|Overtime allowance (if days Y > 0), on-call rate/day (days Z − Days Off) and optional cap on the on-call amount over the period
+1781|Overtime allowance
+1782|Allowances
+1783|Overtime & On-call Allowances
+1784|Format: EMPLOYEE_ID · LEAVE_TYPE · CARRY-OVER · EARNED MONTH · TAKEN
+1785|Expected format
+1786|Expected format (columns auto-detected)
+1787|Unexpected response format from the server.
+1788|Paper format — 3 per row, print-optimized
+1789|Training & degrees obtained
+1790|Formats: PDF, JPG, PNG, DOC, DOCX
+1791|Accepted formats: .xlsx, .xls
+1792|Accepted formats: PDF, JPG, PNG, DOC, DOCX
+1793|Form
+1794|High
+1795|Freelance
+1796|Merged
+1797|Female
+1798|Public holiday
+1799|Public holiday (auto)
+1800|Feb
+1801|Feb.
+1802|February
+1803|Keep
+1804|Gender
+1805|Leave Management
+1806|Employee Management
+1807|Passport Management
+1808|Attendance Management
+1809|Resource Management
+1810|Mission management
+1811|Safety Passport Management
+1812|Leave management for all employees
+1813|Leave management for internal employees (CDI / CDD / Internship)
+1814|Leave management for temp workers
+1815|Internal employee management
+1816|Temp employee management
+1817|Schedule management
+1818|Human resources management
+1819|Planning Management
+1820|Platform management
+1821|Planning Manager
+1822|Planning managers
+1823|Drag and drop or click to select
+1824|Drag and drop to change shift or date
+1825|Drag the photo to the right place, resize via the corners, then validate
+1826|Drag the signature to the right place, resize via the corners, then validate
+1827|Drag the stamp onto the preview to reposition it.
+1828|Drop an Excel file here
+1829|Drop a file here
+1830|Drop your file here
+1831|Drop your PDF here
+1832|Drop your file here
+1833|Project entry grid, day by day
+1834|Guide to available variables
+1835|Generation cancelled — the request is pending again.
+1836|Generating the CSV…
+1837|Generating the PDF…
+1838|Generating…
+1839|Generating…
+1840|Generate
+1841|Generate (
+1842|Generate QR
+1843|Bulk generate QR
+1844|Generate the document preview
+1845|Generate the QR code?
+1846|Generate for the
+1847|Generate a temporary password and send an email to each one
+1848|Generated on {0}
+1849|Generated
+1850|Generated · Sent per month
+1851|Manage
+1852|Manage the request
+1853|Manage the mission
+1854|Manage the requests awaiting your validation
+1855|Manage public holidays
+1856|Manage return campaigns and view the feedback received
+1857|Manage employees' official document requests
+1858|Manage business trip requests
+1859|Manage HR documents and working hours
+1860|Manage the public holidays shown in attendance
+1861|Manage N+1/N+2 managers and double validation for each employee
+1862|Manage N+1/N+2 managers and double validation for each internal employee (CDI/CDD/Internship)
+1863|Manage the questionnaires sent to departing employees
+1864|Manage your leave requests
+1865|Manage your business trip requests
+1866|Expected H
+1867|M or F
+1868|Worked H
+1869|OT hrs
+1870|Worked hrs
+1871|On-call hrs
+1872|Expected hrs
+1873|Normal hrs
+1874|Total hrs
+1875|Worked hrs
+1876|OT (d)
+1877|OT + On-call (FCFA)
+1878|HTTP {0}
+1879|Weekly
+1880|Check-in time
+1881|Departure time
+1882|Return time
+1883|Exit time
+1884|Hour worked
+1885|Expected hours
+1886|Working hours
+1887|Hours less
+1888|Overtime
+1889|Hrs worked
+1890|Hours worked
+1891|Hours worked vs expected / week
+1892|Hours — Month
+1893|Hours — Current week
+1894|Hours — {0}
+1895|Yesterday
+1896|History
+1897|Change history
+1898|Leave history
+1899|Decision history
+1900|Employee ID history
+1901|Employee ID history · active + departed
+1902|Modification history
+1903|Account history
+1904|Balance history
+1905|Hierarchy
+1906|Internal Hierarchy
+1907|Hierarchy of
+1908|Hierarchy updated — profiles and leaves synchronized automatically ✓
+1909|Male
+1910|Men ·
+1911|Schedules
+1912|IBAN / BIC
+1913|IMPORT INSTRUCTIONS
+1914|Identifier
+1915|Unique identifier (required)
+1916|Incorrect credentials or unauthorized access.
+1917|Incorrect credentials or network error.
+1918|Identify all employees
+1919|Identity
+1920|Ignored
+1921|It replaces the template used for upcoming certificates.
+1922|They validate the leaves of department heads.
+1923|HR illustration
+1924|PNG image —
+1925|Import
+1926|Importing the file…
+1927|Importing...
+1928|Importing…
+1929|Cannot import
+1930|Import completed successfully.
+1931|Import successful but refresh failed
+1932|Import successful — {0} created, {1} updated.
+1933|Import completed
+1934|Import completed: {0} entry(ies) saved, {1} zone(s) updated
+1935|Import completed successfully
+1936|Import completed — {0} created, {1} updated
+1937|Import completed — {0} line(s) ignored
+1938|Import completed — {0} processed, {1} error(s).
+1939|Import
+1940|Import & select
+1941|Import Excel
+1942|Import PDF
+1943|Import ZIP
+1944|Import accounts
+1945|Import and analyze
+1946|Import the list of agents (BL, managers, project codes) without overwriting entries
+1947|Import the file
+1948|Import the payslips PDF file
+1949|Import the form
+1950|Import the .docx form
+1951|Import the questionnaire form
+1952|Import the payslips
+1953|Import leave balances
+1954|Import a PDF
+1955|Import a ZIP of files
+1956|Import a file
+1957|Import an attendance file
+1958|Import an attendance file (period sheet, employee zones)
+1959|Import an Excel schedule
+1960|Import {0}
+1961|Import «
+1962|Import the completed file
+1963|Import the balances from your former platform
+1964|Import the balances from your former platform · Year
+1965|Import an Excel file to create or update several employees
+1966|Import, distribute and track your employees' payslips
+1967|Imported on
+1968|Importing…
+1969|Unable to access this folder.
+1970|Unable to send the reminder.
+1971|Unable to open the supporting document.
+1972|Unable to open the supporting document. Check your connection.
+1973|Unable to calculate the duration. Check the dates entered.
+1974|Unable to calculate the fill rate
+1975|Unable to load the history.
+1976|Unable to load the org chart.
+1977|Unable to load the hierarchy.
+1978|Unable to load the payslip.
+1979|Unable to load the file.
+1980|Unable to load the template
+1981|Unable to load the schedule
+1982|Unable to load the attendance
+1983|Unable to load remote work
+1984|Unable to load the BLs
+1985|Unable to load the Business Lines
+1986|Unable to load exit authorizations.
+1987|Unable to load available payslips
+1988|Unable to load the beneficiaries
+1989|Unable to load the project codes
+1990|Unable to load the slots.
+1991|Unable to load mission requests.
+1992|Unable to load the requests.
+1993|Unable to load the data.
+1994|Unable to load the employees
+1995|Unable to load the managers
+1996|Unable to load the statistics.
+1997|Unable to load leave types.
+1998|Unable to load your data. Check your connection or contact HR.
+1999|Unable to contact the server. Check your connection.

@@ -1,0 +1,488 @@
+0|% width
+1|% quota
+2|% quota ({0})
+3|(62 maximum)
+4|(N+2) for final validation.
+5|(Multiple answers possible)
+6|(displayed)
+7|(afternoon)
+8|(data up to {0})
+9|(e.g. 001, 123). Click on
+10|(expired {0} d ago)
+11|(end not defined)
+12|(expected end on
+13|(leave empty to keep unchanged)
+14|(max +3h)
+15|(not created)
+16|(numeric)
+17|(required to reject)
+18|(optional – uses the employee's by default)
+19|(recommended)
+20|(negative balance allowed)
+21|({0} remaining, {1} already done)
+22|) will be deleted. Existing requests will not be deleted. This action is irreversible.
+23|). Choose the right BL or « — None ».
+24|**Access your payslips:** 1️⃣ Go to **My Profile** 2️⃣ **Payslips** section 3️⃣ Select the desired month 4️⃣ Download the PDF 📧 You can also receive your payslips by e-mail if the option is enabled. If you cannot find a payslip, contact HR.
+25|**How to cancel a leave request:** 1️⃣ Go to **My Leaves** 2️⃣ Find the request you want to cancel 3️⃣ Click the request to open it 4️⃣ Click **Cancel** ⚠️ You can only cancel **Pending** requests. For an already approved leave, contact HR.
+26|**Your team's requests:** Go to **Management → Team leaves** to see all your team's requests. You can **approve** or **reject** requests directly from this view.
+27|**Attendance management:** • **Normal attendance**: employees on fixed schedules • **Shift attendance**: rotating teams / temps 📊 View presences, absences and hours worked in the **Attendance** section of the menu.
+28|**Your attendance:** Your presence is recorded automatically via the badge. You can view your attendance history in your profile. In case of an anomaly (forgotten badge, schedule error), contact HR or report a problem.
+29|+2 days
+30|+{0} this month
+31|, choose those who really validate (the others appear crossed out). « Custom »: choice made for the employee; « Department choice »: choice made on their department in the Org chart (the choice on the employee takes precedence).
+32|, import, then check with
+33|, then follows the usual manager workflow. Your balance may become
+34|, who will close it and issue the leave certificate.
+35|-- Select an employee --
+36|-- Select a reason --
+37|-- Select a type --
+38|. These days
+39|. This action is
+40|. This action is irreversible.
+41|. View and edit the N+1/N+2 managers assigned to temp employees.
+42|. Awaiting closure by the CEO, who will issue the leave certificate.
+43|. The old password will no longer work and the employee will have to choose a new one at their next login.
+44|. The employee will lose all access to the platform.
+45|. The internship history is kept to track renewals.
+46|. The end date is calculated automatically.
+47|. The end date will be
+48|. The hierarchy (N+1/N+2) and a career event will be kept.
+49|. Edit the dates if needed then submit.
+50|. Career saved.
+51|. Fill in the end of the trial period if applicable.
+52|. Only the employee ID changes. An event
+53|. Any change here is automatically reflected in user profiles (Manager role), employee fields (manager, email) and leave validations.
+54|. A career event is recorded.
+55|. Please correct the return time.
+56|. Your answers have been saved.
+57|. Your approval will be final.
+58|.xlsx · .xls · .csv
+59|.xlsx, .xls — Multiple sheets supported
+60|0 = unlimited
+61|0 = no accrual
+62|0 = no automatic accrual
+63|0 = no limit
+64|0 min
+65|1 year
+66|1 validation level
+67|1 validation level — department head only
+68|1. Start from the
+69|1. Download the template to fill in
+70|10 / page
+71|100% by default
+72|100 / page
+73|December 11
+74|August 15
+75|January 1st
+76|May 1st
+77|November 1st
+79|1st valid.
+80|2 levels required
+81|2. Import the template (.docx)
+82|2. Replace each piece of information that changes from one employee to another with a field from the list below, written exactly as shown, with double braces. Example: « certifies that
+83|2.1 Why did you decide to leave the CAMUSAT Group? (Multiple answers are possible)
+84|2.2 Was there a triggering event that led you to decide to leave? If so, please give details.
+85|2.2 Triggering event
+86|2.2 — Was there a triggering event that led you to decide to leave? If so, please give details.
+87|2.3 Before making your decision, did you talk to your manager? If so, please give details.
+88|2.3 Discussion with the manager
+89|2.3 — Before making your decision, did you talk to your manager? If so, please give details.
+90|25 / page
+91|December 25
+99|2nd approver (N+2)
+100|2nd validator
+101|2nd validation
+102|2nd validation done ✓
+103|Last 3 available
+104|January 3
+105|3 months
+106|3. Keep the desired formatting (bold, font…): the field takes the formatting of its first character. Fixed text (address, logo, signature) stays as is.
+107|3.1 Motivation to join CAMUSAT
+108|3.1 What made you want to come and work at CAMUSAT?
+109|3.1 — What made you want to come and work at CAMUSAT?
+110|3.10 Skills developed
+111|3.10 What knowledge and skills did you develop during your employment with the company?
+112|3.10 — What knowledge and skills did you develop during your employment with the company?
+113|3.2 Assigned missions match the role
+114|3.3 Means to perform the duties
+115|3.4 Clear objectives
+116|3.5 Sufficient support
+117|3.6 Realistic workload
+118|3.7 Help achieving career plan
+119|3.8 Most satisfying aspect
+120|3.8 What was the most satisfying aspect of your work?
+121|3.8 — What was the most satisfying aspect of your work?
+122|3.9 Least satisfying aspect
+123|3.9 What was the least satisfying aspect of your work?
+124|3.9 — What was the least satisfying aspect of your work?
+125|April 4
+126|4 signatures
+127|4. Save as
+128|4.1 How would you describe your relationships with: (a comment column is available)
+129|4.1.1 Group Support
+130|4.1.2 Subsidiary Management
+131|4.1.3 Manager
+132|4.1.4 Team colleagues
+133|4.1.5 Other departments
+134|4.1.6 Customers
+135|4.1.7 Suppliers
+136|4.2 Environment improvements
+137|4.2 To improve the work environment, what changes would you make?
+138|4.2 — To improve the work environment, what changes would you make?
+139|5.1 Profile for replacement
+140|5.1 In your opinion, what profile should be sought to replace you?
+141|5.1 — In your opinion, what profile should be sought to replace you?
+142|5.2 Qualities required for the position
+143|5.2 In your opinion, what qualities are needed to succeed in this position?
+144|5.2 — In your opinion, what qualities are needed to succeed in this position?
+145|5.3 Would work at CAMUSAT again
+146|5.3 Would you be ready to work for CAMUSAT again in the future?
+147|5.3 — Would you be ready to work for CAMUSAT again in the future?
+148|5.4 Recommends CAMUSAT
+149|5.4 Would you recommend working at CAMUSAT to those around you?
+150|5.4 — Would you recommend working at CAMUSAT to those around you?
+151|5.5 New position / company
+152|5.5 What will your new position and company be?
+153|5.5 — What will your new position and company be?
+154|5.6 Do you have any suggestions for improvement and/or comments?
+155|5.6 Suggestions and comments
+156|5.6 — Do you have any suggestions for improvement and/or comments?
+157|50 / page
+158|6 characters minimum
+159|6 months
+160|March 8
+161|: sends to all detected payslips (valid emails).
+162|: entry is done by the managers.
+163|: entered once, appears automatically every year on the same date (e.g. Labour Day on May 1st). Valid in production as soon as saved.
+164|: only for the exact date chosen (e.g. Tabaski, variable date each year). To be added every year.
+165|: you choose the recipients precisely.
+167|= type code (e.g. PAID_LEAVE).
+168|= days already taken in the year (optional, default 0).
+169|= days carried over from previous years (optional, default 0).
+170|? This action is irreversible.
+171|Clocked in today: choose the project
+172|ON-CALL / NO. OF DAYS
+173|PAID ON-CALL
+174|Absence
+175|Absence recorded — no supporting document provided
+176|Absences
+177|Absences — Current week
+178|Absent
+179|Absent
+180|Absent only
+181|Monthly accrual (days)
+182|BL access
+183|Access by BL
+184|Quick access
+185|Access denied. Your session may have expired.
+186|Access restricted to platform administrators.
+187|Access your personal documents and files
+188|Access your personal documents
+189|Access your personal features as an employee
+190|Earned
+191|Earned to date
+192|Acquisition
+193|Active
+194|Active
+195|Active only
+196|Action
+197|Action not possible
+198|Actions
+199|Active
+200|Activate
+201|Activate the account
+202|Activate the account?
+203|Enable the cap
+204|Auto-refresh
+205|Refresh
+206|Current:
+207|Currently on mission
+208|Administration
+209|Address
+210|Bank address
+211|Beneficiary address
+212|Email address
+213|Email addresses
+214|Display
+215|Compact view
+216|Detailed view
+217|Show
+218|Show the PDF file
+219|Show employees
+220|Show information
+221|Show only employees whose employee ID was changed (switch, contract change, renewal)
+222|Refine the list of requests
+224|Bulk employee add
+225|Bulk add
+226|Cannot add
+227|Adds the D code to the list; Days Off are deducted from the number of on-calls before calculating the amount.
+228|Add
+229|Add a context
+230|Add a recipient
+231|Add a degree
+232|Add a document
+233|Add an employee
+234|Add a holiday
+235|Add a public holiday
+236|Add a department…
+237|Add a note...
+238|Add a note…
+239|Add to
+240|Add, deactivate or reactivate codes
+241|Added on
+242|Adding…
+243|Adjustment
+244|HR adjustment
+245|Adjust the balance
+246|Adjusted
+247|Alert successfully sent via {0} to {1}
+248|Alert sent via {0} to {1}
+249|Alert
+250|Alerts
+251|HR Alerts
+252|HR Alerts — next 30 days
+254|Work atmosphere
+255|Ambiguous
+256|OCR analysis in progress…
+257|Analyzing the file…
+258|Analyzing the file…
+259|Analysis in progress…
+260|Analyzes the PDF, then you choose the recipients
+261|Analysis successful!
+262|Analysis complete: {0} payslip(s) detected
+263|Analysis failed.
+264|Analyzing…
+265|Old
+266|Old employee ID
+267|Seniority
+268|Seniority (years)
+269|Old payslips
+270|Old fixed project codes removed (absent from the file)
+272|Android: direct download. iPhone: add to home screen, no App Store.
+273|Android: download the file, then open it to install the app.
+274|Cancelling…
+275|Cannot cancel
+276|Cancels
+277|Cancel
+278|Cancel this leave?
+279|Cancel this approved leave (emergency, early recall)
+280|Cancel this appointment?
+281|Cancel this request
+282|Cancel this request?
+283|Cancel the request
+284|Cancel the generation
+285|Cancel the leave
+286|Cancel the approved leave
+287|Cancel the ongoing leave
+288|Cancel the generated document? It will be deleted and the request will go back to « Pending » (nothing is sent to the employee).
+289|Cancel the marking
+290|Cancelled
+291|Cancelled
+292|Cancelled
+293|Year
+294|Target year
+295|Migration year
+296|Source year
+297|Year {0}
+298|Years covered
+299|Anomaly
+300|Anomalies
+301|Anticipation
+302|Previous
+303|August
+304|Aug
+305|August
+306|Preview
+307|Document preview
+308|Preview generated — check the document before validating.
+309|Appears every year on the same date (e.g. Labour Day)
+310|Applying the stamp…
+311|Mobile app
+312|Apply
+313|Apply this template
+314|Apply filters
+315|Approval
+316|Direct approval (1 level)
+317|Approvals
+318|Pending approvals
+319|Approves
+320|Approve
+321|Approve (N+1)
+322|Approve (final)
+323|Give final approval to this leave as HR
+324|Approve the request
+325|Approve the mission
+326|Approved
+327|Approved on {0}
+328|Approved by
+329|Approved
+330|Approved
+331|Approved this month
+332|Approved
+333|After
+334|After the exit
+335|Arrival
+336|Arrival ≤ 08:00
+337|Stop (Esc)
+338|Stop the brush (Esc)
+339|Assign period
+340|Assign a period
+341|Guide Assistant
+342|eRH Assistant
+343|eRH Assistant · CAMUSAT
+344|On-call (d)
+345|Paid on-call (d)
+346|On-call
+347|On-call / day
+348|Tip: drag across several days (or several employees) to fill them in at once with the same code, as in Excel. Weekends, public holidays and leaves are ignored.
+349|Expected
+350|Awaiting 2nd valid.
+351|Awaiting HR
+352|Warning:
+353|Warning: {0}
+354|Leave certificate
+355|Leave certificate
+356|Leave certificate.docx
+357|Work certificate - CDD.docx
+358|Work certificate - CDI.docx
+359|Work certificate — CDD
+360|Work certificate — CDI
+361|Certifies your paid leave period
+362|Automatically assign the role
+363|Grant dual access
+364|At least 6 characters
+365|At least one validator must remain in the workflow
+366|At least one validator is required.
+367|None
+368|No QR code generated yet.
+369|No matching reviews.
+370|No payslip available at the moment.
+371|No payslip stored for this employee ID.
+372|No payslip in this period.
+373|No payslip found on the server for this employee ID.
+374|No beneficiary. Click « Beneficiaries » to choose the employees covered by the allowance.
+375|No defensive driving stamp configured
+376|No company stamp configured
+377|No employee ID change recorded.
+378|No change detected in the file.
+379|No change.
+380|No code
+381|No code sent
+382|No project code: add one so the BL appears in the planning.
+383|No active project code. Click « Import the file » (Team planning Excel file) or add codes with « Project codes ».
+384|No project code required — 100% by default
+385|No code found
+386|No colleague found in this department
+387|No written comment.
+388|No account found.
+389|No account to create
+390|No approved leave this month
+391|No leave this month
+392|No leave recorded for this employee.
+393|No leave marked as unjustified
+394|No leave requiring a supporting document
+395|No schedule context. Create one.
+396|No document
+397|No document available
+398|No document found
+399|No document — click to import
+400|No disciplinary record
+401|No record found for M
+402|No department configured.
+403|No email available.
+404|No employee
+405|No active employee has a Business Line matching the project codes. Fill in the Business Line (e.g. BL1) on the employee record.
+406|No employee in this BL.
+407|No employee in the filtered list
+408|No employee of your team (direct or from your sub-managers) has a Business Line covered by Team Planning.
+409|No employee for this filter.
+410|No employee without a Business Line.
+411|No employee selected
+412|No employee found
+413|No employee found for «
+414|No employee found.
+415|No employee to display.
+416|No employee to synchronize.
+417|No employee.
+418|No record found.
+419|No recent sending
+420|No file selected
+421|No history available
+422|No history available.
+423|No active temp worker found.
+424|No public holiday configured for
+425|No public holiday for
+426|No editable day in the selection.
+427|No working day in this period
+428|No day to fill in for this employee.
+429|No supporting document awaiting validation
+430|No missing supporting document
+431|No validated supporting document
+432|No team member
+433|No team member found
+434|No reason provided
+435|No movement recorded
+436|No new account to create.
+437|No passport found in the network folder.
+438|No schedule this month
+439|No schedule imported for this month
+440|No attendance today: to be filled in
+441|No attendance recorded
+442|No attendance recorded for this day.
+443|No attendance for this period.
+444|No attendance for this selection.
+445|No shift attendance recorded
+446|No attendance found.
+447|No project entered
+448|No exit questionnaire
+449|No questionnaire for this filter.
+450|No appointment
+451|No appointment for this filter
+452|No manager configured — employees will be validated directly by the CEO
+453|No manager to display.
+454|No delays.
+455|No results
+456|No results today
+457|No results for this filter.
+458|No results for these criteria.
+459|No results for these filters
+460|No results for this search
+461|No results for this search.
+462|No results for «
+463|No results.
+464|No department linked to your account
+465|No reports yet
+466|No balance configured for this leave type
+467|No leave balance configured for {0}. Contact HR for more information.
+468|No balance available
+469|No balance for
+470|No balance found for this employee type
+471|No rate configured.
+472|No template — reportlab generation used
+473|No ticket in this category
+474|No leave type configured.
+475|No validator
+476|No pending validator for this request.
+477|No events recorded
+478|None
+479|No BL: fill in the Business Line on employee records.
+480|No Business Line.
+481|No absences this week 🎉
+482|No e-mail address
+483|No email address: the password will be shown to you so you can pass it on yourself.
+484|No alerts (delays in the last 30 days or deadlines in the next 30 days)
+485|No campaign created.
+486|No requests with status "{0}"
+487|No leave request
+488|No early leave request recorded
+489|No mission request recorded
+490|No exit request recorded
+491|No pending request
+492|No request recorded
+493|No requests for this filter
+494|No requests for this status
+495|No requests for these criteria
+496|No requests at the moment
+497|No requests with status "{0}"
+498|No requests in the period
+499|No requests found
