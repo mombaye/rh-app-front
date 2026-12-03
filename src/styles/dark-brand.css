@@ -1,0 +1,4 @@
+/* Charte graphique Camusat — fonds sombres : symbole « vague » rouge + texte blanc (version autorisée du logo) */
+html.dark img[alt="Camusat"] {
+  content: url("../assets/images/logo-camusat-dark.png");
+}

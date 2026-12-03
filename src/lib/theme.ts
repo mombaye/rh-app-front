@@ -8,7 +8,7 @@ export function getTheme(): Theme {
 
 export function applyTheme(t: Theme) {
   document.documentElement.classList.toggle("dark", t === "dark");
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", t === "dark" ? "#0a1120" : "#003c71");
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", t === "dark" ? "#0a1531" : "#003c71");
 }
 
 export function setTheme(t: Theme) {

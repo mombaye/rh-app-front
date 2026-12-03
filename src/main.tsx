@@ -9,6 +9,7 @@ import { AdminAuthProvider } from "@/contexts/useAdminAuth";
 import { BrowserRouter } from "react-router-dom";
 import "./index.css";
 import "./styles/dark.css";
+import "./styles/dark-brand.css";
 
 applyTheme(getTheme());
 
