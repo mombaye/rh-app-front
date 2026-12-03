@@ -1,12 +1,14 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, Loader2, RefreshCw } from "lucide-react";
+import { X, Loader2, RefreshCw, UserX } from "lucide-react";
+import toast from "react-hot-toast";
 import { FaHourglass, FaFileContract, FaEnvelope, FaPhone, FaUserTie, FaMapMarkerAlt } from "react-icons/fa";
-import { getEmployeeById } from "@/services/employeeService";
+import { getEmployeeById, markExit } from "@/services/employeeService";
 import type { AlertePeriodeEssai } from "@/services/employeeService";
 import type { Employee } from "@/types/employee";
 import type { CareerEventType } from "@/services/employeeService";
 import ContractChangeModal from "./ContractChangeModal";
+import ExitEmployeeModal from "./ExitEmployeeModal";
 import { COUNTRY } from "@/config/features";
 
 /** Mutation proposée par défaut selon l'échéance (modifiable dans le formulaire) */
@@ -51,6 +53,7 @@ export default function AlerteEmployeeDetailModal({ alerte, onClose, onRenewed }
   const [employee, setEmployee] = useState<Employee | null>(null);
   const [loading,  setLoading]  = useState(false);
   const [renewOpen, setRenewOpen] = useState(false);
+  const [exitOpen,  setExitOpen]  = useState(false);
 
   useEffect(() => {
     if (!alerte) return;
@@ -245,6 +248,15 @@ export default function AlerteEmployeeDetailModal({ alerte, onClose, onRenewed }
                 : "Renouveler le contrat"}
             </button>
             <button
+              onClick={() => setExitOpen(true)}
+              disabled={!employee}
+              title={employee ? "Enregistre la sortie de l'employé (fin de contrat)" : "Chargement de l'employé…"}
+              className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-red-600 text-white text-sm font-semibold hover:bg-red-700 transition shadow-sm disabled:opacity-50"
+            >
+              <UserX size={15} />
+              Mettre fin au contrat
+            </button>
+            <button
               onClick={onClose}
               className="px-5 py-2.5 rounded-xl border border-slate-200 text-sm font-medium text-slate-600 hover:bg-slate-50 transition"
             >
@@ -253,6 +265,24 @@ export default function AlerteEmployeeDetailModal({ alerte, onClose, onRenewed }
           </div>
         </motion.div>
       </div>
+
+      <ExitEmployeeModal
+        open={exitOpen}
+        employee={employee}
+        onClose={() => setExitOpen(false)}
+        onConfirm={async (payload) => {
+          if (!employee) return;
+          try {
+            await markExit(employee.id, payload);
+            toast.success(`Contrat terminé : sortie enregistrée pour ${employee.prenom} ${employee.nom}`);
+            setExitOpen(false);
+            onRenewed?.();
+            onClose();
+          } catch (e: any) {
+            toast.error(e?.response?.data?.error || "Erreur lors de l'enregistrement de la sortie");
+          }
+        }}
+      />
 
       <ContractChangeModal
         open={renewOpen}

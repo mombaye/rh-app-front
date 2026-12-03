@@ -9,7 +9,8 @@
     "build": "vite build",
     "build:sn": "vite build --mode sn",
     "build:bf": "vite build --mode bf",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "gen:dark": "node scripts/gen-dark.cjs"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

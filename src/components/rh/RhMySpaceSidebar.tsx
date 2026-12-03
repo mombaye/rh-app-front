@@ -1,4 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
+import ThemeToggle from "@/components/ThemeToggle";
 import {
   CalendarDays,
   BadgeDollarSign,
@@ -142,7 +143,8 @@ export default function RhMySpaceSidebar() {
       </nav>
 
       {/* Profil */}
-      <div className="px-3 py-4 border-t border-gray-100 mt-auto">
+      <div className="px-3 py-4 border-t border-gray-100 mt-auto space-y-1">
+        <ThemeToggle />
         <button
           className="flex items-center gap-3 px-3 py-2.5 rounded-xl w-full text-left text-gray-600 hover:bg-gray-100 transition-all group"
           onClick={() => setShowLogoutModal(true)}

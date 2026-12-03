@@ -1,4 +1,4 @@
-import { defineConfig } from 'vite';
+import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
 import os from 'os';
@@ -15,9 +15,23 @@ function getLocalNetworkIP(): string {
   return 'localhost';
 }
 
+// Identifiant unique de ce build : sert au rechargement automatique des pages ouvertes après un déploiement
+const BUILD_ID = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+
+function versionFilePlugin(): Plugin {
+  return {
+    name: 'erh-version-file',
+    apply: 'build',
+    generateBundle() {
+      this.emitFile({ type: 'asset', fileName: 'version.json', source: JSON.stringify({ build: BUILD_ID }) });
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), versionFilePlugin()],
   define: {
+    __APP_BUILD__: JSON.stringify(BUILD_ID),
     // IP réseau locale injectée au démarrage de Vite (utilisée pour les QR codes)
     __LOCAL_NETWORK_IP__: JSON.stringify(getLocalNetworkIP()),
   },

@@ -1,5 +1,6 @@
 // src/components/layout/Sidebar.tsx
 import { Link, useLocation } from "react-router-dom";
+import ThemeToggle from "@/components/ThemeToggle";
 import {
   LayoutDashboard,
   Users2,
@@ -324,7 +325,8 @@ export default function Sidebar() {
           <NavLink key={item.path} item={item} onClose={onClose} />
         ))}
       </nav>
-      <div className="px-4 py-4 border-t border-gray-200">
+      <div className="px-4 py-4 border-t border-gray-200 space-y-1">
+        <ThemeToggle />
         <button
           className="flex items-center gap-3 px-4 py-2 rounded-lg w-full text-left text-gray-700 hover:bg-camublue-900/10 transition-all"
           onClick={() => setShowLogoutModal(true)}

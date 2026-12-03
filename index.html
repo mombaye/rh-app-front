@@ -13,6 +13,10 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="eRH-Camusat" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <script>
+      // Thème : clair par défaut, sombre uniquement si choisi par l'utilisateur (appliqué avant l'affichage)
+      try { if (localStorage.getItem("erh-theme") === "dark") document.documentElement.classList.add("dark"); } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>
