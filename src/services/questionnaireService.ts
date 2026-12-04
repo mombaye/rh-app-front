@@ -180,6 +180,11 @@ export const getQuestionnaireDetail = async (
   return res.data;
 };
 
+// ── RH : supprimer (erreur d'envoi) ──────────────────────────────────────────
+export const deleteQuestionnaire = async (id: number): Promise<void> => {
+  await api.delete(`/api/questionnaires-sortie/${id}/`);
+};
+
 // ── RH : envoyer ─────────────────────────────────────────────────────────────
 export const envoyerQuestionnaire = async (
   employeeId: number

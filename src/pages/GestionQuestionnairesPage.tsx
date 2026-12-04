@@ -19,6 +19,7 @@ import {
   AlertTriangle,
   Upload,
   FileText,
+  Trash2,
 } from "lucide-react";
 import toast from "react-hot-toast";
 import {
@@ -26,6 +27,7 @@ import {
   getQuestionnaireDetail,
   envoyerQuestionnaire,
   toggleCompteQuestionnaire,
+  deleteQuestionnaire,
   uploadQuestionnaireTemplate,
   getQuestionnaireTemplate,
   RAISONS_DEPART,
@@ -777,6 +779,8 @@ export default function GestionQuestionnairesPage() {
   const [currentTemplate, setCurrentTemplate] = useState<QuestionnaireTemplateInfo | null>(null);
   const [selectedId, setSelectedId]         = useState<number | null>(null);
   const [toggleTarget, setToggleTarget]     = useState<QuestionnaireSortieItem | null>(null);
+  const [deleteTarget, setDeleteTarget]     = useState<QuestionnaireSortieItem | null>(null);
+  const [deleting, setDeleting]             = useState(false);
   const [toggling, setToggling]             = useState(false);
 
   // Charge le template existant au montage
@@ -817,6 +821,21 @@ export default function GestionQuestionnairesPage() {
       toast.error("Erreur lors de la mise à jour du compte.");
     } finally {
       setToggling(false);
+    }
+  };
+
+  const handleDelete = async () => {
+    if (!deleteTarget) return;
+    setDeleting(true);
+    try {
+      await deleteQuestionnaire(deleteTarget.id);
+      toast.success(`Questionnaire de ${deleteTarget.employee_prenom} ${deleteTarget.employee_nom} supprimé`);
+      setDeleteTarget(null);
+      await fetchData();
+    } catch (e: any) {
+      toast.error(e?.response?.data?.detail || "Erreur lors de la suppression.");
+    } finally {
+      setDeleting(false);
     }
   };
 
@@ -970,6 +989,14 @@ export default function GestionQuestionnairesPage() {
                             )}
                           </button>
                         )}
+                        <button
+                          onClick={() => setDeleteTarget(item)}
+                          title="Supprimer ce questionnaire (erreur d'envoi)"
+                          aria-label="Supprimer ce questionnaire"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-red-200 text-red-600 hover:bg-red-50 text-xs font-semibold transition"
+                        >
+                          <Trash2 size={12} /> Supprimer
+                        </button>
                       </div>
                     </td>
                   </tr>
@@ -1069,6 +1096,52 @@ export default function GestionQuestionnairesPage() {
                     ? <><UserCheck size={14} /> Activer</>
                     : <><UserX size={14} /> Désactiver</>
                   }
+                </button>
+              </div>
+            </motion.div>
+          </div>
+        )}
+
+        {/* Modal confirmation suppression */}
+        {deleteTarget && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.95 }}
+              className="bg-white rounded-2xl shadow-xl w-full max-w-md p-6"
+            >
+              <div className="mx-auto w-12 h-12 rounded-full flex items-center justify-center mb-4 bg-red-100">
+                <Trash2 size={22} className="text-red-500" />
+              </div>
+              <h2 className="text-lg font-bold text-slate-800 text-center mb-1">Supprimer ce questionnaire ?</h2>
+              <p className="text-sm text-slate-500 text-center mb-2">
+                <span className="font-semibold text-slate-700">
+                  {deleteTarget.employee_prenom} {deleteTarget.employee_nom}
+                </span>{" "}
+                — {deleteTarget.employee_matricule}
+              </p>
+              <div className="flex items-start gap-2 bg-red-50 border border-red-200 rounded-xl px-4 py-3 mb-5 text-xs text-red-700">
+                <AlertTriangle size={13} className="shrink-0 mt-0.5" />
+                <span>
+                  Le questionnaire{deleteTarget.statut === "complete" ? " et les réponses de l'employé seront définitivement supprimés" : " sera définitivement supprimé et le lien envoyé ne fonctionnera plus"}.
+                  L'employé et son compte ne sont pas touchés ; vous pourrez renvoyer un nouveau questionnaire.
+                </span>
+              </div>
+              <div className="flex gap-3">
+                <button
+                  onClick={() => setDeleteTarget(null)}
+                  disabled={deleting}
+                  className="flex-1 border border-slate-200 text-slate-600 text-sm font-semibold py-2.5 rounded-xl hover:bg-slate-50 transition disabled:opacity-50"
+                >
+                  Annuler
+                </button>
+                <button
+                  onClick={handleDelete}
+                  disabled={deleting}
+                  className="flex-1 flex items-center justify-center gap-2 py-2.5 rounded-xl text-white text-sm font-semibold transition disabled:opacity-50 bg-red-500 hover:bg-red-600"
+                >
+                  {deleting ? <Loader2 size={14} className="animate-spin" /> : <><Trash2 size={14} /> Supprimer</>}
                 </button>
               </div>
             </motion.div>

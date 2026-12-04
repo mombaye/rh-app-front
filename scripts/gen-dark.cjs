@@ -68,10 +68,27 @@ emit("text-camublue-900", `color:#7db8ee!important`);
 emit("bg-camublue-900", `background-color:#2457a6!important`);
 emit("border-camublue-900", `border-color:#3b82c4!important`);
 emit("bg-camugray-100", `background-color:${BG[100]}!important`);
-for (const hex of ["#003c71","#003B71"]) {
-  rule(`${D}.text-\\[${hex}\\]`, `color:#7db8ee!important`);
-  rule(`${D}.bg-\\[${hex}\\]`, `background-color:#2457a6!important`);
-  rule(`${D}.border-\\[${hex}\\]`, `border-color:#3b82c4!important`);
+// Classes arbitraires bleu de marque (text-[#003c71], bg-[#003c71]/10, focus:ring-[#003c71]/30…) détectées dans le code
+{
+  const TXT = "#8dbbf0", SOLID = "#2457a6", HOVER = "#1f4d92", LINE = "#3b82c4", TINT = "125,184,238";
+  const isBrand = (h) => /^#00[2-5][0-9a-f]{3}$/i.test(h) && h.toLowerCase() !== "#0055a4";
+  const seen = new Set();
+  const re = /\b((?:hover:|focus:|group-hover:|active:|disabled:)?)(bg|text|border|ring|from|to|via|divide)-\[(#[0-9a-fA-F]{6})\](?:\/(\d+))?/g;
+  let m;
+  while ((m = re.exec(SRC))) {
+    const [full, st, prop, hex, al] = m; if (seen.has(full)) continue; seen.add(full);
+    if (!isBrand(hex) && !(prop === "to" || prop === "from")) continue;
+    const a = al ? Math.min(0.9, Number(al) / 100) : 1;
+    const sel = stateSel(st, full.slice(st.length));
+    const hov = /^#00(2|4)/i.test(hex) && hex.toLowerCase() !== "#003c71";
+    const solid = al ? `rgba(36,87,166,${a})` : (hov ? HOVER : SOLID);
+    const tint = `rgba(${TINT},${Math.min(0.5, a * 1.6)})`;
+    if (prop === "text") rule(sel, `color:${al ? `rgba(141,187,240,${a})` : TXT}!important`);
+    else if (prop === "bg") rule(sel, `background-color:${al && a <= 0.25 ? tint : al ? solid : (st === "hover:" && hov ? HOVER : SOLID)}!important`);
+    else if (prop === "border" || prop === "divide") rule(sel, `border-color:${al ? `rgba(${TINT},${Math.min(0.6, a * 1.8)})` : LINE}!important`);
+    else if (prop === "ring") rule(sel, `--tw-ring-color:${al ? `rgba(${TINT},${Math.min(0.6, a * 1.8)})` : LINE}!important`);
+    else if (prop === "from" && isBrand(hex)) rule(sel, `--tw-gradient-from:#1c3a6e!important;--tw-gradient-to:rgba(28,58,110,0)!important;--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)!important`);
+  }
 }
 // Boutons blancs sur fonds de marque : conserver le texte blanc
 rule(`${D}.bg-camublue-900.text-white,${D}.bg-camublue-900 .text-white`, `color:#fff!important`);
