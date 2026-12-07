@@ -861,7 +861,17 @@ export default function LeavesMigrationPage() {
                             transition={{ delay: idx * 0.008 }}
                             className={`transition ${isOk ? "hover:bg-gray-50/50" : "bg-red-50/60"}`}
                           >
-                            <td className="px-4 py-3 text-xs text-gray-500 font-mono">{row.matricule || "—"}</td>
+                            <td className="px-4 py-3 text-xs text-gray-500 font-mono">
+                              {row.matricule || "—"}
+                              {row.basculement && (
+                                <span
+                                  className="ml-1.5 inline-block px-1.5 py-0.5 rounded-full bg-violet-100 text-violet-700 text-[10px] font-sans font-semibold"
+                                  title={`Basculé intérim → interne${row.basculement_date ? ` le ${row.basculement_date.split("-").reverse().join("/")}` : ""} : congés remis à l'état initial`}
+                                >
+                                  Basculé
+                                </span>
+                              )}
+                            </td>
                             <td className="px-4 py-3">
                               <p className="font-semibold text-gray-800">{nom || "—"}</p>
                               {row.message && <p className="text-[11px] text-red-500 mt-0.5">{row.message}</p>}

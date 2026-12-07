@@ -238,6 +238,9 @@ export interface MigrationImportRow {
   taken_override?:   number | null;
   acquired_override?: number | null;
   message?:          string;
+  /** Basculé intérim → interne : congés remis à l'état initial */
+  basculement?:      boolean;
+  basculement_date?: string;
 }
 export interface MigrationImportResult {
   dry_run:           boolean;
