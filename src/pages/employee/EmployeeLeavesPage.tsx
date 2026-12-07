@@ -169,6 +169,8 @@ function parseLeaveError(err: any): string {
       return "La période sélectionnée ne contient que des jours fériés. Veuillez choisir d'autres dates.";
     if (fieldMsg.includes("date de fin") || fieldMsg.includes("end_date"))
       return "La date de fin doit être égale ou postérieure à la date de début.";
+    // Message du serveur conservé : il indique les jours disponibles et demandés
+    if (fieldMsg.startsWith("Solde insuffisant")) return fieldMsg;
     if (fieldMsg.includes("solde") || fieldMsg.includes("balance") || fieldMsg.includes("insuffisant"))
       return "Votre solde de congés est insuffisant pour cette période.";
     if (fieldMsg.includes("Authentication") || fieldMsg.includes("token") || fieldMsg.includes("credentials"))
