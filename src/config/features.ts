@@ -40,6 +40,8 @@ export const FEATURES = {
   infirmerie:     flag("VITE_FEATURE_INFIRMERIE"),
   disciplinaire:  flag("VITE_FEATURE_DISCIPLINAIRE"),
   questionnaires: flag("VITE_FEATURE_QUESTIONNAIRES"),
+  // Recrutement : offres publiques /recrutements + tri des CV (Sénégal ; désactivé par défaut)
+  recruitment:    flag("VITE_FEATURE_RECRUITMENT", false),
 
   // ── Modules spéciaux ───────────────────────────────────────────────────────
   hse:            flag("VITE_FEATURE_HSE"),

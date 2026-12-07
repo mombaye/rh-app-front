@@ -22,6 +22,7 @@ import {
   ClipboardList,
   Ticket,
   MessageSquareHeart,
+  UserPlus,
 } from "lucide-react";
 import logo from "@/assets/images/logo-camusat.png";
 import { FEATURES, COUNTRY } from "@/config/features";
@@ -152,6 +153,11 @@ export default function Sidebar() {
       path: "/rh/documents",
       icon: <FileStack size={20} />,
     },
+    ...(FEATURES.recruitment ? [{
+      label: "Recrutement",
+      path: "/rh/recrutement",
+      icon: <UserPlus size={20} />,
+    }] : []),
     ...(FEATURES.attestations ? [{
       label: "Demandes Attestations",
       path: "/rh/attestations",

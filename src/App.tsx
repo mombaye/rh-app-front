@@ -91,6 +91,8 @@ const RhMyMissionsPage          = lazy(() => import("@/pages/rh/RhMyMissionsPage
 const RhServiceLeavesPage       = lazy(() => import("@/pages/rh/RhServiceLeavesPage"));
 const RhAnticipationPage        = lazy(() => import("@/pages/rh/RhAnticipationPage"));
 const RhAttestationsPage        = lazy(() => import("@/pages/rh/RhAttestationsPage"));
+const RhRecruitmentPage         = lazy(() => import("@/pages/rh/RhRecruitmentPage"));
+const RecruitmentPublicPage     = lazy(() => import("@/pages/public/RecruitmentPublicPage"));
 const RhMissionsPage            = lazy(() => import("@/pages/rh/RhMissionsPage"));
 const RhOmPointagePage          = lazy(() => import("@/pages/rh/RhOmPointagePage"));
 const RhOmForfaitsPage          = lazy(() => import("@/pages/rh/RhOmForfaitsPage"));
@@ -196,6 +198,10 @@ function App() {
         {/* ── Auth ─────────────────────────────────────────────── */}
         <Route path="/login" element={<LoginPage />} />
         <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+
+        {/* ── Recrutement public (sans compte) ─────────────────── */}
+        {FEATURES.recruitment && <Route path="/recrutements" element={<RecruitmentPublicPage />} />}
+        {FEATURES.recruitment && <Route path="/recrutements/:id" element={<RecruitmentPublicPage />} />}
         <Route
           path="/change-password"
           element={
@@ -335,6 +341,7 @@ function App() {
         <Route path="/rh/contracts"       element={<ProtectedRoute><FirstLoginGuard><RhOnlyRoute><RhContractsPage           /></RhOnlyRoute></FirstLoginGuard></ProtectedRoute>} />
         <Route path="/rh/my-space"       element={<Navigate to="/rh/my-leaves" replace />} />
         <Route path="/rh/documents"      element={<ProtectedRoute><FirstLoginGuard><RhOnlyRoute><RhDocumentsPage      /></RhOnlyRoute></FirstLoginGuard></ProtectedRoute>} />
+        {FEATURES.recruitment && <Route path="/rh/recrutement" element={<ProtectedRoute><FirstLoginGuard><RhOnlyRoute><RhRecruitmentPage /></RhOnlyRoute></FirstLoginGuard></ProtectedRoute>} />}
         {FEATURES.attestations && <Route path="/rh/attestations" element={<ProtectedRoute><FirstLoginGuard><RhOnlyRoute><RhAttestationsPage /></RhOnlyRoute></FirstLoginGuard></ProtectedRoute>} />}
         {FEATURES.missions     && <Route path="/rh/missions"     element={<ProtectedRoute><FirstLoginGuard><RhOnlyRoute><RhMissionsPage     /></RhOnlyRoute></FirstLoginGuard></ProtectedRoute>} />}
         {FEATURES.omPointage && <Route path="/rh/om-pointage"  element={<ProtectedRoute><FirstLoginGuard><RhOnlyRoute><RhOmPointagePage /></RhOnlyRoute></FirstLoginGuard></ProtectedRoute>} />}
