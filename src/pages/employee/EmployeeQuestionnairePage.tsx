@@ -312,8 +312,8 @@ export default function EmployeeQuestionnairePage({ layout: Layout = EmployeeLay
   // ── Mode dynamique ────────────────────────────────────────────────────────
 
   // Sections du template, sans la section 1 (identification auto-remplie)
-  const dynSections: SectionDef[] = dynStructure
-    ? dynStructure.sections.filter((s) => s.num !== "1")
+  const dynSections: SectionDef[] = Array.isArray(dynStructure?.sections)
+    ? dynStructure!.sections.filter((s) => s && s.num !== "1")
     : [];
   const isDynamic = dynSections.length > 0;
   const dynTotal  = isDynamic ? dynSections.length : TOTAL;
@@ -325,7 +325,7 @@ export default function EmployeeQuestionnairePage({ layout: Layout = EmployeeLay
     if (!isDynamic) return true;
     const sec = dynSections[step - 1];
     if (!sec) return true;
-    for (const q of sec.questions) {
+    for (const q of sec.questions ?? []) {
       if (q.type === "checkbox_list") {
         const v = dynAnswers[q.key];
         if (!Array.isArray(v) || v.length === 0) return false;
@@ -412,7 +412,7 @@ export default function EmployeeQuestionnairePage({ layout: Layout = EmployeeLay
     if (!sec) return null;
     return (
       <div className="space-y-5">
-        {sec.questions.map((q) => renderDynamicQuestion(q))}
+        {(sec.questions ?? []).map((q) => renderDynamicQuestion(q))}
       </div>
     );
   };

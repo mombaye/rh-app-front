@@ -1035,7 +1035,7 @@ function PassportDetailModal({ file, onClose }: { file: PassportFile; onClose: (
             {placingCachets && (
               <>
                 <button
-                  onClick={addCachet}
+                  onClick={() => addCachet(activeCachetType ?? "entreprise")}
                   disabled={savingCachets}
                   className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-amber-200 text-amber-700 text-xs font-medium hover:bg-amber-50 transition disabled:opacity-50"
                 >

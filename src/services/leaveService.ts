@@ -198,16 +198,21 @@ export const leaveBalanceService = {
   },
 
   /**
-   * POST /api/leaves/balances/carryover/
-   * Body : { year_from, year_to, employee_id? }
-   * Reporte les soldes non-utilisés d'une année à l'autre.
+   * POST /api/leaves/requests/carry-over/
+   * Reprend le solde restant de year_from sur year_to (= year_from + 1), une seule fois par solde.
+   * Fait aussi automatiquement le 1er janvier.
    */
-  carryover: async (yearFrom: number, yearTo: number, employeeId?: number): Promise<CarryoverResult> => {
-    const body: Record<string, number> = { year_from: yearFrom, year_to: yearTo };
-    if (employeeId) body.employee_id = employeeId;
-    const res = await api.post(`${API}/balances/carryover/`, body, {
-      });
-    return res.data;
+  carryover: async (yearFrom: number, yearTo: number, _employeeId?: number): Promise<CarryoverResult> => {
+    const res = await api.post(`${API}/requests/carry-over/`, { from_year: yearFrom, to_year: yearTo });
+    const d = res.data ?? {};
+    const details: Array<{ reason?: string }> = Array.isArray(d.details) ? d.details : [];
+    return {
+      year_from: d.from_year ?? yearFrom,
+      year_to: d.to_year ?? yearTo,
+      processed: Number(d.count ?? 0),
+      skipped: details.filter((r) => r.reason).length,
+      total_days_carried: Number(d.total_carried ?? 0),
+    };
   },
 };
 

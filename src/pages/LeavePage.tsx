@@ -264,7 +264,8 @@ export default function LeavePage({ contractFilter }: { contractFilter?: Contrac
       setRequests(Array.isArray(data) ? data : []);
       setSummary(sum);
     } catch (err: any) {
-      const msg = err?.response?.data?.detail ?? err?.response?.data?.error ?? "Erreur de chargement.";
+      const raw = err?.response?.data?.detail ?? err?.response?.data?.error;
+      const msg = typeof raw === "string" && raw ? raw : "Erreur de chargement.";
       setFetchError(msg); setRequests([]);
     } finally { setLoading(false); }
   }, [contractType, statusFilter, filterLeaveTypeId, filterStartDate, filterEndDate, filterDepartment, filterEmployeeName, filterYear]);
@@ -1268,11 +1269,12 @@ function JustificationsTab({ onOpenDetail, contractType }: JustificationsTabProp
       // Fetch all approved leaves and filter client-side for those requiring justification
       const all = await leaveRequestService.getAll({ status: "APPROVED", contract_type: contractType });
       const withJustif = (Array.isArray(all) ? all : []).filter(
-        (r) => r.leave_type.requires_justification
+        (r) => r?.leave_type?.requires_justification
       );
       setRequests(withJustif);
     } catch (e: any) {
-      setError(e?.response?.data?.detail ?? "Erreur de chargement");
+      const raw = e?.response?.data?.detail;
+      setError(typeof raw === "string" && raw ? raw : "Erreur de chargement");
     } finally {
       setLoading(false);
     }
@@ -2280,7 +2282,7 @@ function MigrationImportModal({ onClose, onImported }: { onClose: () => void; on
                   <p className="text-[11px] text-red-500 font-semibold mt-0.5">Erreur(s)</p>
                 </div>
                 <div className="bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
-                  <p className="text-2xl font-black text-slate-700">{preview.results.length}</p>
+                  <p className="text-2xl font-black text-slate-700">{(preview.results ?? []).length}</p>
                   <p className="text-[11px] text-slate-500 font-semibold mt-0.5">Total lignes</p>
                 </div>
               </div>
@@ -2318,7 +2320,7 @@ function MigrationImportModal({ onClose, onImported }: { onClose: () => void; on
                       </tr>
                     </thead>
                     <tbody>
-                      {preview.results.map((row) => (
+                      {(preview.results ?? []).map((row) => (
                         <tr key={row.row} className={`border-b border-slate-100 ${
                           row.status === "ok" ? "hover:bg-slate-50" : "bg-red-50"
                         }`}>
@@ -2330,16 +2332,16 @@ function MigrationImportModal({ onClose, onImported }: { onClose: () => void; on
                           </td>
                           <td className="px-2 py-1.5 border-r border-slate-100 text-center">{matchBadge(row)}</td>
                           <td className="px-2 py-1.5 border-r border-slate-100 text-center font-mono text-slate-600">
-                            {row.current_remaining !== null ? row.current_remaining.toFixed(2) : "—"}
+                            {row.current_remaining != null ? Number(row.current_remaining).toFixed(2) : "—"}
                           </td>
                           <td className="px-2 py-1.5 border-r border-slate-100 text-center font-mono font-bold text-slate-800">
-                            {row.new_remaining !== null ? row.new_remaining.toFixed(2) : "—"}
+                            {row.new_remaining != null ? Number(row.new_remaining).toFixed(2) : "—"}
                           </td>
                           <td className={`px-2 py-1.5 text-center font-mono font-bold ${
                             (row.delta ?? 0) > 0 ? "text-emerald-600" : (row.delta ?? 0) < 0 ? "text-red-600" : "text-slate-400"
                           }`}>
-                            {row.delta !== undefined
-                              ? `${row.delta > 0 ? "+" : ""}${row.delta.toFixed(2)}`
+                            {row.delta != null
+                              ? `${Number(row.delta) > 0 ? "+" : ""}${Number(row.delta).toFixed(2)}`
                               : "—"}
                           </td>
                         </tr>
@@ -2464,8 +2466,8 @@ function LeaveHistoryModal({ employeeId, employeeName, onClose }: {
                         </span>
                         {req.leave_type && (
                           <span className="inline-flex items-center px-2 py-0.5 rounded-lg text-xs font-semibold"
-                            style={{ backgroundColor: (req.leave_type.color ?? "#6b7280") + "20", color: req.leave_type.color ?? "#6b7280" }}>
-                            {req.leave_type.label}
+                            style={{ backgroundColor: (req.leave_type?.color ?? "#6b7280") + "20", color: req.leave_type?.color ?? "#6b7280" }}>
+                            {req.leave_type?.label ?? "—"}
                           </span>
                         )}
                       </div>

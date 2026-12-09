@@ -120,7 +120,7 @@ function CreateModal({ employeeId, onClose, onSaved }: CreateModalProps) {
       onSaved();
     } catch (err: any) {
       const msg = err?.response?.data?.datetime_return?.[0] || err?.response?.data?.detail || "Erreur lors de la soumission.";
-      setFormError(msg);
+      setFormError(String(msg)); // detail DRF peut être une liste/objet
     } finally { setSaving(false); }
   };
 

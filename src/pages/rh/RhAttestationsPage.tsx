@@ -896,7 +896,7 @@ export default function RhAttestationsPage() {
                       {Object.entries(detailTarget.extra_data).map(([k, v]) => (
                         <div key={k} className="bg-gray-50 rounded-xl px-3 py-2">
                           <p className="text-xs text-gray-400 mb-0.5">{EXTRA_LABELS[k] || k.replace(/_/g, " ")}</p>
-                          <p className="text-sm font-medium text-gray-700">{v}</p>
+                          <p className="text-sm font-medium text-gray-700">{v !== null && typeof v === "object" ? JSON.stringify(v) : String(v ?? "")}</p>
                         </div>
                       ))}
                     </div>

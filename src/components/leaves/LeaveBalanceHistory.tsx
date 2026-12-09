@@ -1,7 +1,7 @@
 // src/components/leaves/LeaveBalanceHistory.tsx
 // Historique des mouvements de solde + gestion du report d'année
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { leaveBalanceService } from "@/services/leaveService";
 import { LeaveBalance, LeaveBalanceHistory as HistoryItem } from "@/types/leave";
@@ -45,11 +45,12 @@ export function LeaveBalanceHistoryModal({ balance, onClose }: Props) {
     }
   };
 
-  // Load on mount
-  if (!loaded && !loading) { load(); }
+  // Load on mount (dans un effet : un appel pendant le rendu bouclait en cas d'erreur)
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useEffect(() => { load(); }, []);
 
   const fmt = (d: string) =>
-    new Date(d).toLocaleDateString("fr-FR", { day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+    !d || isNaN(new Date(d).getTime()) ? "—" : new Date(d).toLocaleDateString("fr-FR", { day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
 
   return (
     <div
@@ -189,8 +190,8 @@ export function LeaveCarryoverPanel({ onDone }: CarryoverProps) {
           Report de soldes d'une année à l'autre
         </h4>
         <p className="text-xs text-slate-500 mt-1">
-          Transfère automatiquement les jours restants (dans la limite du paramètre
-          "Jours reportables" de chaque type de congé).
+          Reprend les jours restants tels quels sur l'année suivante (continuité du solde).
+          Fait automatiquement le 1er janvier ; un solde déjà reporté n'est jamais reporté deux fois.
         </p>
       </div>
 
@@ -249,8 +250,8 @@ export function LeaveCarryoverPanel({ onDone }: CarryoverProps) {
             className="bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3 text-sm text-emerald-700 space-y-1"
           >
             <p className="font-bold">Report terminé ✓</p>
-            <p>✔ {result.processed} solde(s) mis à jour · {result.total_days_carried.toFixed(1)} jours reportés</p>
-            <p className="text-xs text-emerald-500">⚠ {result.skipped} solde(s) ignoré(s) (déjà fait, aucun restant, ou type sans report)</p>
+            <p>✔ {result.processed} solde(s) mis à jour · {Number(result.total_days_carried ?? 0).toFixed(1)} jours reportés</p>
+            <p className="text-xs text-emerald-500">⚠ {result.skipped} solde(s) ignoré(s) (déjà reporté)</p>
           </motion.div>
         )}
       </AnimatePresence>

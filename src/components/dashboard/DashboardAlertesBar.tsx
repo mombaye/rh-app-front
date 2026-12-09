@@ -6,6 +6,7 @@ import { FaHourglass, FaFileContract, FaBell } from "react-icons/fa";
 import { useAlertes } from "@/contexts/AlertesContext";
 
 function fmtDate(iso: string): string {
+  if (!iso) return "—";
   const [y, m, d] = iso.split("-");
   return `${d}/${m}/${y}`;
 }

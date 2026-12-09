@@ -492,7 +492,7 @@ export default function LeavesMigrationPage() {
 
   const q        = search.trim().toLowerCase();
   const filtered = rows.filter(r => {
-    if (q && !(r.employee.toLowerCase().includes(q) || (r.matricule ?? "").toLowerCase().includes(q))) {
+    if (q && !((r.employee ?? "").toLowerCase().includes(q) || (r.matricule ?? "").toLowerCase().includes(q))) {
       return false;
     }
     if (posteFiltre !== "TOUS" && (r.poste ?? "").trim() !== posteFiltre) return false;
@@ -843,16 +843,17 @@ export default function LeavesMigrationPage() {
                       )}
                       {paginated.map((row, idx) => {
                         const isOk           = row.status === "ok";
-                        const acquired       = row.acquired ?? 0;
-                        const soldeAnterieur = row.solde_anterieur ?? 0;
+                        // Number(...) : les lignes restaurées d'une session peuvent contenir des chaînes / null
+                        const acquired       = Number(row.acquired ?? 0) || 0;
+                        const soldeAnterieur = Number(row.solde_anterieur ?? 0) || 0;
                         const soldeActuel    = soldeAnterieur + acquired;
                         // Source unique de vérité : helpers partagés
-                        const fileTaken      = rowFileTaken(row);
-                        const sysTaken       = rowSysTaken(row);
-                        const taken          = rowTaken(row);
-                        const congeRestant   = rowRestant(row);
-                        const nom    = row.nom    ?? row.employee.split(" ")[0] ?? "";
-                        const prenom = row.prenom ?? row.employee.split(" ").slice(1).join(" ");
+                        const fileTaken      = Number(rowFileTaken(row)) || 0;
+                        const sysTaken       = Number(rowSysTaken(row)) || 0;
+                        const taken          = Number(rowTaken(row)) || 0;
+                        const congeRestant   = Number(rowRestant(row)) || 0;
+                        const nom    = row.nom    ?? (row.employee ?? "").split(" ")[0] ?? "";
+                        const prenom = row.prenom ?? (row.employee ?? "").split(" ").slice(1).join(" ");
                         return (
                           <motion.tr
                             key={row.row}

@@ -22,7 +22,7 @@ export function AlertesProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     getAlertesPeriodeEssai(30)
-      .then((r) => setAlertes(r.results))
+      .then((r) => setAlertes(Array.isArray(r?.results) ? r.results : []))
       .catch(() => setAlertes([]))
       .finally(() => setLoading(false));
   }, []);

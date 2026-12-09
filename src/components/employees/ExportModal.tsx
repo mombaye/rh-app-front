@@ -51,7 +51,8 @@ const LS_KEY = "erh_export_presets";
 
 function loadPresets(): ExportPreset[] {
   try {
-    return JSON.parse(localStorage.getItem(LS_KEY) ?? "[]");
+    const v = JSON.parse(localStorage.getItem(LS_KEY) ?? "[]");
+    return Array.isArray(v) ? v : [];
   } catch { return []; }
 }
 function savePresets(p: ExportPreset[]) {

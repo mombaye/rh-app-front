@@ -148,7 +148,7 @@ export default function EmployeeHistoryModal({ open, employee, onClose }: Props)
                 <ol className="relative border-l-2 border-slate-100 ml-3 space-y-0">
                   {history.map((entry, idx) => {
                     const isOpen = expanded.has(entry.id);
-                    const changedFields = Object.keys(entry.changes);
+                    const changedFields = Object.keys(entry.changes ?? {});
                     const date = new Date(entry.modified_at);
                     const isFirst = idx === 0;
 
@@ -210,7 +210,7 @@ export default function EmployeeHistoryModal({ open, employee, onClose }: Props)
                               >
                                 <div className="border-t border-slate-100 divide-y divide-slate-50">
                                   {changedFields.map((field) => {
-                                    const { old: oldVal, new: newVal } = entry.changes[field];
+                                    const { old: oldVal, new: newVal } = entry.changes?.[field] ?? {};
                                     return (
                                       <div
                                         key={field}

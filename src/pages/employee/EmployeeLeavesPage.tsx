@@ -151,7 +151,7 @@ function parseLeaveError(err: any): string {
   if (!data && !status) return "Impossible de contacter le serveur. Vérifiez votre connexion.";
 
   // Erreurs champ par champ
-  const fieldMsg =
+  const rawMsg =
     data?.non_field_errors?.[0] ||
     data?.start_date?.[0] ||
     data?.end_date?.[0] ||
@@ -160,6 +160,11 @@ function parseLeaveError(err: any): string {
     data?.employee_id?.[0] ||
     data?.detail ||
     (typeof data === "string" ? data : null);
+  // detail peut être une liste ou un objet DRF : on force une chaîne
+  const fieldMsg: string | null = !rawMsg ? null
+    : typeof rawMsg === "string" ? rawMsg
+    : Array.isArray(rawMsg) ? String(rawMsg[0] ?? "")
+    : String(rawMsg);
 
   if (fieldMsg) {
     // Traduit les messages backend courants en français plus clairs

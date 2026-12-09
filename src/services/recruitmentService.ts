@@ -205,10 +205,10 @@ export function apiError(err: any, fallback = "Une erreur est survenue."): strin
   const d = err?.response?.data;
   if (!d) return fallback;
   if (typeof d === "string") return fallback;
-  if (d.error) return d.error;
-  if (d.detail) return d.detail;
+  const text = (v: unknown): string => (Array.isArray(v) ? text(v[0]) : v && typeof v === "object" ? text(Object.values(v)[0]) : String(v ?? ""));
+  if (d.error) return text(d.error) || fallback;
+  if (d.detail) return text(d.detail) || fallback;
   const first = Object.entries(d)[0];
   if (!first) return fallback;
-  const [, v] = first;
-  return Array.isArray(v) ? String(v[0]) : String(v);
+  return text(first[1]) || fallback;
 }

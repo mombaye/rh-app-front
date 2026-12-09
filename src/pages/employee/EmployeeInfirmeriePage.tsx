@@ -33,7 +33,8 @@ function getNextTuesdays(count = 8): string[] {
   // Avancer jusqu'au prochain mardi
   while (d.getDay() !== 2) d.setDate(d.getDate() + 1);
   while (result.length < count) {
-    result.push(d.toISOString().slice(0, 10));
+    // Date locale (toISOString décalerait au lundi en UTC+N)
+    result.push(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`);
     d.setDate(d.getDate() + 7);
   }
   return result;
@@ -93,7 +94,7 @@ function BookingModal({ employeeId, onClose, onSaved }: BookingModalProps) {
         || err?.response?.data?.creneau?.[0]
         || err?.response?.data?.date?.[0]
         || "Erreur lors de la prise de rendez-vous.";
-      setError(msg);
+      setError(String(msg)); // detail DRF peut être une liste/objet
     } finally {
       setSaving(false);
     }

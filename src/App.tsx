@@ -1,5 +1,6 @@
 import { lazy, Suspense } from "react";
-import { Routes, Route, Navigate } from "react-router-dom";
+import { Routes, Route, Navigate, useLocation } from "react-router-dom";
+import ErrorBoundary from "@/components/ErrorBoundary";
 import ChangePasswordPage from "@/components/users/ChangePasswordPage";
 import { Toaster } from "react-hot-toast";
 import ProtectedRoute from "@/components/ProtectedRoute";
@@ -175,10 +176,13 @@ function MgrRoute({ children }: { children: React.ReactNode }) {
 }
 
 function App() {
+  // Une erreur dans une page n'affiche plus une page blanche ; changer de page efface l'erreur
+  const { pathname } = useLocation();
   return (
     <>
       <Toaster position="top-right" reverseOrder={false} />
-      <AssistantChatWidget />
+      <ErrorBoundary><AssistantChatWidget /></ErrorBoundary>
+      <ErrorBoundary key={pathname}>
       <Suspense fallback={<PageLoader />}>
       <Routes>
         {/* ── Admin Portal ─────────────────────────────────────── */}
@@ -469,6 +473,7 @@ function App() {
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       </Suspense>
+      </ErrorBoundary>
     </>
   );
 }

@@ -152,7 +152,7 @@ function MissionFormModal({ mode, initial, employeeId, onClose, onSaved }: Missi
       const msg = err?.response?.data?.detail
         || err?.response?.data?.non_field_errors?.[0]
         || "Erreur lors de la création.";
-      setError(msg);
+      setError(String(msg)); // detail DRF peut être une liste/objet
     } finally {
       setSaving(false);
     }

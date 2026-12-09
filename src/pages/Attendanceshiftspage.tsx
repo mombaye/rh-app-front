@@ -398,9 +398,11 @@ function exportMonthlyDetailXLSX(data: MonthlyDetailResponse, period: PeriodInfo
 
 // ─── Helpers période ─────────────────────────────────────────────────────────
 function isoWeekBounds(ws: string) {
-  const [y, wn] = ws.split("-W").map(Number);
-  const fw = new Date(y, 0, 1);
+  const [y, wn] = (ws ?? "").split("-W").map(Number);
+  let fw = new Date(y, 0, 1);
   fw.setDate(fw.getDate() + (wn - 1) * 7 - fw.getDay() + 1);
+  // Semaine saisie invalide (champ vide / incomplet) → semaine courante, évite un RangeError
+  if (isNaN(fw.getTime())) { fw = new Date(); fw.setDate(fw.getDate() - ((fw.getDay() || 7) - 1)); }
   const lw = new Date(fw); lw.setDate(lw.getDate() + 6);
   return { start: fw.toISOString().split("T")[0], end: lw.toISOString().split("T")[0] };
 }
@@ -2441,7 +2443,7 @@ export default function AttendanceShiftsPage() {
       return nowMin < (win[team] ?? 0);
     };
     const shiftOrder: Record<string, number> = { jour: 0, soir1: 1, soir2: 2 };
-    return shiftData.records.map((r): FlatRecord => {
+    return (shiftData.records ?? []).map((r): FlatRecord => {
       const proj = (() => {
         const p = (r as any).project ?? (r as any).projet ?? (r as any).project_name ?? (r as any).site ?? null;
         return p ? String(p).toUpperCase() : (projectMap.get(r.matricule) ?? "—");
@@ -2449,7 +2451,7 @@ export default function AttendanceShiftsPage() {
       const lateMin = r.late_minutes ?? 0;
       const overtimeMin = r.out_time ? computeOvertimeMinutes(r.out_time, 17, 30) : 0;
       return {
-        employee_id: r.employee_id, matricule: r.matricule || "", full_name: r.full_name,
+        employee_id: r.employee_id, matricule: r.matricule || "", full_name: r.full_name ?? "",
         department: (r.department ?? departmentMap.get(r.matricule) ?? "—").toUpperCase(), project: proj,
         status: (() => {
           if (r.status === "absent" && shiftNotStarted(r.shift_team)) return "pending";
@@ -2503,8 +2505,8 @@ export default function AttendanceShiftsPage() {
       not_working_days: r.not_working_days ?? 0,
       delta_minutes: r.delta_minutes ?? 0, expected_minutes: r.expected_minutes ?? 0,
     });
-    if (viewMode === "weekly"  && weeklyData)  return weeklyData.by_employee.map(map);
-    if (viewMode === "monthly" && monthlyData) return monthlyData.by_employee.map(map);
+    if (viewMode === "weekly"  && weeklyData)  return (weeklyData.by_employee ?? []).map(map);
+    if (viewMode === "monthly" && monthlyData) return (monthlyData.by_employee ?? []).map(map);
     return [];
   }, [viewMode, weeklyData, monthlyData, assignments, departmentMap, projectMap]);
 
@@ -2521,7 +2523,7 @@ export default function AttendanceShiftsPage() {
   // ── KPIs ──────────────────────────────────────────────────────────────────────
   const kpis = useMemo(() => {
     if (viewMode === "daily" && shiftData) {
-      return { total: shiftData.kpis.total, absent: shiftData.kpis.absent, late: shiftData.kpis.late, anomaly: shiftData.kpis.anomalies };
+      return { total: shiftData.kpis?.total ?? 0, absent: shiftData.kpis?.absent ?? 0, late: shiftData.kpis?.late ?? 0, anomaly: shiftData.kpis?.anomalies ?? 0 };
     }
     return { total: summaryRecords.length, absent: 0, late: 0, anomaly: 0 };
   }, [viewMode, shiftData, summaryRecords]);

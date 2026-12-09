@@ -97,7 +97,7 @@ export default function AlertesEmployesPage() {
   const fetchAlertes = async () => {
     try {
       const r = await getAlertesPeriodeEssai(30);
-      setAlertes(r.results);
+      setAlertes(Array.isArray(r?.results) ? r.results : []);
     } catch {
       setAlertes([]);
     }

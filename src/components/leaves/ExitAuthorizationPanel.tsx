@@ -594,7 +594,7 @@ export default function ExitAuthorizationPanel({
   const MAX_HOURS = 3;
 
   // Calcule le datetime-local max autorisé (exit + 3h)
-  const maxReturn = datetimeExit
+  const maxReturn = datetimeExit && !isNaN(new Date(datetimeExit).getTime())
     ? new Date(new Date(datetimeExit).getTime() + MAX_HOURS * 60 * 60 * 1000)
         .toISOString().slice(0, 16)
     : undefined;

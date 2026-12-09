@@ -160,7 +160,7 @@ function ApplyForm({ offer }: { offer: PublicJobOffer }) {
         : "Nous n'avons pas pu lire le texte de votre CV (document scanné ?). Merci de remplir le formulaire.");
       setStep("form");
     } catch (e) {
-      setError(apiError(e, "Lecture du CV impossible."));
+      setError(String(apiError(e, "Lecture du CV impossible.")));
       setCv(null);
     } finally {
       setParsing(false);
@@ -180,7 +180,7 @@ function ApplyForm({ offer }: { offer: PublicJobOffer }) {
       setStep("done");
       window.scrollTo({ top: 0, behavior: "smooth" });
     } catch (err) {
-      setError(apiError(err, "Envoi impossible, réessayez."));
+      setError(String(apiError(err, "Envoi impossible, réessayez.")));
     } finally {
       setSending(false);
     }
@@ -309,7 +309,7 @@ function ApplyForm({ offer }: { offer: PublicJobOffer }) {
                 ) : q.type === "choice" ? (
                   <select className={input} value={v} onChange={(e) => setA(e.target.value)}>
                     <option value="">— Choisir —</option>
-                    {q.options.map((o) => <option key={o} value={o}>{o}</option>)}
+                    {(q.options ?? []).map((o) => <option key={o} value={o}>{o}</option>)}
                   </select>
                 ) : q.type === "number" ? (
                   <input type="number" className={input} value={v} onChange={(e) => setA(e.target.value)} />
@@ -491,7 +491,7 @@ function TrackPage() {
       toast.success((await publicRecruitmentService.resendCodes(email.trim())).message, { duration: 7000 });
       setEmail("");
     } catch (err) {
-      toast.error(apiError(err, "Envoi impossible, réessayez plus tard."));
+      toast.error(String(apiError(err, "Envoi impossible, réessayez plus tard.")));
     } finally {
       setSending(false);
     }

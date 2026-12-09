@@ -187,7 +187,7 @@ export default function EmployeesTable({
   const [exportCols,    setExportCols]    = useState<EmpExportColKey[]>([...EMP_DEFAULT_COLS]);
   const [exportStatus,  setExportStatus]  = useState<"ACTIVE" | "EXITED" | "ALL">("ALL");
   const [exportPresets, setExportPresets] = useState<ExportPreset[]>(() => {
-    try { const r = localStorage.getItem(PRESET_STORAGE_KEY); return r ? JSON.parse(r) : []; }
+    try { const r = localStorage.getItem(PRESET_STORAGE_KEY); if (!r) return []; const v = JSON.parse(r); return Array.isArray(v) ? v : []; }
     catch { return []; }
   });
   const [savingPreset,  setSavingPreset]  = useState(false);

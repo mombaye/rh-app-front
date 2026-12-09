@@ -1265,7 +1265,7 @@ export default function DashboardPage() {
     { key: "soir2", label: "22H-08H", color: "#7c3aed", bg: "bg-violet-50", text: "text-violet-800"},
   ].map((t) => ({
     ...t,
-    kpi: shiftDaily?.kpis.by_team[t.key as "jour" | "soir1" | "soir2"] ?? null,
+    kpi: shiftDaily?.kpis?.by_team?.[t.key as "jour" | "soir1" | "soir2"] ?? null,
   }));
 
   // ── Derived: Weekly ─────────────────────────────────────────────────────────
@@ -1287,7 +1287,7 @@ export default function DashboardPage() {
 
   // ── Derived: Monthly ────────────────────────────────────────────────────────
   const heuresMens = (monthly?.by_week ?? []).map((w) => ({
-    sem:         `S${w.week.split("W")[1] ?? ""}`,
+    sem:         `S${(w.week ?? "").split("W")[1] ?? ""}`,
     travaillees: Math.round(w.worked_minutes / 60),
     attendues:   Math.round(w.expected_minutes / 60),
   }));

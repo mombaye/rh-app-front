@@ -72,7 +72,7 @@ function LeaveDates({ leave }: { leave: LeaveRequest }) {
 }
 
 function initials(name: string) {
-  return name.split(" ").map((n) => n[0]).join("").slice(0, 2).toUpperCase();
+  return (name ?? "").split(" ").map((n) => n[0]).join("").slice(0, 2).toUpperCase();
 }
 
 function fmtDays(n: number) {

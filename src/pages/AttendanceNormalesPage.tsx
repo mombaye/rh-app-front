@@ -276,9 +276,11 @@ function WeekProgressBar({ minutes, maxMinutes }: { minutes: number; maxMinutes:
 
 // ─── Helpers période ─────────────────────────────────────────────────────────
 function isoWeekBounds(ws: string) {
-  const [y, wn] = ws.split("-W").map(Number);
-  const fw = new Date(y, 0, 1);
+  const [y, wn] = (ws ?? "").split("-W").map(Number);
+  let fw = new Date(y, 0, 1);
   fw.setDate(fw.getDate() + (wn - 1) * 7 - fw.getDay() + 1);
+  // Semaine saisie invalide (champ vide / incomplet) → semaine courante, évite un RangeError
+  if (isNaN(fw.getTime())) { fw = new Date(); fw.setDate(fw.getDate() - ((fw.getDay() || 7) - 1)); }
   const lw = new Date(fw); lw.setDate(lw.getDate() + 6);
   return { start: fw.toISOString().split("T")[0], end: lw.toISOString().split("T")[0] };
 }
@@ -1644,7 +1646,7 @@ export default function AttendanceNormalesPage() {
 
     getShiftDailyStats({ date: isoToday() })
       .then((res) => {
-        const set = new Set<string>(res.records.map((r: { matricule: string }) => r.matricule));
+        const set = new Set<string>((res?.records ?? []).map((r: { matricule: string }) => r.matricule));
         setShiftMatricules(set);
       }).catch(console.error);
   }, [loadEmployeeMaps]);
@@ -1707,9 +1709,9 @@ export default function AttendanceNormalesPage() {
       };
     };
 
-    if (viewMode === "daily"   && daily)   return daily.records.filter(isNormal).map((r) => map(r, true));
-    if (viewMode === "weekly"  && weekly)  return weekly.by_employee.filter(isNormal).map((r: any) => map(r, false));
-    if (viewMode === "monthly" && monthly) return monthly.by_employee.filter(isNormal).map((r: any) => map(r, false));
+    if (viewMode === "daily"   && daily)   return (daily.records ?? []).filter(isNormal).map((r) => map(r, true));
+    if (viewMode === "weekly"  && weekly)  return (weekly.by_employee ?? []).filter(isNormal).map((r: any) => map(r, false));
+    if (viewMode === "monthly" && monthly) return (monthly.by_employee ?? []).filter(isNormal).map((r: any) => map(r, false));
     return [];
   }, [viewMode, daily, weekly, monthly, emailMap, phoneMap, effectiveSchedule, shiftMatricules, projectMap]);
 
@@ -1724,7 +1726,7 @@ export default function AttendanceNormalesPage() {
     };
 
     if (viewMode === "weekly" && weekly) {
-      return weekly.by_employee.filter(isNormal).map((r: any) => ({
+      return (weekly.by_employee ?? []).filter(isNormal).map((r: any) => ({
         employee_id:    r.employee_id,
         matricule:      r.matricule ?? "",
         full_name:      r.full_name ?? "",
@@ -1741,7 +1743,7 @@ export default function AttendanceNormalesPage() {
       }));
     }
     if (viewMode === "monthly" && monthly) {
-      return monthly.by_employee.filter(isNormal).map((r: any) => ({
+      return (monthly.by_employee ?? []).filter(isNormal).map((r: any) => ({
         employee_id:      r.employee_id,
         matricule:        r.matricule ?? "",
         full_name:        r.full_name ?? "",
@@ -1764,7 +1766,7 @@ export default function AttendanceNormalesPage() {
     const total = allRecords.length;
     if (viewMode === "daily" && daily) {
       const absent = allRecords.filter((r) => r.status === "absent").length;
-      return { total, absent, late: allRecords.filter((r) => r.computed_late_minutes > 0).length, anomaly: daily.kpis.anomalies };
+      return { total, absent, late: allRecords.filter((r) => r.computed_late_minutes > 0).length, anomaly: daily.kpis?.anomalies ?? 0 };
     }
     const emp = (viewMode === "weekly" ? weekly?.by_employee : monthly?.by_employee) as any[] | undefined;
     if (emp) {
