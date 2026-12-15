@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import toast from "react-hot-toast";
 import { ImSpinner2 } from "react-icons/im";
-import logo from "@/assets/images/logo-camusat.png";
+import CamusatLogo from "@/components/CamusatLogo";
 import { COUNTRY } from "@/config/features";
 import TagInput from "@/components/recruitment/TagInput";
 import {
@@ -40,7 +40,7 @@ function Shell({ children }: { children: React.ReactNode }) {
       <header className="border-b border-gray-100 bg-white">
         <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
           <Link to="/recrutements" className="flex items-center gap-3">
-            <img src={logo} alt="Camusat" className="h-9 w-auto" />
+            <CamusatLogo alt="Camusat" className="h-9 w-auto" />
             <span className="hidden text-sm font-semibold text-[#003c71] sm:inline">Carrières · {COUNTRY.name}</span>
           </Link>
           <Link to="/recrutements/suivi"

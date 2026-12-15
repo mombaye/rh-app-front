@@ -7,7 +7,7 @@ import toast, { Toaster } from "react-hot-toast";
 import { useNavigate } from "react-router-dom";
 import { useAdminAuth } from "@/contexts/useAdminAuth";
 import { ShieldCheck } from "lucide-react";
-import logo from "@/assets/images/logo-camusat.png";
+import CamusatLogo from "@/components/CamusatLogo";
 import { COUNTRY } from "@/config/features";
 
 export default function AdminLoginPage() {
@@ -60,7 +60,7 @@ export default function AdminLoginPage() {
       >
         <Card className="shadow-xl rounded-2xl border-0">
           <CardContent className="p-5 sm:p-8 flex flex-col items-center">
-            <img src={logo} alt="Camusat" className="h-16 mb-4 object-contain" />
+            <CamusatLogo alt="Camusat" className="h-16 mb-4 object-contain" />
 
             <div className="flex items-center gap-2 mb-1">
               <ShieldCheck size={22} className="text-camublue-900" />

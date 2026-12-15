@@ -10,7 +10,7 @@ import {
   Menu,
   LogOut,
 } from "lucide-react";
-import logo from "@/assets/images/logo-camusat.png";
+import CamusatLogo from "@/components/CamusatLogo";
 import { useAdminAuth } from "@/contexts/useAdminAuth";
 import { useState, useEffect } from "react";
 
@@ -187,7 +187,7 @@ export default function AdminSidebar() {
       {/* Desktop sidebar */}
       <aside className="bg-white shadow-md w-64 min-h-screen hidden md:flex md:flex-col border-r">
         <div className="py-6 px-4 flex flex-col items-center gap-2">
-          <img src={logo} alt="Camusat" className="w-full max-h-20 object-contain" />
+          <CamusatLogo wrapperClassName="block w-full" alt="Camusat" className="w-full max-h-20 object-contain" />
           <div className="flex items-center gap-1.5 text-camublue-900 text-xs font-semibold">
             <ShieldCheck size={13} />
             Administration
@@ -203,7 +203,7 @@ export default function AdminSidebar() {
         } md:hidden`}
       >
         <div className="flex items-center justify-between py-6 px-4">
-          <img src={logo} alt="Camusat" className="w-full max-h-16 object-contain" />
+          <CamusatLogo wrapperClassName="block w-full" alt="Camusat" className="w-full max-h-16 object-contain" />
           <button onClick={() => setMobileOpen(false)}>
             <X size={28} className="text-camublue-900" />
           </button>

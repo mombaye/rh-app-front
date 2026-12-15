@@ -2,7 +2,7 @@
 import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
-import logo from "@/assets/images/logo-camusat.png";
+import CamusatLogo from "@/components/CamusatLogo";
 import { COUNTRY } from "@/config/features";
 
 export default function WelcomePage() {
@@ -25,12 +25,12 @@ export default function WelcomePage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          <img
-            src={logo}
-            alt="Camusat"
-            className="h-28 w-auto mx-auto mb-8"
-            draggable={false}
-          />
+          <CamusatLogo
+      
+      alt="Camusat"
+      className="h-28 w-auto mx-auto mb-8"
+      draggable={false}
+     />
           <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
             Portail Collaborateur{" "}
             <span className="text-camublue-900">— {COUNTRY.name}</span>

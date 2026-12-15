@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link, useNavigate } from "react-router-dom";
 import { ArrowLeft, Mail, ShieldCheck, KeyRound, Eye, EyeOff, CheckCircle, Loader2, RefreshCw } from "lucide-react";
-import logo from "@/assets/images/logo-camusat.png";
+import CamusatLogo from "@/components/CamusatLogo";
 import { forgotPassword, verifyOtp, resetPasswordOtp } from "@/services/userService";
 import { COUNTRY } from "@/config/features";
 
@@ -218,7 +218,7 @@ export default function ForgotPasswordPage() {
               >
                 <ArrowLeft size={18} />
               </Link>
-              <img src={logo} alt="Camusat" className="h-8 object-contain" />
+              <CamusatLogo alt="Camusat" className="h-8 object-contain" />
             </div>
 
             {step !== "success" && (

@@ -20,7 +20,7 @@ import {
   FileText,
   Ticket,
 } from "lucide-react";
-import logo from "@/assets/images/logo-camusat.png";
+import CamusatLogo from "@/components/CamusatLogo";
 import { useAuth } from "@/contexts/useAuth";
 import { useState, useEffect } from "react";
 import { getMonQuestionnaire } from "@/services/questionnaireService";
@@ -182,7 +182,7 @@ export default function RhMySpaceSidebar() {
       {/* Desktop */}
       <aside className="bg-white w-64 min-h-screen hidden md:flex md:flex-col border-r border-gray-100 shadow-sm">
         <div className="px-5 py-5 border-b border-gray-100">
-          <img src={logo} alt="Camusat" className="w-full max-h-16 object-contain" />
+          <CamusatLogo wrapperClassName="block w-full" alt="Camusat" className="w-full max-h-16 object-contain" />
         </div>
         <SidebarContent />
       </aside>
@@ -194,7 +194,7 @@ export default function RhMySpaceSidebar() {
         } md:hidden`}
       >
         <div className="flex items-center justify-between px-5 py-5 border-b border-gray-100">
-          <img src={logo} alt="Camusat" className="w-full max-h-14 object-contain" />
+          <CamusatLogo wrapperClassName="block w-full" alt="Camusat" className="w-full max-h-14 object-contain" />
           <button onClick={() => setMobileOpen(false)} className="shrink-0 ml-2">
             <X size={22} className="text-gray-400" />
           </button>

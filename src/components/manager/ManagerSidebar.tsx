@@ -6,7 +6,7 @@ import {
   FolderOpen, ClipboardCheck, X, Menu, UserCircle2, FileStack, LogOut, Users, FileBadge, Clock,
   BookUser, ClipboardList, FileText, Ticket, TableProperties, CalendarRange,
 } from "lucide-react";
-import logo from "@/assets/images/logo-camusat.png";
+import CamusatLogo from "@/components/CamusatLogo";
 import { COUNTRY, FEATURES } from "@/config/features";
 import { useAuth } from "@/contexts/useAuth";
 import { useState, useEffect } from "react";
@@ -157,7 +157,7 @@ export default function ManagerSidebar({ pendingCount = 0 }: ManagerSidebarProps
       {/* Sidebar Desktop */}
       <aside className="bg-white shadow-md w-72 min-h-screen hidden md:flex md:flex-col border-r">
         <div className="pt-6 pb-2 px-4 flex flex-col items-center gap-2">
-          <img src={logo} alt="Camusat" className="w-full max-h-24 object-contain" />
+          <CamusatLogo wrapperClassName="block w-full" alt="Camusat" className="w-full max-h-24 object-contain" />
           <div className="w-full bg-camublue-900/8 border border-camublue-900/15 rounded-full py-1.5 text-center">
             <span className="text-xs font-bold text-camublue-900 tracking-widest uppercase">{COUNTRY.name}</span>
           </div>
@@ -172,7 +172,7 @@ export default function ManagerSidebar({ pendingCount = 0 }: ManagerSidebarProps
         } md:hidden`}
       >
         <div className="flex items-center justify-between pt-6 pb-2 px-4">
-          <img src={logo} alt="Camusat" className="w-full max-h-20 object-contain" />
+          <CamusatLogo wrapperClassName="block w-full" alt="Camusat" className="w-full max-h-20 object-contain" />
           <button onClick={() => setMobileOpen(false)}>
             <X size={28} className="text-[#003c71]" />
           </button>

@@ -9,7 +9,7 @@ import {
   X,
   LogOut,
 } from "lucide-react";
-import logo from "@/assets/images/logo-camusat.png";
+import CamusatLogo from "@/components/CamusatLogo";
 import { useAuth } from "@/contexts/useAuth";
 import { useState, useEffect } from "react";
 
@@ -45,7 +45,7 @@ export default function EmployeeTopNav() {
           {/* Col 1 – Logo */}
           <div className="flex items-center">
             <Link to="/employee/dashboard">
-              <img src={logo} alt="Camusat" className="h-16 object-contain" />
+              <CamusatLogo alt="Camusat" className="h-16 object-contain" />
             </Link>
           </div>
 
@@ -86,7 +86,7 @@ export default function EmployeeTopNav() {
         {/* Mobile bar */}
         <div className="md:hidden flex items-center px-4 h-16">
           <Link to="/employee/dashboard">
-            <img src={logo} alt="Camusat" className="h-10 object-contain" />
+            <CamusatLogo alt="Camusat" className="h-10 object-contain" />
           </Link>
           <div className="flex-1" />
           <button
