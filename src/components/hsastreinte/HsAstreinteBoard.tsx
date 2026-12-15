@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import toast from "react-hot-toast";
 import {
-  CampaignStatus, HsCampaign, HsCell, HsChange, HsCode, HsGrid, HsRow, NO_BL, campaignLabel, frDate,
+  CampaignStatus, ForfaitAmounts, HsCampaign, HsCell, HsChange, HsCode, HsGrid, HsRow, NO_BL, campaignLabel, frDate,
   hsAstreinteService,
 } from "@/services/hsAstreinteService";
 import { exportAttendanceXLSX, periodInfo } from "@/utils/attendanceExport";
@@ -276,7 +276,7 @@ export default function HsAstreinteBoard() {
   const exportExcel = async () => {
     if (!grid || !campaign || rows.length === 0) return;
     // Montant à recevoir (bénéficiaires de forfait), en dernière colonne : réservé à la RH
-    let amounts: Map<number, number> | null = null;
+    let amounts: Map<number, ForfaitAmounts> | null = null;
     if (isRh) {
       try {
         amounts = await hsAstreinteService.getForfaitAmounts(campaign.id);
@@ -303,7 +303,17 @@ export default function HsAstreinteBoard() {
       "H. HS": r.heures_sup_effectuees,
       "H. astreinte": r.heures_astreintes,
       "H. total": r.heures_totales,
-      ...(amounts ? { "Montant à recevoir (FCFA)": amounts.get(r.employee_id) ?? "" } : {}),
+      // Montants (bénéficiaires de forfait) : le détail d'abord, le total tout à droite
+      ...(amounts ? (() => {
+        const a = amounts.get(r.employee_id);
+        return {
+          "Forfait HS (FCFA)": a ? a.forfait_hs : "",
+          "Astreintes avant plafond (FCFA)": a ? a.astreintes_brut : "",
+          "Plafond appliqué": a ? (a.plafond_applique ? "Oui" : "Non") : "",
+          "Astreintes (FCFA)": a ? a.astreintes : "",
+          "Total à recevoir (FCFA)": a ? a.total : "",
+        };
+      })() : {}),
     })), periodInfo(campaign.start_date, campaign.end_date));
   };
 

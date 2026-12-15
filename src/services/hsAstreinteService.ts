@@ -118,6 +118,15 @@ export interface HsBusinessLine {
 }
 
 const BASE = "/api/attendance/hs-astreinte";
+
+export interface ForfaitAmounts {
+  forfait_hs: number;          // forfait HS du service (dès un jour Y)
+  astreintes_payees: number;   // jours d'astreinte payés (Z − Days Off)
+  astreintes_brut: number;     // tarif × jours payés, avant plafond
+  plafond_applique: boolean;
+  astreintes: number;          // montant des astreintes après plafond
+  total: number;               // forfait HS + astreintes
+}
 const accessCache = new Map<number | string, Promise<boolean>>();
 
 export const hsAstreinteService = {
@@ -148,11 +157,17 @@ export const hsAstreinteService = {
   getGrid: async (campaign?: number | null, bl = ""): Promise<HsGrid> =>
     (await api.get(`${BASE}/grid/`, { params: { ...(campaign ? { campaign } : {}), ...(bl ? { bl } : {}) } })).data,
 
-  // Montant à recevoir des bénéficiaires de forfait (RH) : employee_id → montant en FCFA
-  getForfaitAmounts: async (campaign: number): Promise<Map<number, number>> => {
-    const rows: { employee_id: number; montant_a_recevoir: number }[] =
-      (await api.get(`${BASE}/forfaits/`, { params: { campaign } })).data?.rows ?? [];
-    return new Map(rows.map((r) => [r.employee_id, Number(r.montant_a_recevoir) || 0]));
+  // Montants des bénéficiaires de forfait (RH), détaillés : employee_id → forfait HS, astreintes, total (FCFA)
+  getForfaitAmounts: async (campaign: number): Promise<Map<number, ForfaitAmounts>> => {
+    const rows: any[] = (await api.get(`${BASE}/forfaits/`, { params: { campaign } })).data?.rows ?? [];
+    return new Map(rows.map((r) => [r.employee_id, {
+      forfait_hs: Number(r.forfait_hs_amount) || 0,
+      astreintes_payees: Number(r.nb_astreintes_payees) || 0,
+      astreintes_brut: Number(r.montant_astreintes_brut) || 0,
+      plafond_applique: !!r.plafond_applique,
+      astreintes: Number(r.montant_astreintes) || 0,
+      total: Number(r.montant_a_recevoir) || 0,
+    }]));
   },
 
   save: async (campaign: number, changes: HsChange[]): Promise<{ rows: HsRow[]; errors: string[] }> =>
