@@ -2,6 +2,7 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 import App from "./App";
 import VersionWatcher from "@/components/VersionWatcher";
+import ChristmasSnow from "@/components/ChristmasSnow";
 import ErrorBoundary, { reloadOnceForNewVersion } from "@/components/ErrorBoundary";
 import { applyTheme, getTheme } from "@/lib/theme";
 import { getLang, startTranslation } from "@/lib/i18n";
@@ -47,6 +48,7 @@ ready.then(() => ReactDOM.createRoot(document.getElementById("root")!).render(
       <AuthProvider>
         <AdminAuthProvider>
           <VersionWatcher />
+          <ErrorBoundary><ChristmasSnow /></ErrorBoundary>
           <App />
         </AdminAuthProvider>
       </AuthProvider>

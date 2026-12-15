@@ -74,3 +74,12 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Guirlande de Noël (src/components/ChristmasSnow.tsx) */
+.erh-garland span {
+  width: 6px; height: 6px; margin-top: 1px; border-radius: 9999px;
+  box-shadow: 0 0 6px currentColor; opacity: .55;
+  animation: erh-twinkle 2.4s ease-in-out infinite;
+}
+@keyframes erh-twinkle { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .erh-garland span { animation: none; } }
