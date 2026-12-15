@@ -148,6 +148,13 @@ export const hsAstreinteService = {
   getGrid: async (campaign?: number | null, bl = ""): Promise<HsGrid> =>
     (await api.get(`${BASE}/grid/`, { params: { ...(campaign ? { campaign } : {}), ...(bl ? { bl } : {}) } })).data,
 
+  // Montant à recevoir des bénéficiaires de forfait (RH) : employee_id → montant en FCFA
+  getForfaitAmounts: async (campaign: number): Promise<Map<number, number>> => {
+    const rows: { employee_id: number; montant_a_recevoir: number }[] =
+      (await api.get(`${BASE}/forfaits/`, { params: { campaign } })).data?.rows ?? [];
+    return new Map(rows.map((r) => [r.employee_id, Number(r.montant_a_recevoir) || 0]));
+  },
+
   save: async (campaign: number, changes: HsChange[]): Promise<{ rows: HsRow[]; errors: string[] }> =>
     (await api.post(`${BASE}/save/`, { campaign, changes })).data,
 

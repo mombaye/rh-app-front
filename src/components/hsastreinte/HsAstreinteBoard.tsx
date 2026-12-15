@@ -273,8 +273,17 @@ export default function HsAstreinteBoard() {
     else setCampaignId(c.id);
   };
 
-  const exportExcel = () => {
+  const exportExcel = async () => {
     if (!grid || !campaign || rows.length === 0) return;
+    // Montant à recevoir (bénéficiaires de forfait), en dernière colonne : réservé à la RH
+    let amounts: Map<number, number> | null = null;
+    if (isRh) {
+      try {
+        amounts = await hsAstreinteService.getForfaitAmounts(campaign.id);
+      } catch {
+        toast.error("Montants des forfaits indisponibles : export sans la colonne Montant.");
+      }
+    }
     exportAttendanceXLSX("Pointage_HS_Astreinte", rows.map((r) => ({
       "Matricule": r.matricule,
       "Nom": r.nom,
@@ -294,6 +303,7 @@ export default function HsAstreinteBoard() {
       "H. HS": r.heures_sup_effectuees,
       "H. astreinte": r.heures_astreintes,
       "H. total": r.heures_totales,
+      ...(amounts ? { "Montant à recevoir (FCFA)": amounts.get(r.employee_id) ?? "" } : {}),
     })), periodInfo(campaign.start_date, campaign.end_date));
   };
 
