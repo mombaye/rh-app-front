@@ -5,6 +5,8 @@
 // - Coupée si l'utilisateur préfère moins d'animations (réglage du système), mise en pause quand l'onglet est caché.
 // - Petit bouton ❄ en bas à droite pour la couper ou la remettre (choix mémorisé sur l'appareil).
 import { useEffect, useRef, useState } from "react";
+import { useAuth } from "@/contexts/useAuth";
+import bonnet from "@/assets/images/bonnet-noel.png";
 
 const KEY = "erh-noel-off";
 
@@ -107,6 +109,80 @@ function Garland() {
   );
 }
 
+// ── Message de vœux (tous les pays) : une pancarte qui descend du haut, se balance, puis remonte ─────────
+// Elle descend peu après l'arrivée sur la plateforme et juste après la connexion, reste ~9 s, remonte,
+// puis repasse toutes les minutes, sur toutes les pages (connecté ou non).
+// La croix la referme tout de suite ; le bouton ❄ coupe tout (neige, guirlande, pancarte).
+const GREET_FIRST_MS = 1500;
+const GREET_SHOW_MS = 9000;
+const GREET_EVERY_MS = 60 * 1000;
+
+function greeting(d = new Date()): { title: string; text: string } {
+  const newYear = d.getMonth() === 0 || d.getDate() >= 27;
+  const year = d.getMonth() === 0 ? d.getFullYear() : d.getFullYear() + 1;
+  return newYear
+    ? { title: `Bonne année ${year} !`, text: `CAMUSAT vous souhaite une excellente année ${year}, pleine de réussite.` }
+    : { title: "Joyeux Noël !", text: `CAMUSAT vous souhaite de joyeuses fêtes de fin d'année.` };
+}
+
+function Greeting() {
+  const [phase, setPhase] = useState<"hidden" | "down" | "up">("hidden");
+  const { isAuthenticated } = useAuth();
+  const hideTimer = useRef<number>();
+
+  const show = () => {
+    setPhase("down");
+    window.clearTimeout(hideTimer.current);
+    hideTimer.current = window.setTimeout(() => setPhase("up"), GREET_SHOW_MS);
+  };
+
+  // À l'ouverture de la plateforme, puis toutes les minutes (si l'onglet est affiché)
+  useEffect(() => {
+    const first = window.setTimeout(show, GREET_FIRST_MS);
+    const every = window.setInterval(() => { if (!document.hidden) show(); }, GREET_EVERY_MS);
+    return () => { clearTimeout(first); clearInterval(every); window.clearTimeout(hideTimer.current); };
+  }, []);
+
+  // Et de nouveau juste après la connexion, à l'arrivée dans l'espace employé / manager / RH
+  const wasAuthenticated = useRef(isAuthenticated);
+  useEffect(() => {
+    if (isAuthenticated && !wasAuthenticated.current) {
+      const t = window.setTimeout(show, GREET_FIRST_MS);
+      wasAuthenticated.current = true;
+      return () => clearTimeout(t);
+    }
+    wasAuthenticated.current = isAuthenticated;
+  }, [isAuthenticated]);
+
+  if (phase === "hidden") return null;
+  const { title, text } = greeting();
+
+  return (
+    <div className="fixed top-0 inset-x-0 z-[45] flex justify-center pointer-events-none">
+      <div
+        className={`erh-greet ${phase === "down" ? "erh-greet-down" : "erh-greet-up"} pointer-events-auto`}
+        onAnimationEnd={(e) => { if (e.animationName === "erh-greet-up") setPhase("hidden"); }}
+        role="status"
+      >
+        {/* Les deux ficelles qui tiennent la pancarte */}
+        <div className="flex justify-between px-10" aria-hidden="true">
+          <span className="block w-px h-6 bg-[#c9a227]" />
+          <span className="block w-px h-6 bg-[#c9a227]" />
+        </div>
+        <div className="relative bg-[#003c71] text-white rounded-2xl shadow-xl border-2 border-[#c9a227]
+                        px-6 py-3 sm:px-8 sm:py-4 max-w-[92vw] sm:max-w-md text-center">
+          <img src={bonnet} alt="" aria-hidden="true" draggable={false}
+               className="absolute -top-6 -left-5 w-16 -rotate-[18deg] select-none pointer-events-none" />
+          <button type="button" onClick={() => setPhase("up")} aria-label="Fermer le message"
+                  className="absolute top-1.5 right-2 text-white/60 hover:text-white text-lg leading-none">×</button>
+          <p className="text-lg sm:text-xl font-extrabold tracking-wide">🎄 {title}</p>
+          <p className="mt-1 text-sm text-white/85 leading-snug">{text}</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function ChristmasSnow() {
   const [on, setOn] = useState(initiallyOn);
   if (!isChristmasSeason()) return null;
@@ -121,6 +197,7 @@ export default function ChristmasSnow() {
     <>
       {on && <Snow />}
       {on && <Garland />}
+      {on && <Greeting />}
       <button
         type="button"
         onClick={toggle}
